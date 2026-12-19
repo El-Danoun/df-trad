@@ -1,0 +1,5 @@
+# Built data, downloads, traces and the LLM cache: none of it is versioned
+/build/
+/dist/
+__pycache__/
+*.pyc
