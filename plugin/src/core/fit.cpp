@@ -72,7 +72,7 @@ void load(color_ostream &out) {
         if (c.size() >= 2 && !c[0].empty())
             (*shorts)[c[0]] = c[1];
     if (!ok)
-        out.printerr("trad: pas de formes courtes ({})\n", paths::data("shorts.tsv"));
+        out.printerr("trad: no short forms ({})\n", paths::data("shorts.tsv"));
     g_short = std::move(shorts);
 }
 
@@ -128,7 +128,7 @@ void save_overflows(color_ostream &out, const std::string &path) {
     std::ofstream f(path, std::ios::binary);
     for (auto &[s, b] : g_overflows)
         f << b << '\t' << s << '\n';
-    out.print("trad: {} textes trop longs écrits dans {} (place<TAB>texte)\n", g_overflows.size(), path);
+    out.print("trad: {} texts too long written to {} (room<TAB>text)\n", g_overflows.size(), path);
 }
 
 void status(color_ostream &out) {
@@ -137,8 +137,8 @@ void status(color_ostream &out) {
         std::lock_guard<std::mutex> lk(g_overflow_mutex);
         n = g_overflows.size();
     }
-    out.print("trad: largeur {}, {} formes courtes, {} utilisées, {} coupes, {} textes trop longs notés\n",
-              g_on ? "ajustée" : "libre", g_short ? g_short->size() : 0, g_short_used.load(), g_cut.load(), n);
+    out.print("trad: width {}, {} short forms, {} used, {} cuts, {} texts too long recorded\n",
+              g_on ? "fitted" : "free", g_short ? g_short->size() : 0, g_short_used.load(), g_cut.load(), n);
 }
 
 } // namespace trad::fit

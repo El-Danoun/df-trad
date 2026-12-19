@@ -41,7 +41,7 @@ def write_lines(path, lines, what):
 
 def need(path, hint):
     if not path.exists():
-        raise SystemExit(f"fichier manquant : {path}\n  {hint}")
+        raise SystemExit(f"missing file : {path}\n  {hint}")
     return path
 
 
@@ -51,7 +51,7 @@ def step_static(L):
     for name in ("glyphs.tsv", "prompts.txt"):
         if (L.src / name).exists():
             shutil.copyfile(L.src / name, L.data / name)
-            print(f"  {name} copié")
+            print(f"  {name} copied")
 
 
 def step_dict(L):
@@ -88,12 +88,12 @@ def step_dict(L):
                 skipped += 1
                 continue
             lines.append(esc(en_b) + b"\t" + esc(tr_b))
-    print(f"  ({skipped} entrées dfint ignorées)")
+    print(f"  ({skipped} dfint entries skipped)")
     inter = L.work / "interactions.tsv"
     if inter.exists():  # after dfint: entries already there keep their translation
         known = {ln.split(b"\t", 1)[0] for ln in lines}
         lines += [ln for ln in inter.read_bytes().splitlines() if ln and ln.split(b"\t", 1)[0] not in known]
-    write_lines(L.data / "dict.tsv", lines, "entrées")
+    write_lines(L.data / "dict.tsv", lines, "entries")
 
 
 def _pairs_file(L, src_name, dst_name, what):
@@ -105,15 +105,15 @@ def _pairs_file(L, src_name, dst_name, what):
 
 
 def step_rules(L):
-    _pairs_file(L, "rules.txt", "rules.tsv", "règles")
+    _pairs_file(L, "rules.txt", "rules.tsv", "rules")
 
 
 def step_shorts(L):
-    _pairs_file(L, "shorts.txt", "shorts.tsv", "formes courtes")
+    _pairs_file(L, "shorts.txt", "shorts.tsv", "short forms")
 
 
 def step_order(L):
-    _pairs_file(L, "order.txt", "order.tsv", "entrées")
+    _pairs_file(L, "order.txt", "order.tsv", "entries")
 
 
 def _split_token(tok):
@@ -150,8 +150,8 @@ def step_raws(L):
                 lines.append("\t".join([row[1], tag, sep.join(en), sep.join(tr)]).encode("cp437"))
             except UnicodeEncodeError:
                 skipped += 1
-    print(f"  ({skipped} jetons ignorés)")
-    write_lines(L.data / "raws.tsv", lines, "jetons")
+    print(f"  ({skipped} tokens skipped)")
+    write_lines(L.data / "raws.tsv", lines, "tokens")
 
 
 EXTRA_RULES = ("plural", "young", "plant_from_seed", "plant_from_name", "plant_product")
@@ -168,13 +168,13 @@ def step_extras(L):
     if current.exists() and g and all(hasattr(g, f) for f in EXTRA_RULES):
         composed, unresolved = _compose_extras(L, hand, current)
     else:
-        print("  (pas de relevé en jeu ou pas de règles de composition : seulement extras.txt)")
+        print("  (no in-game scan or no composition rules : extras.txt only)")
     allmap = dict(hand)
     allmap.update(composed)
     lines = [cs.encode(en + "\t" + tr) for en, tr in sorted(allmap.items()) if en != tr]
-    print(f"  {len(hand)} faites main, {len(composed)} composées, {len(unresolved)} sans traduction")
+    print(f"  {len(hand)} by hand, {len(composed)} composed, {len(unresolved)} with no translation")
     (L.work / "extras_missing.txt").write_text("".join("\t".join(u) + "\n" for u in unresolved), encoding="utf-8")
-    write_lines(L.data / "extras.tsv", lines, "entrées")
+    write_lines(L.data / "extras.tsv", lines, "entries")
 
 
 def _english_raw_values(df_dir):
@@ -308,7 +308,7 @@ def step_words(L):
             lines.append(b"\t".join([cs.encode(tok)] + [cs.encode(v) for v in vals]))
         except UnicodeError:
             pass
-    write_lines(L.data / "words.tsv", lines, "mots")
+    write_lines(L.data / "words.tsv", lines, "words")
 
 
 def step_feminine(L):
@@ -326,7 +326,7 @@ def step_feminine(L):
                 lines.append(cs.encode(m) + b"\t" + cs.encode(f))
     for m, f in manual.items():
         lines.append(cs.encode(m) + b"\t" + cs.encode(f))
-    write_lines(L.data / "feminine.tsv", lines, "formes féminines")
+    write_lines(L.data / "feminine.tsv", lines, "feminine forms")
 
 
 def step_ui(L):
@@ -366,8 +366,8 @@ def step_ui(L):
         except (UnicodeError, ValueError):
             bad += 1
     if bad:
-        print(f"  ({bad} textes ignorés : caractères absents du codage)")
-    write_lines(L.data / "ui.tsv", lines, "textes")
+        print(f"  ({bad} texts skipped : characters missing from the encoding)")
+    write_lines(L.data / "ui.tsv", lines, "texts")
 
 
 GLOSS_KINDS = {"NAME", "BP", "CASTE_NAME", "STATE_NAME", "STATE_NAME_ADJ", "STATE_ADJ", "TISSUE_NAME", "ADJ",
@@ -387,7 +387,7 @@ def step_glossary(L):
             return
         d.setdefault(en.lower(), tr)
 
-    for line in need(L.data / "raws.tsv", "étape raws d'abord").read_bytes().splitlines():
+    for line in need(L.data / "raws.tsv", "run the raws step first").read_bytes().splitlines():
         p = cs.decode(line).split("\t")
         if len(p) == 4 and p[1] in GLOSS_KINDS:
             en, tr = p[2].split("\x1f"), p[3].split("\x1f")
@@ -405,7 +405,7 @@ def step_glossary(L):
         for k, v in sorted(d.items()):
             if "\t" not in k + v and "\n" not in v:
                 f.write(k + "\t" + v + "\n")
-    print(f"  {len(d)} termes -> build/data/{L.code}/glossary.tsv")
+    print(f"  {len(d)} terms -> build/data/{L.code}/glossary.tsv")
 
 
 def _df_dir(L):
@@ -429,7 +429,7 @@ def step_interactions(L):
     for each world: we build every combination, in both languages"""
     g = L.grammar
     if not g or not hasattr(g, "interaction_name"):
-        print("  (pas de interaction_name dans grammar.py : étape sautée)")
+        print("  (no interaction_name in grammar.py : step skipped)")
         return
     gen = Path(_df_dir(L), "data", "vanilla", "vanilla_procedural", "scripts", "generators", "interactions")
     tables = {}
@@ -488,8 +488,8 @@ def step_interactions(L):
     L.work.mkdir(parents=True, exist_ok=True)
     (L.work / "interactions_missing.txt").write_text("\n".join(missing) + "\n", encoding="utf-8")
     if missing:
-        print(f"  {len(missing)} mots sans traduction -> {L.work / 'interactions_missing.txt'}")
-    write_lines(L.work / "interactions.tsv", lines, "noms composés")
+        print(f"  {len(missing)} words with no translation -> {L.work / 'interactions_missing.txt'}")
+    write_lines(L.work / "interactions.tsv", lines, "composed names")
 
 
 STEPS = {"interactions": step_interactions, "static": step_static, "dict": step_dict, "rules": step_rules, "shorts": step_shorts,
@@ -505,7 +505,7 @@ def main(argv):
     steps = argv[1:] or list(STEPS)
     for s in steps:
         if s not in STEPS:
-            raise SystemExit(f"étape inconnue : {s} (voir py tools/build.py --help)")
+            raise SystemExit(f"unknown step : {s} (see py tools/build.py --help)")
         print(f"[{L.code}] {s}")
         STEPS[s](L)
 

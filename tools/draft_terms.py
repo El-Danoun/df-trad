@@ -39,7 +39,7 @@ def main(argv):
     with open(dst, "w", encoding="utf-8", newline="\n") as f:
         for t, tr in zip(terms, res):
             f.write(f"{t}\t{tr}\n")
-    print(len(terms), "termes ->", dst)
+    print(len(terms), "terms ->", dst)
 
 
 if __name__ == "__main__":

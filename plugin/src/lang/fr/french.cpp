@@ -85,7 +85,7 @@ void French::load(color_ostream &out) {
         }
     }
     if (ok)
-        out.print("trad: noms du monde : {} noms, {} adjectifs\n", w->gender.size(), w->fem.size());
+        out.print("trad: world names : {} nouns, {} adjectives\n", w->gender.size(), w->fem.size());
     words_ = std::move(w);
 
     // order_dyn.tsv (M materials, C creatures and plants, written by lua/raws.lua) and order.tsv

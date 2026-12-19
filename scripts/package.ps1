@@ -16,7 +16,7 @@ param(
 $ErrorActionPreference = 'Stop'
 $root = Split-Path -Parent $PSScriptRoot
 $data = Join-Path $root "build\data\$Lang"
-if (-not (Test-Path (Join-Path $data 'dict.tsv'))) { throw "données absentes : lancer py tools\build.py $Lang" }
+if (-not (Test-Path (Join-Path $data 'dict.tsv'))) { throw "no data : run py tools\build.py $Lang" }
 $dist = Join-Path $root ("dist\trad-$Lang-" + (Get-Date -Format 'yyyy-MM-dd'))
 if (Test-Path $dist) { Remove-Item $dist -Recurse -Force }
 $pkg = Join-Path $dist 'hack\trad'
@@ -39,13 +39,13 @@ enable trad
 
 if ($Llama) {
     $model = Get-ChildItem (Join-Path $Llama 'models\*.gguf') | Sort-Object Name | Select-Object -First 1
-    if (-not $model) { throw "aucun modèle .gguf dans $Llama\models" }
+    if (-not $model) { throw "no .gguf model in $Llama\models" }
     New-Item -ItemType Directory -Force (Join-Path $pkg 'llama\models') | Out-Null
     Copy-Item (Join-Path $Llama 'bin') (Join-Path $pkg 'llama\bin') -Recurse
     Copy-Item $model.FullName (Join-Path $pkg 'llama\models')
-    Write-Output "paquet : $dist (avec $($model.Name))"
+    Write-Output "package : $dist (with $($model.Name))"
 } else {
     Compress-Archive -Path (Join-Path $dist '*') -DestinationPath "$dist.zip" -Force
-    Write-Output "paquet : $dist"
+    Write-Output "package : $dist"
     Write-Output "archive : $dist.zip"
 }

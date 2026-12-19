@@ -28,13 +28,13 @@ def main(argv):
     L = Lang(argv[0])
     name = L.config.get("dfint")
     if not name:
-        raise SystemExit(f"pas de clé « dfint » dans langs/{L.code}/config.json")
+        raise SystemExit(f"no \"dfint\" key in langs/{L.code}/config.json")
     for dst, path in FILES.items():
         url = f"{BASE}/{path.format(lang=urllib.parse.quote(name))}"
         with urllib.request.urlopen(url, timeout=60) as r:
             data = r.read()
         (L.sources / dst).write_bytes(data)
-        print(f"{dst} : {len(data) // 1024} Kio <- {url}")
+        print(f"{dst} : {len(data) // 1024} KiB <- {url}")
 
 
 if __name__ == "__main__":

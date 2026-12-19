@@ -98,9 +98,9 @@ After a change : `py tools/build.py fr <step>` then `trad reload` in game, no ne
 To find what's still in English :
 
 ```
-trad overflow save         texts too wide for their room -> traces/debordements.txt
-trad misses on / save      drawn texts with no translation -> traces/manquants.txt
-trad ui save               DFHack texts with no translation -> traces/ui_manquants.txt
+trad overflow save         texts too wide for their room -> traces/overflows.txt
+trad misses on / save      drawn texts with no translation -> traces/misses.txt
+trad ui save               DFHack texts with no translation -> traces/ui_misses.txt
 trad trace 200 / save      the next 200 draw calls, with their position
 ```
 

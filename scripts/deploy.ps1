@@ -14,7 +14,7 @@ $ErrorActionPreference = 'Stop'
 $run = Join-Path $DF 'hack\dfhack-run.exe'
 $src = Join-Path $DFHackBuild 'plugins\external\trad\trad.plug.dll'
 $dst = Join-Path $DF 'hack\plugins\trad.plug.dll'
-if (-not (Test-Path $src)) { throw "plugin introuvable : $src" }
+if (-not (Test-Path $src)) { throw "plugin not found : $src" }
 
 & $run trad llm off 2>$null | Out-Null
 & $run disable trad 2>$null | Out-Null

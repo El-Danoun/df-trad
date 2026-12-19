@@ -57,7 +57,7 @@ def main(argv):
         for (w, forms), r in zip(verbs, res):
             vals = [str(r.get(k, "") or "").strip() for k in ("pres", "pp", "ppr")]
             f.write("\t".join([w] + vals + [forms]) + "\n")
-    print(f"{len(ws)} mots, {len(verbs)} verbes -> {L.src}")
+    print(f"{len(ws)} words, {len(verbs)} verbs -> {L.src}")
 
 
 if __name__ == "__main__":

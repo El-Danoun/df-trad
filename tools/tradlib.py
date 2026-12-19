@@ -19,7 +19,7 @@ class Lang:
         self.code = code
         self.src = ROOT / "langs" / code
         if not self.src.is_dir():
-            raise SystemExit(f"langue inconnue : {code} (pas de dossier {self.src})")
+            raise SystemExit(f"unknown language : {code} (no {self.src} folder)")
         self.sources = ROOT / "build" / "sources" / code
         self.work = ROOT / "build" / "work" / code
         self.data = ROOT / "build" / "data" / code

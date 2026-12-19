@@ -145,7 +145,7 @@ bool start(color_ostream &out) {
     std::string dir = paths::llama_dir();
     std::string model = find_model(dir + "/models");
     if (model.empty()) {
-        out.printerr("trad: aucun modèle .gguf dans {}/models\n", dir);
+        out.printerr("trad: no .gguf model in {}/models\n", dir);
         return false;
     }
     std::string cmd = "\"" + dir + "/bin/llama-server.exe\" -m \"" + dir + "/models/" + model + "\" -ngl 99 -c 8192 -np " +
@@ -154,7 +154,7 @@ bool start(color_ostream &out) {
     STARTUPINFOW si{sizeof si};
     if (!CreateProcessW(nullptr, wcmd.data(), nullptr, nullptr, FALSE, CREATE_NO_WINDOW | CREATE_SUSPENDED, nullptr,
                         nullptr, &si, &g_pi)) {
-        out.printerr("trad: impossible de lancer llama-server ({})\n", cmd);
+        out.printerr("trad: can't start llama-server ({})\n", cmd);
         return false;
     }
     g_job = CreateJobObjectW(nullptr, nullptr); // the server stops with DF
@@ -163,7 +163,7 @@ bool start(color_ostream &out) {
     SetInformationJobObject(g_job, JobObjectExtendedLimitInformation, &li, sizeof li);
     AssignProcessToJobObject(g_job, g_pi.hProcess);
     ResumeThread(g_pi.hThread);
-    out.print("trad: llama-server lancé ({}), chargement du modèle en arrière-plan\n", model);
+    out.print("trad: llama-server started ({}), loading the model in the background\n", model);
     return true;
 }
 

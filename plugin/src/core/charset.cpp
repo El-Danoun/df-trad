@@ -108,7 +108,7 @@ bool load(const std::string &path, std::string &err) {
     std::ifstream f(path, std::ios::binary);
     if (!f) {
         build_tables();
-        err = "pas de cases ajoutées (" + path + ")";
+        err = "no added slots (" + path + ")";
         return false;
     }
     std::string line;

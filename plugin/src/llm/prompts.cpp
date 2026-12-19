@@ -18,7 +18,7 @@ void trim_newlines(std::string &s) {
 bool load(const std::string &path, std::string &err) {
     std::ifstream f(path, std::ios::binary);
     if (!f) {
-        err = "impossible d'ouvrir " + path;
+        err = "can't open " + path;
         return false;
     }
     std::map<std::string, std::string> p;

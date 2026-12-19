@@ -91,10 +91,10 @@ std::string arg_or(const std::vector<std::string> &p, size_t i, const std::strin
 
 void print_status(color_ostream &out) {
     auto s = translator::stats();
-    out.print("trad: langue {}, dictionnaire {} entrées ({})\n", paths::language(),
+    out.print("trad: language {}, dictionary {} entries ({})\n", paths::language(),
               translator::dictionary() ? translator::dictionary()->size() : 0, translator::dictionary_path());
-    out.print("trad: dessin {} appels / {} remplacés ; chaînes {} appels / {} remplacées ; {} corrigées par la "
-              "grammaire, {} noms d'objets remis dans l'ordre\n",
+    out.print("trad: draw {} calls / {} replaced, strings {} calls / {} replaced, {} fixed by the "
+              "grammar, {} item names reordered\n",
               s.draw_calls, s.draw_hits, s.string_calls, s.string_hits, s.polished, s.reorders);
     hooks::status(out);
     fit::status(out);
@@ -127,7 +127,7 @@ command_result do_command(color_ostream &out, std::vector<std::string> &p) {
             reports::rescan(); // picks up the latest announcements with the model
         } else if (sub == "off") {
             llm::stop(true);
-            out.print("trad: LLM coupé, serveur arrêté s'il avait été lancé par le plugin\n");
+            out.print("trad: LLM off, server stopped if the plugin started it\n");
         } else if (sub == "status") {
             llm::status(out);
         } else {
@@ -148,7 +148,7 @@ command_result do_command(color_ostream &out, std::vector<std::string> &p) {
         else if (sub == "reload")
             dfhack_ui::load(out);
         else if (sub == "save")
-            dfhack_ui::save_misses(out, arg_or(p, 2, paths::trace("ui_manquants.txt")));
+            dfhack_ui::save_misses(out, arg_or(p, 2, paths::trace("ui_misses.txt")));
         else if (sub != "status")
             return CR_WRONG_USAGE;
         dfhack_ui::status(out);
@@ -160,18 +160,18 @@ command_result do_command(color_ostream &out, std::vector<std::string> &p) {
             load_language(out);
         else if (sub != "status")
             return CR_WRONG_USAGE;
-        out.print("trad: noms du monde {}\n", translator::language().world_names_on ? "traduits" : "d'origine");
+        out.print("trad: world names {}\n", translator::language().world_names_on ? "translated" : "original");
     } else if (cmd == "strings" && on_off(p, v)) {
         std::string err;
         if (!hooks::set_strings(v, err)) {
             out.printerr("trad: {}\n", err);
             return CR_FAILURE;
         }
-        out.print("trad: hooks de chaînes {}\n", v ? "actifs" : "coupés");
+        out.print("trad: string hooks {}\n", v ? "on" : "off");
     } else if (cmd == "font") {
         std::string sub = arg_or(p, 1, "on");
         if (sub == "on")
-            out.print("trad: {} polices complétées\n", font::on());
+            out.print("trad: {} fonts completed\n", font::on());
         else if (sub == "off")
             font::off();
         else if (sub == "dump" && p.size() > 2)
@@ -189,7 +189,7 @@ command_result do_command(color_ostream &out, std::vector<std::string> &p) {
         fit::set_enabled(v);
         fit::status(out);
     } else if (cmd == "overflow" && arg_or(p, 1, "") == "save") {
-        fit::save_overflows(out, arg_or(p, 2, paths::trace("debordements.txt")));
+        fit::save_overflows(out, arg_or(p, 2, paths::trace("overflows.txt")));
     } else if (cmd == "trace" && p.size() > 1) {
         if (p[1] == "save")
             hooks::save_trace(out, arg_or(p, 2, paths::trace("trace.txt")));
@@ -201,12 +201,12 @@ command_result do_command(color_ostream &out, std::vector<std::string> &p) {
         } else if (p[1] == "clear") {
             translator::clear_misses();
         } else if (p[1] == "save") {
-            std::string path = arg_or(p, 2, paths::trace("manquants.txt"));
+            std::string path = arg_or(p, 2, paths::trace("misses.txt"));
             auto m = translator::misses();
             std::ofstream f(path, std::ios::binary);
             for (auto &s : m)
                 f << s << '\n';
-            out.print("trad: {} chaînes écrites dans {}\n", m.size(), path);
+            out.print("trad: {} strings written to {}\n", m.size(), path);
         } else {
             return CR_WRONG_USAGE;
         }
@@ -219,11 +219,11 @@ command_result do_command(color_ostream &out, std::vector<std::string> &p) {
 } // namespace
 
 DFhackCExport command_result plugin_init(color_ostream &out, std::vector<PluginCommand> &commands) {
-    commands.push_back(PluginCommand("trad", "Traduction de DF, en direct.", do_command, false, false,
+    commands.push_back(PluginCommand("trad", "Dwarf Fortress translated live.", do_command, false, false,
                                      "trad [status|lang <code>|reload|llm on|off|sheets on|off|legends on|off|"
                                      "ui on|off|reload|save|names on|off|strings on|off|font on|off|fit on|off|"
-                                     "overflow save|misses on|off|clear|save|trace <n>|save|test <texte>]\n"
-                                     "Activer d'abord le plugin : enable trad\n"));
+                                     "overflow save|misses on|off|clear|save|trace <n>|save|test <text>]\n"
+                                     "Enable the plugin first : enable trad\n"));
     return CR_OK;
 }
 
@@ -236,11 +236,11 @@ DFhackCExport command_result plugin_enable(color_ostream &out, bool enable) {
         fit::load(out);
         std::string err;
         if (!hooks::install(err)) {
-            out.printerr("trad: impossible de poser les hooks : {}\n", err);
+            out.printerr("trad: can't install the hooks : {}\n", err);
             return CR_FAILURE;
         }
         is_enabled = true;
-        out.print("trad: traduction active ({} polices complétées)\n", font::on());
+        out.print("trad: translation on ({} fonts completed)\n", font::on());
         dfhack_ui::load(out);
         dfhack_ui::wrap(out);
         if (Core::getInstance().isWorldLoaded())
@@ -252,7 +252,7 @@ DFhackCExport command_result plugin_enable(color_ostream &out, bool enable) {
     hooks::uninstall();
     font::off();
     is_enabled = false;
-    out.print("trad: traduction coupée\n");
+    out.print("trad: translation off\n");
     return CR_OK;
 }
 

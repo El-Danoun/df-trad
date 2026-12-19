@@ -347,8 +347,8 @@ void set_enabled(bool on) { g_on = on; }
 bool enabled() { return g_on; }
 
 void status(DFHack::color_ostream &out) {
-    out.print("trad: fiches {} ; {} textes vus, {} encadrés réécrits, {} laissés (balises)\n",
-              g_on ? "traduites" : "non traduites", g_seen.size(), g_done.load(), g_skipped.load());
+    out.print("trad: sheets {}, {} texts seen, {} boxes rewritten, {} left (tags)\n",
+              g_on ? "translated" : "not translated", g_seen.size(), g_done.load(), g_skipped.load());
 }
 
 } // namespace trad::sheets

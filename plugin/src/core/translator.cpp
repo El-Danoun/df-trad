@@ -72,7 +72,7 @@ bool load(color_ostream &out, const std::string &dict_path) {
     }
     auto rules = Rules::load(paths::data("rules.tsv"), err);
     if (!rules) { // optional
-        out.printerr("trad: règles ignorées : {}\n", err);
+        out.printerr("trad: rules skipped : {}\n", err);
         rules = std::make_shared<Rules>();
     }
     auto lang = make_language(paths::language());
@@ -83,7 +83,7 @@ bool load(color_ostream &out, const std::string &dict_path) {
     g_rules = std::move(rules);
     g_lang = std::move(lang);
     invalidate();
-    out.print("trad: langue {}, {} entrées ({}), {} règles\n", paths::language(), g_dict->size(), path, g_rules->size());
+    out.print("trad: language {}, {} entries ({}), {} rules\n", paths::language(), g_dict->size(), path, g_rules->size());
     return true;
 }
 

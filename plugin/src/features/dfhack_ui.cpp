@@ -80,10 +80,10 @@ bool load(color_ostream &out) {
     }
     g_gen.fetch_add(1);
     if (!d) {
-        out.print("trad: pas de textes DFHack ({})\n", err);
+        out.print("trad: no DFHack texts ({})\n", err);
         return false;
     }
-    out.print("trad: {} textes de l'interface DFHack\n", d->size());
+    out.print("trad: {} DFHack interface texts\n", d->size());
     return true;
 }
 
@@ -178,7 +178,7 @@ void save_misses(color_ostream &out, const std::string &path) {
     std::ofstream f(path, std::ios::binary | std::ios::trunc);
     for (auto &s : all)
         f << s << "\n";
-    out.print("trad: {} textes DFHack sans traduction écrits dans {}\n", all.size(), path);
+    out.print("trad: {} DFHack texts with no translation written to {}\n", all.size(), path);
 }
 
 void status(color_ostream &out) {
@@ -188,8 +188,8 @@ void status(color_ostream &out) {
         std::lock_guard<std::mutex> lk(g_miss_mutex);
         miss = g_misses.size();
     }
-    out.print("trad: interface DFHack {} ; {} textes, {} demandes, {} traduites, {} sans traduction\n",
-              g_on ? "traduite" : "en anglais", d ? d->size() : 0, g_calls.load(), g_hits.load(), miss);
+    out.print("trad: DFHack interface {}, {} texts, {} requests, {} translated, {} with no translation\n",
+              g_on ? "translated" : "in English", d ? d->size() : 0, g_calls.load(), g_hits.load(), miss);
 }
 
 } // namespace trad::dfhack_ui

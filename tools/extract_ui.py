@@ -1,10 +1,10 @@
 """DFHack interface texts (overlay, Lua windows) to translate, for every language
 
 Scans DFHack's Lua scripts for displayed strings (label=, text=, title=, frame_title=,
-desc=, tooltip=...) and adds the ones recorded in game (`trad ui save`, ui_manquants.txt file)
+desc=, tooltip=...) and adds the ones recorded in game (`trad ui save`, ui_misses.txt file)
 Writes build/work/ui_sources.txt: "text<TAB>source file", one line per text
 
-Usage: py tools/extract_ui.py <DF folder> [ui_manquants.txt]
+Usage: py tools/extract_ui.py <DF folder> [ui_misses.txt]
 """
 import re
 import sys
@@ -52,7 +52,7 @@ def main(argv):
     out = ROOT / "build" / "work" / "ui_sources.txt"
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text("".join(f"{s}\t{src}\n" for s, src in sorted(found.items())), encoding="utf-8")
-    print(len(found), "textes ->", out)
+    print(len(found), "texts ->", out)
 
 
 if __name__ == "__main__":

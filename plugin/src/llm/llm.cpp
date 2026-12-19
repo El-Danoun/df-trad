@@ -214,7 +214,7 @@ bool start(color_ostream &out) {
         return true;
     load_files();
     if (prompts::get("system").empty()) {
-        out.printerr("trad: pas de consignes pour le LLM ({})\n", paths::data("prompts.txt"));
+        out.printerr("trad: no instructions for the LLM ({})\n", paths::data("prompts.txt"));
         return false;
     }
     refresh_names();
@@ -225,7 +225,7 @@ bool start(color_ostream &out) {
     g_ready = false;
     for (int i = 0; i < server::kParallel; ++i)
         g_threads.emplace_back(worker);
-    out.print("trad: traduction par LLM active ({} en cache, {} termes de glossaire, {} noms)\n", g_cache.size(),
+    out.print("trad: LLM translation on ({} cached, {} glossary terms, {} names)\n", g_cache.size(),
               g_gloss.size(), g_names.size());
     return true;
 }
@@ -518,9 +518,9 @@ void status(color_ostream &out) {
         q = g_jobs.size();
     }
     uint64_t ok = g_ok.load();
-    out.print("trad: LLM {}{}, {} en file, {} en attente ; {} envoyées, {} reçues ({:.2f} s en moyenne), {} échecs, "
-              "{} rejetées (marqueurs), {} abandonnées ; {} trouvées dans le cache ({} entrées) ; {} noms propres\n",
-              g_on ? "actif" : "coupé", g_on && !g_ready ? " (modèle en chargement)" : "", q, g_pending.size(),
+    out.print("trad: LLM {}{}, {} queued, {} waiting, {} sent, {} received ({:.2f} s on average), {} failed, "
+              "{} rejected (markers), {} dropped, {} found in the cache ({} entries), {} proper names\n",
+              g_on ? "on" : "off", g_on && !g_ready ? " (model loading)" : "", q, g_pending.size(),
               g_sent.load(), ok, ok ? g_total_s.load() / ok : 0.0, g_fail.load(), g_rejected.load(), g_dropped.load(),
               g_cache_hits.load(), g_cache.size(), g_names.size());
 }

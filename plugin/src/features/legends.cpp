@@ -329,7 +329,7 @@ void set_enabled(bool on) { g_on = on; }
 bool enabled() { return g_on; }
 
 void status(DFHack::color_ostream &out) {
-    out.print("trad: Légendes {} ; {} pages réécrites, {} paragraphes\n", g_on ? "traduites" : "non traduites",
+    out.print("trad: Legends {}, {} pages rewritten, {} paragraphs\n", g_on ? "translated" : "not translated",
               g_pages.load(), g_paras.load());
 }
 

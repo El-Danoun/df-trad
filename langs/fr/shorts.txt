@@ -1,7 +1,7 @@
 # Short forms (UTF-8), used when a text overflows onto the next one on its line
 # "full French text<TAB>short form". Build with:
 #  py tools/build.py fr shorts
-# The list of texts to shorten comes from `trad overflow save` (traces/debordements.txt)
+# The list of texts to shorten comes from `trad overflow save` (traces/overflows.txt)
 
 # Top bar (columns sized for Food / Drink / Seeds / Meat / Fish / Plant / Other)
 Boisson	Alcool

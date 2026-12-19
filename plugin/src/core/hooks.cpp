@@ -114,7 +114,7 @@ bool check_binary(std::string &err) {
     auto nt = reinterpret_cast<IMAGE_NT_HEADERS64 *>(base + dos->e_lfanew);
     if (nt->FileHeader.TimeDateStamp != df_version::kTimestamp) {
         char buf[200];
-        snprintf(buf, sizeof buf, "version de DF inattendue (horodatage PE 0x%08X) : adresses valables pour %s",
+        snprintf(buf, sizeof buf, "unexpected DF version (PE timestamp 0x%08X) : addresses are for %s",
                  (unsigned)nt->FileHeader.TimeDateStamp, df_version::kName);
         err = buf;
         return false;
@@ -209,15 +209,15 @@ void save_trace(color_ostream &out, const std::string &path) {
     std::ofstream f(path, std::ios::binary);
     for (auto &l : g_trace)
         f << l << '\n';
-    out.print("trad: {} appels écrits dans {}\n", g_trace.size(), path);
+    out.print("trad: {} calls written to {}\n", g_trace.size(), path);
     g_trace.clear();
 }
 
 void set_simulation_thread() { g_sim_tid = GetCurrentThreadId(); }
 
 void status(color_ostream &out) {
-    out.print("trad: hooks {}, chaînes {} ; par fil : simulation {}, dessin {}, autres {}\n",
-              g_installed ? "posés" : "absents", g_strings_on ? "actives" : "coupées", g_str_sim.load(),
+    out.print("trad: hooks {}, strings {}, per thread : simulation {}, draw {}, others {}\n",
+              g_installed ? "installed" : "missing", g_strings_on ? "on" : "off", g_str_sim.load(),
               g_str_draw.load(), g_str_other.load());
 }
 

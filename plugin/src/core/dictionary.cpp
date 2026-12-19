@@ -69,7 +69,7 @@ std::string df_title(const std::string &v) {
 std::shared_ptr<Dictionary> Dictionary::load(const std::string &path, bool add_title_case, std::string &err) {
     std::ifstream f(path, std::ios::binary);
     if (!f) {
-        err = "impossible d'ouvrir " + path;
+        err = "can't open " + path;
         return nullptr;
     }
     auto d = std::make_shared<Dictionary>();

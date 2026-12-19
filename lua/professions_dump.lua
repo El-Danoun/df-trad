@@ -1,7 +1,7 @@
 -- Lists profession names (exe labels, singular and plural) and the positions
 -- of the world's entities (masculine / feminine, singular / plural), one per line, in the game encoding
 -- Usage: lua -f professions_dump.lua <output file>
-local out = assert(({...})[1], "fichier de sortie attendu")
+local out = assert(({...})[1], "output file expected")
 local seen, list = {}, {}
 local function add(s) if s and s ~= '' and not seen[s] then seen[s] = true; table.insert(list, s) end end
 for i = df.profession._first_item, df.profession._last_item do

@@ -77,7 +77,7 @@ def main(argv):
         f.write("# anglais\ttraduction\tsource\n")
         for t in sorted(done):
             f.write(f"{t}\t{done[t][0]}\t{done[t][1]}\n")
-    print(f"{len(rest)} demandées, {len(longs)} raccourcies, {len(done)} au total -> {dst}")
+    print(f"{len(rest)} requested, {len(longs)} shortened, {len(done)} in total -> {dst}")
 
 
 if __name__ == "__main__":
