@@ -1,0 +1,64 @@
+# Fix rules applied after the dictionary (UTF-8)
+# One rule per line: <ECMAScript regex> TAB <replacement> ($1, $2... for groups)
+# Applied in order, on drawn strings (addst) and on the text of
+# new announcements. Converted to the game encoding by tools/build.py
+# Letter classes have to list accents explicitly (\w doesn't cover them)
+
+# Agreement marks from the dfint dictionary ("la*e", "joyeux*se", "{*...*}")
+# Masculine fallback for now, the real agreement comes from the LLM layer
+\{\*([^}]*)\*\}	$1
+\b([Ll])a\*e\b	$1e
+\b([Uu])n\*e\b	$1n
+\b([Cc])e\*tte\b	$1e
+([A-Za-zéèêàâçùûôîï])\*(e\*s|tte|se|es|e|s)(?![A-Za-z])	$1
+
+# Seasons in the top bar: the date frame leaves 15 characters
+# "Milieu Hiver" -> "Mi-hiver", "Début Printemps" -> "Début printemps"
+\bMilieu Printemps	Mi-printemps
+\bMilieu Été	Mi-été
+\bMilieu Automne	Mi-automne
+\bMilieu Hiver	Mi-hiver
+\b(Début|Fin) Printemps	$1 printemps
+\b(Début|Fin) Été	$1 été
+\b(Début|Fin) Automne	$1 automne
+\b(Début|Fin) Hiver	$1 hiver
+
+# Ordinals: "1ier" -> "1er"
+\b([1-9]1)ier\b	$1e
+\b1ier\b	1er
+\b(\d+)(?:ième|nd)\b	$1e
+# Moonstone month: "28e Pierre de lune" doesn't fit in the frame (15)
+^(\d+(?:er|e)) Pierre de lune$	$1 Adulaire
+
+# Announcements: word for word phrasing from the dictionary
+Besoins non pourri fermentable plante	il faut une plante fermentable non pourrie
+a revendiqué une? ([A-Za-zéèêàâçùûôîï']+) Atelier	a revendiqué un atelier ($1)
+annule ([^:]+): Impossible de trouver le chemin	annule « $1 » : chemin introuvable
+annule ([^:«]+):(?= )	annule « $1 » :
+
+# Plurals made by DF ("s"/"es" glued to the translated noun)
+\bCorpss\b	Corps
+\bBéquillees\b	Béquilles
+\bBanc de tractiones\b	Bancs de traction
+
+# Seasons built by DF ("early winter" -> "début d'/e hiver"): elision fixed
+\b(début|fin|milieu) d'/e ([aeiouhéèêAEIOUHÉ])	$1 de l'$2
+\b(début|fin|milieu) d'/e 	$1 du 
+\bd'/e ([aeiouhéèêAEIOUHÉ])	de l'$1
+\bd'/e 	du 
+,  (début|fin|milieu)\b	, $1
+
+# Save screen
+\bUn sauvegarde\b	Une sauvegarde
+
+# Dwarf sheet: skill level ("Professionnelle Cuisiner" -> "Cuisinier professionnel")
+^((?:Débutant|Novice|Apprenti|Bon|Très Bon|Maître|Grand Maître|Professionnelle?|Qualifiée?|Expert|Compétente?|Talentueux|Accomplie?|Adepte|Légendaire[^ ]*) )Cuisiner\b	$1Cuisinier
+^Professionnelle? (.+)$	$1 professionnel
+^Qualifiée? (.+)$	$1 qualifié
+^Expert (.+)$	$1 expert
+^Compétente? (.+)$	$1 compétent
+^Accomplie? (.+)$	$1 accompli
+^Talentueux (.+)$	$1 talentueux
+^Très Bon (.+)$	Très bon $1
+^Grand Maître (.+)$	Grand maître $1
+^(\d+) Ans d'âge	$1 ans

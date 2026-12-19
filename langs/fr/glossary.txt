@@ -1,0 +1,19 @@
+# LLM glossary terms written by hand (they win over the raws): English<TAB>French
+# Masculine / feminine when the profession changes, the plugin gives the sex in the sentence
+lasher	fouetteur / fouetteuse
+wrestler	lutteur / lutteuse
+militia commander	commandant / commandante de la milice
+militia captain	capitaine de la milice
+recruit	recrue
+swordsdwarf	nain-épéiste / naine-épéiste
+speardwarf	nain-lancier / naine-lancière
+macedwarf	nain-à-masse / naine-à-masse
+axedwarf	nain-hacheur / naine-hacheuse
+hammerdwarf	nain-marteleur / naine-marteleuse
+marksdwarf	nain-arbalétrier / naine-arbalétrière
+pikedwarf	nain-piquier / naine-piquière
+bowman	archer / archère
+crossbowman	arbalétrier / arbalétrière
+swordsman	épéiste
+spearman	lancier / lancière
+hunter	chasseur / chasseuse

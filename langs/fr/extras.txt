@@ -1,0 +1,450 @@
+# Raw names missing from the dfint table, translated by hand (UTF-8)
+# "English<TAB>French", applied by value to any field still in English
+# Plurals in -s are deduced (tools/build.py fr extras),
+# creature young, dyes, flours, wines and seeds are composed
+# from the names already translated
+
+# ---- Creatures ----
+alligator	alligator
+anaconda	anaconda
+anole	anolis
+armadillo sow	tatou femelle
+axolotl	axolotl
+axolotl woman	femme axolotl
+axolotl women	femmes axolotls
+aye-aye	aye-aye
+beast	bête
+bilou	bilou
+blue peahen	paonne bleue
+bonobo	bonobo
+capybara	capybara
+cave fish	poisson des cavernes
+chinchilla	chinchilla
+coati	coati
+cockatiel	calopsitte
+coyote	coyote
+doom	fléau
+draltha	draltha
+ettin	ettin
+fire imp	diablotin de feu
+gazelle	gazelle
+giant black bear	ours noir géant
+giant black bears	ours noirs géants
+giant cave swallow	hirondelle des cavernes géante
+giant cave swallows	hirondelles des cavernes géantes
+giant elephant seal	éléphant de mer géant
+giant elephant seals	éléphants de mer géants
+giant hamster	hamster géant
+giant hamsters	hamsters géants
+giant hedgehog	hérisson géant
+giant hedgehogs	hérissons géants
+giant kingsnake	serpent-roi géant
+giant kingsnakes	serpents-rois géants
+giant koala	koala géant
+giant koalas	koalas géants
+giant leech	sangsue géante
+giant leeches	sangsues géantes
+giant snapping turtle	tortue alligator géante
+giant snapping turtles	tortues alligators géantes
+giant sponge	éponge géante
+giant sponges	éponges géantes
+goblin	gobelin
+gorlak	gorlak
+griffon	griffon
+grimeling	grimelin
+hamster	hamster
+impala	impala
+jaguar	jaguar
+kangaroo doe	kangourou femelle
+kangaroo does	kangourous femelles
+kiwi	kiwi
+koala	koala
+koala man	homme koala
+koala men	hommes koalas
+koala woman	femme koala
+koala women	femmes koalas
+kobold	kobold
+lion	lion
+mandrill	mandrill
+manera	manera
+marlin	marlin
+moghopper	moghopper
+mule	mule
+nightmare	cauchemar
+nightwing	aile-de-nuit
+nightwings	ailes-de-nuit
+ocelot	ocelot
+ogre	ogre
+olm	protée
+opossum	opossum
+panda	panda
+pangolin	pangolin
+python	python
+rat	rat
+roc	roc
+rutherer	rutherer
+siamang	siamang
+stoat jill	hermine femelle
+stoat jills	hermines femelles
+tapir	tapir
+termite	termite
+thrips	thrips
+troglodyte	troglodyte
+troll	troll
+wagon	chariot
+wombat	wombat
+yeti	yéti
+
+# Young with a name of their own (the others are composed)
+dwarven child	enfant nain
+dwarven children	enfants nains
+bull calf	veau
+bull calves	veaux
+cow calves	veaux
+dragon hatchling	dragonneau
+dragon hatchlings	dragonneaux
+sea monster hatchling	jeune monstre marin
+sea monster hatchlings	jeunes monstres marins
+sea serpent hatchling	jeune serpent de mer
+sea serpent hatchlings	jeunes serpents de mer
+larval sea lampreys	larves de lamproie marine
+bunnies	lapereaux
+eaglets	aiglons
+cygnets	cygneaux
+giant cygnets	cygneaux géants
+goslings	oisons
+ducklings	canetons
+chicks	poussins
+lambs	agneaux
+piglets	porcelets
+poults	dindonneaux
+keets	pintadeaux
+leverets	levrauts
+giant leverets	levrauts géants
+puggles	jeunes échidnés
+puppies	chiots
+kittens	chatons
+
+# Descriptions
+A huge, predatory reptile with pale, colorless scales and red eyes.  It lives in caves and ambushes its prey.	Un énorme reptile prédateur aux écailles pâles et sans couleur et aux yeux rouges. Il vit dans les grottes et tend des embuscades à ses proies.
+A large bird monster in the shape of a snowy owl.	Un grand oiseau monstrueux à l'allure de harfang des neiges.
+A legless person with the head and back flippers of a walrus.	Une personne sans jambes, avec la tête et les nageoires arrière d'un morse.
+A person with the head and arms of a brown recluse spider.	Une personne avec la tête et les bras d'une araignée recluse brune.
+A small flightless bird that lives on arctic shorelines.	Un petit oiseau incapable de voler qui vit sur les rivages arctiques.
+A small spiny mammal with a long snout.  It eats ants and termites and reproduces by laying eggs.	Un petit mammifère épineux au long museau. Il mange fourmis et termites et se reproduit en pondant des oeufs.
+A tiny, brightly-colored tree parrot.  It uses its tongue to feed on plants.	Un minuscule perroquet arboricole aux couleurs vives. Il se nourrit de plantes grâce à sa langue.
+This is a medium-sized creature with legs and arms, but the long neck and head of an ostrich.	Une créature de taille moyenne avec des bras et des jambes, mais le long cou et la tête d'une autruche.
+
+# Creature materials
+antler	bois de cervidé
+boiling cave blob fluid	fluide de blob des cavernes bouillant
+cartilage	cartilage
+gila monster venom	venin de monstre de Gila
+goo	glaire
+ichor	ichor
+ivory	ivoire
+lung tissue	tissu pulmonaire
+muscle	muscle
+platypus venom	venin d'ornithorynque
+pus	pus
+spine	piquant
+sweat	sueur
+
+# ---- Stones, ores, gems ----
+adamantine	adamantine
+alexandrite	alexandrite
+alunite	alunite
+amber opal	opale ambrée
+amethyst	améthyste
+anhydrite	anhydrite
+aquamarine	aigue-marine
+banded agate	agate rubanée
+bandfire opal	opale à bandes de feu
+bauxite	bauxite
+billon	billon
+bismuth	bismuth
+bismuthinite	bismuthinite
+black diamond	diamant noir
+black opal	opale noire
+black pyrope	pyrope noir
+black zircon	zircon noir
+bloodstone	héliotrope
+blue diamond	diamant bleu
+blue garnet	grenat bleu
+blue jade	jade bleu
+bone opal	opale d'os
+borax	borax
+bronze	bronze
+brown jasper	jaspe brun
+brown zircon	zircon brun
+calcite	calcite
+carnelian	cornaline
+cat's eye	oeil-de-chat
+chert	chaille
+cherry opal	opale cerise
+chromite	chromite
+chrysoberyl	chrysobéryl
+chrysocolla	chrysocolle
+cinnamon grossular	grossulaire cannelle
+claro opal	opale claire
+clear diamond	diamant incolore
+clear garnet	grenat incolore
+clear tourmaline	tourmaline incolore
+clear zircon	zircon incolore
+cobaltite	cobaltite
+cryolite	cryolithe
+crystal opal	opale cristal
+dacite	dacite
+demantoid	démantoïde
+dendritic agate	agate dendritique
+diorite	diorite
+dolomite	dolomite
+emerald	émeraude
+faint yellow diamond	diamant jaune pâle
+fire agate	agate de feu
+fire opal	opale de feu
+fortification agate	agate à fortifications
+gabbro	gabbro
+gneiss	gneiss
+gold opal	opale dorée
+golden beryl	béryl doré
+goshenite	goshénite
+granite	granite
+graphite	graphite
+gray chalcedony	calcédoine grise
+green diamond	diamant vert
+green jade	jade vert
+green tourmaline	tourmaline verte
+green zircon	zircon vert
+harlequin opal	opale arlequin
+heliodor	héliodore
+honey yellow beryl	béryl jaune miel
+hornblende	hornblende
+indigo tourmaline	tourmaline indigo
+jasper opal	opale jaspe
+jelly opal	opale gelée
+kaolinite	kaolinite
+kimberlite	kimberlite
+kunzite	kunzite
+lace agate	agate dentelle
+lapis lazuli	lapis-lazuli
+lavender jade	jade lavande
+levin opal	opale éclair
+light yellow diamond	diamant jaune clair
+lignite	lignite
+limonite	limonite
+loam	terreau
+magma	magma
+magnetite	magnétite
+malachite	malachite
+marcasite	marcassite
+melanite	mélanite
+mica	mica
+microcline	microcline
+milk opal	opale laiteuse
+milk quartz	quartz laiteux
+milk quartzes	quartz laiteux
+moonstone	pierre de lune
+morganite	morganite
+morion	morion
+moss agate	agate mousse
+moss opal	opale mousse
+nickel	nickel
+olivine	olivine
+onyx opal	opale onyx
+orpiment	orpiment
+orthoclase	orthoclase
+peridot	péridot
+phyllite	phyllade
+picture jasper	jaspe paysage
+pineapple opal	opale ananas
+pinfire opal	opale à points de feu
+pink garnet	grenat rose
+pink jade	jade rose
+pink tourmaline	tourmaline rose
+pipe opal	opale tubulaire
+plume agate	agate plumeuse
+prase opal	opale prase
+precious fire opal	opale de feu précieuse
+purple spinel	spinelle violet
+pyrolusite	pyrolusite
+quartzite	quartzite
+red beryl	béryl rouge
+red diamond	diamant rouge
+red flash opal	opale à éclats rouges
+red grossular	grossulaire rouge
+red pyrope	pyrope rouge
+red spinel	spinelle rouge
+red tourmaline	tourmaline rouge
+red zircon	zircon rouge
+resin opal	opale résine
+rhodolite	rhodolite
+rhyolite	rhyolite
+rock crystal	cristal de roche
+rose quartz	quartz rose
+rose quartzes	quartz roses
+rubicelle	rubicelle
+ruby	rubis
+rubies	rubis
+rutile	rutile
+sapphire	saphir
+selenite	sélénite
+serpentine	serpentine
+shell opal	opale coquille
+slade	slade
+smoky quartz	quartz fumé
+star ruby	rubis étoilé
+star rubies	rubis étoilés
+star sapphire	saphir étoilé
+stibnite	stibine
+sunstone	pierre de soleil
+sylvite	sylvite
+talc	talc
+tanzanite	tanzanite
+tetrahedrite	tétraédrite
+tiger iron	fer tigré
+tigereye	oeil-de-tigre
+topaz	topaze
+topazolite	topazolite
+tube agate	agate tubulaire
+violet spessartine	spessartine violette
+wax opal	opale cireuse
+white chalcedony	calcédoine blanche
+white jade	jade blanc
+white opal	opale blanche
+wood opal	opale ligneuse
+yellow diamond	diamant jaune
+yellow grossular	grossulaire jaune
+yellow jasper	jaspe jaune
+yellow spessartine	spessartine jaune
+yellow zircon	zircon jaune
+zinc	zinc
+
+# ---- Colors ----
+auburn	auburn
+azure	azur
+chartreuse	chartreuse
+cinnamon	cannelle
+cobalt	cobalt
+indigo	indigo
+jade	jade
+mauve	mauve
+mauve taupe	taupe mauve
+rose taupe	taupe rosé
+taupe	taupe
+vermilion	vermillon
+violet	violet
+
+# ---- Plants ----
+banana tree	bananier
+blueberry bush	myrtillier
+kaniwa	kañiwa
+paradise nut tree	sapucaia
+quinoa	quinoa
+saguaro	saguaro
+satintail	impérata
+zoysia	zoysia
+taro	taro
+jute	jute
+ramie	ramie
+fruit	fruit
+none	aucun
+rope reed paper	papier de roseau à corde
+pig tail slurry	bouillie de queue-de-cochon
+frozen prickle berry wine	vin de baies épineuses gelé
+whip wine	vin de liane-fouet
+orange	orange
+orange flower	fleur d'oranger
+pineapple	ananas
+soybean leaf	feuille de soja
+soybean leaves	feuilles de soja
+tomatillo	tomatillo
+acorn	gland
+almond	amande
+apple	pomme
+candlenut	noix de bancoul
+candlenuts	noix de bancoul
+date	datte
+eggplant	aubergine
+ginkgo seeds	graines de ginkgo
+grape	raisin
+hazel nuts	noisettes
+lime	citron vert
+macadamia nuts	noix de macadamia
+olive	olive
+onion	oignon
+pear	poire
+pecan	noix de pécan
+pecans	noix de pécan
+pepper	poivron
+plum	prune
+walnuts	noix
+blackberry seed	graine de mûre
+cacao bean	fève de cacao
+caper seed	graine de câpre
+chestnut	châtaigne
+cowpea	dolique
+fonio	fonio
+garden cress seed	graine de cresson alénois
+parsnip seed	graine de panais
+raspberry seed	graine de framboise
+red spinach seed	graine d'épinard rouge
+taro seed	graine de taro
+teff	teff
+
+# ---- Items (civilization weapons and clothes, tools) ----
+arrow	flèche
+biscuits	biscuits
+blade	lame
+blowdart	fléchette
+blowgun	sarbacane
+bolt	carreau
+bow	arc
+breastplate	cuirasse
+cap	bonnet
+chausse	chausse
+coat	manteau
+crossbow	arbalète
+face veil	voile
+gauntlet	gantelet
+glove	gant
+greaves	jambières
+helm	heaume
+high boot	botte haute
+hood	capuche
+knife	couteau
+knives	couteaux
+low boot	botte basse
+mace	masse d'armes
+mask	masque
+maul	maillet
+mini-forge	mini-forge
+mitten	moufle
+morningstar	étoile du matin
+pike	pique
+pot	pot
+robe	robe
+sandal	sandale
+shield	bouclier
+shoe	chaussure
+skirt	jupe
+sock	chaussette
+spear	lance
+sword	épée
+toga	toge
+turban	turban
+war hammer	marteau de guerre
+whip	fouet
+bent	courbé
+frilly	à volants
+large, serrated	large et dentelé
+long	long
+narrow	étroit
+rectangular	rectangulaire
+rounded	arrondi
+square	carré
+tall	haut
+thick	épais
+thin	fin
+wavy	ondulé
+ash bark dye	teinture d'écorce de frêne

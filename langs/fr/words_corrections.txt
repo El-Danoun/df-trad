@@ -1,0 +1,9 @@
+# Fixes for the language words (UTF-8): WORD<TAB>column<TAB>value
+# Columns: noun, gender, plural, adj_m, adj_f, pres, pp, ppr. Rebuild: py tools/build.py fr words
+PAIN	noun	douleur
+PAIN	gender	f
+PAIN	plural	douleurs
+MEAD	noun	hydromel
+MEAD	plural	hydromels
+ABATE	noun	accalmie
+ABATE	gender	f

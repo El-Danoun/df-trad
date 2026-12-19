@@ -1,0 +1,354 @@
+# Fixes for the dfint dictionary (UTF-8): "exact English<TAB>French"
+# They win over dfint. Rebuild with: py tools/build.py fr dict
+
+# "thread" is sewing thread, not a discussion thread
+thread	fil
+Thread	Fil
+ thread	 fil
+threads	fils
+Threads	Fils
+# "log": a cut log (rondin)
+log	rondin
+
+# ---- Single-word entries, reviewed (machine translation mistakes) ----
+# Items and places
+branch	branche
+Branch	Branche
+block	bloc
+blocks	blocs
+bowls	bols
+coat	manteau
+gloves	gants
+Window	Fenêtre
+window	fenêtre
+Well	Puits
+vessel	récipient
+waterskins	outres
+legwear	vêtements de jambes
+Legwear	Vêtements de jambes
+pommel	pommeau
+Pen	Enclos
+rock	roche
+Rooms	Pièces
+Site	Site
+site	site
+string	corde
+Furnace	Four
+Fishery	Poissonnerie
+hamlet	hameau
+Hamlet	Hameau
+horn	corne
+material	matériau
+Weight	Poids
+Wounds	Blessures
+Burial	Inhumation
+Milling	Meunerie
+Type	Type
+Organization	Organisation
+Side	Côté
+form	forme
+riddle	énigme
+# Beings and professions
+Race	Race
+race	race
+slave	esclave
+Slave	Esclave
+commander	commandant
+Commander	Commandant
+commanders	commandants
+caretaker	gardien
+commissioner	commissaire
+master	maître
+masters	maîtres
+merchant	marchand
+singer	chanteur
+Singer	Chanteur
+bowyer	facteur d'arcs
+Bowyer	Facteur d'arcs
+blowgunner	tireur à la sarbacane
+lasher	fouetteur
+hearthperson	membre du foyer
+ruler	dirigeant
+lady	dame
+cousin	cousin
+mole	taupe
+sloth	paresseux
+Moonstone	Pierre de lune
+medicine	médecine
+# Combat, verbs
+miss	rate
+strike	frappe
+strikes	frappes
+hacked	tailladé
+fled	a fui
+flight	fuite
+routed	mis en déroute
+shooting	tir
+outmanuevered	déjoué
+created	créé
+raided	pillé
+# Misc
+away	loin
+event	événement
+save	sauvegarde
+saves	sauvegardes
+sexain	sizain
+shrine	sanctuaire
+weeping	en pleurs
+thousands	milliers
+triumph	triomphe
+toughness	robustesse
+outburst	emportement
+stout	trapu
+north	nord
+northwest	nord-ouest
+trader	commerçant
+
+# ---- Exe professions and entity positions missing from dfint (2026-12-19) ----
+# Drafted by the local LLM (tools/draft_terms.py), reviewed by hand. Source list:
+# lua/professions_dump.lua. Positions have their own feminine form in the raws
+Ranger	Garde forestier
+Diagnoser	Diagnostiqueur
+Swordsmaster	Maître d'épée
+Pikemaster	Maître piquier
+Scout	Éclaireur
+Scribe	Scribe
+monarch	monarque
+monarchs	monarques
+king	roi
+kings	rois
+queen	reine
+queens	reines
+king consort	roi consort
+kings consort	rois consorts
+queen consort	reine consort
+queens consort	reines consorts
+lieutenant	lieutenant
+lieutenants	lieutenants
+outpost liaison	agent de liaison
+outpost liaisons	agents de liaison
+diplomats	diplomates
+duke	duc
+dukes	ducs
+duchess	duchesse
+duchesses	duchesses
+duke consort	duc consort
+dukes consort	ducs consorts
+duchess consort	duchesse consort
+duchesses consort	duchesses consorts
+count	comte
+counts	comtes
+countess	comtesse
+countesses	comtesses
+count consort	comte consort
+counts consort	comtes consorts
+countess consort	comtesse consort
+countesses consort	comtesses consorts
+baron	baron
+barons	barons
+baron consort	baron consort
+militia commander	commandant de la milice
+militia commanders	commandants de la milice
+militia captain	capitaine de la milice
+militia captains	capitaines de la milice
+sheriff	shérif
+sheriffs	shérifs
+captain of the guard	capitaine de la garde
+captains of the guard	capitaines de la garde
+expedition leader	chef d'expédition
+expedition leaders	chefs d'expédition
+mayor	maire
+mayors	maires
+manager	gestionnaire
+managers	gestionnaires
+chief medical dwarf	médecin-chef
+chief medical dwarves	médecins-chefs
+broker	courtier
+brokers	courtiers
+champion	champion
+champions	champions
+hammerer	marteleur
+hammerers	marteleurs
+dungeon master	maître des bêtes
+dungeon masters	maîtres des bêtes
+messengers	messagers
+druids	druides
+acolyte	acolyte
+acolytes	acolytes
+princess	princesse
+princesses	princesses
+ranger captain	capitaine des gardes forestiers
+ranger captains	capitaines des gardes forestiers
+field marshal	maréchal
+field marshals	maréchaux
+chief justiciar	grand justicier
+chief justiciars	grands justiciers
+doyen	doyen
+doyenne	doyenne
+doyens	doyens
+doyennes	doyennes
+first sanctuary	premier sanctuaire
+first sanctuaries	premiers sanctuaires
+
+# Composed court positions (put together by a script on 2026-12-19)
+head executioner	bourreau en chef
+head executioners	bourreaux en chef
+head doctor	médecin en chef
+head doctors	médecins en chef
+head chef	cuisinier en chef
+head chefs	cuisiniers en chef
+head butler	majordome en chef
+head butlers	majordomes en chef
+head advisor	conseiller en chef
+head advisors	conseillers en chef
+head counselor	conseiller en chef
+head counselors	conseillers en chef
+head housekeeper	intendant en chef
+head housekeepers	intendants en chef
+head treasurer	trésorier en chef
+head treasurers	trésoriers en chef
+head chamberlain	chambellan en chef
+head chamberlains	chambellans en chef
+head cup-bearer	échanson en chef
+head cup-bearers	échansons en chef
+head keeper of the seal	garde des sceaux en chef
+head keepers of the seal	gardes des sceaux en chef
+head chancellor	chancelier en chef
+head chancellors	chanceliers en chef
+chief executioner	bourreau en chef
+chief executioners	bourreaux en chef
+chief doctor	médecin en chef
+chief doctors	médecins en chef
+chief butler	majordome en chef
+chief butlers	majordomes en chef
+chief advisor	conseiller en chef
+chief advisors	conseillers en chef
+chief counselor	conseiller en chef
+chief counselors	conseillers en chef
+chief housekeeper	intendant en chef
+chief housekeepers	intendants en chef
+chief treasurer	trésorier en chef
+chief treasurers	trésoriers en chef
+chief chamberlain	chambellan en chef
+chief chamberlains	chambellans en chef
+chief cup-bearer	échanson en chef
+chief cup-bearers	échansons en chef
+chief keeper of the seal	garde des sceaux en chef
+chief keepers of the seal	gardes des sceaux en chef
+chief chancellor	chancelier en chef
+chief chancellors	chanceliers en chef
+high executioner	grand bourreau
+high executioners	grands bourreaux
+high doctor	grand médecin
+high doctors	grands médecins
+high chef	grand cuisinier
+high chefs	grands cuisiniers
+high butler	grand majordome
+high butlers	grands majordomes
+high advisor	grand conseiller
+high advisors	grands conseillers
+high counselor	grand conseiller
+high counselors	grands conseillers
+high housekeeper	grand intendant
+high housekeepers	grands intendants
+high treasurer	grand trésorier
+high treasurers	grands trésoriers
+high chamberlain	grand chambellan
+high chamberlains	grands chambellans
+high cup-bearer	grand échanson
+high cup-bearers	grands échansons
+high keeper of the seal	grand garde des sceaux
+high keepers of the seal	grands gardes des sceaux
+high chancellor	grand chancelier
+high chancellors	grands chanceliers
+royal executioner	bourreau royal
+royal executioners	bourreaux royaux
+royal doctor	médecin royal
+royal doctors	médecins royaux
+royal chef	cuisinier royal
+royal chefs	cuisiniers royaux
+royal butler	majordome royal
+royal butlers	majordomes royaux
+royal advisor	conseiller royal
+royal advisors	conseillers royaux
+royal counselor	conseiller royal
+royal counselors	conseillers royaux
+royal housekeeper	intendant royal
+royal housekeepers	intendants royaux
+royal treasurer	trésorier royal
+royal treasurers	trésoriers royaux
+royal chamberlain	chambellan royal
+royal chamberlains	chambellans royaux
+royal cup-bearer	échanson royal
+royal cup-bearers	échansons royaux
+royal keeper of the seal	garde des sceaux royal
+royal keepers of the seal	gardes des sceaux royaux
+royal chancellor	chancelier royal
+royal chancellors	chanceliers royaux
+chief chef	chef cuisinier
+chief chefs	chefs cuisiniers
+head chef	chef cuisinier
+head chefs	chefs cuisiniers
+fire commissioner	commissaire des incendies
+fire commissioners	commissaires des incendies
+road commissioner	commissaire des routes
+road commissioners	commissaires des routes
+building commissioner	commissaire des bâtiments
+building commissioners	commissaires des bâtiments
+harvest commissioner	commissaire des moissons
+harvest commissioners	commissaires des moissons
+grain commissioner	commissaire des grains
+grain commissioners	commissaires des grains
+fire official	officier des incendies
+fire officials	officiers des incendies
+road official	officier des routes
+road officials	officiers des routes
+building official	officier des bâtiments
+building officials	officiers des bâtiments
+harvest official	officier des moissons
+harvest officials	officiers des moissons
+grain official	officier des grains
+grain officials	officiers des grains
+fire administrator	administrateur des incendies
+fire administrators	administrateurs des incendies
+road administrator	administrateur des routes
+road administrators	administrateurs des routes
+building administrator	administrateur des bâtiments
+building administrators	administrateurs des bâtiments
+harvest administrator	administrateur des moissons
+harvest administrators	administrateurs des moissons
+grain administrator	administrateur des grains
+grain administrators	administrateurs des grains
+fire caretaker	gardien des incendies
+fire caretakers	gardiens des incendies
+road caretaker	gardien des routes
+road caretakers	gardiens des routes
+building caretaker	gardien des bâtiments
+building caretakers	gardiens des bâtiments
+harvest caretaker	gardien des moissons
+harvest caretakers	gardiens des moissons
+grain caretaker	gardien des grains
+grain caretakers	gardiens des grains
+Labor	Travaux
+Justice	Justice
+
+# Save screen and menus (reviewed 2026-12-19)
+Manual save	Manuelle
+Save	Sauvegarder
+Save and continue playing	Sauvegarder et continuer
+Saving vehicles...	Sauvegarde des véhicules...
+Saving world	Sauvegarde du monde
+Saving civilized populations...	Sauvegarde des populations civilisées...
+Help!  Save me!	À l'aide ! Sauvez-moi !
+Joyous Wilds	Terres sauvages joyeuses
+Untamed Wilds	Terres sauvages indomptées
+Untamed wilds	Terres sauvages indomptées
+Compressed saves (recommended!)	Sauvegardes compressées (recommandé !)
+Military	Armée
+
+# Arena: narrow buttons
+Reset	Réinit.
+No team/side	Sans camp
+Quit	Quit.
+All of your progress since the last	Tout progrès depuis la dernière
+save will be lost.	sauvegarde sera perdu.

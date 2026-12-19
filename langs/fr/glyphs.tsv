@@ -1,0 +1,17 @@
+# Lettres absentes de la police CP437 de DF, rangées sur des cases que le jeu n'utilise pas
+# (les mêmes que la police française de dfint, dont le dictionnaire écrit ces octets).
+# case<TAB>caractère<TAB>recette<TAB>lettre 1<TAB>lettre 2
+#   accent   : capitale (lettre 1) surmontée de l'accent de la minuscule (lettre 2)
+#   ligature : deux lettres accolées
+B7	À	accent	A	à
+B6	Â	accent	A	â
+D4	È	accent	E	è
+D2	Ê	accent	E	ê
+D3	Ë	accent	E	ë
+D7	Î	accent	I	î
+D6	Ï	accent	I	ï
+B8	Ô	accent	O	ô
+BD	Ù	accent	U	ù
+BE	Û	accent	U	û
+AB	œ	ligature	o	e
+AC	Œ	ligature	O	E

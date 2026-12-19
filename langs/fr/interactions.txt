@@ -1,0 +1,267 @@
+# Names of the powers and curses DF makes up for each world (UTF-8): necromancers,
+# raised dead, ghouls, ghosts, sphere cults. They're built "adjective noun" by
+# the scripts in data/vanilla/vanilla_procedural/scripts/generators/interactions, the
+# "interactions" step of tools/build.py reads their lists and builds every combination with
+# this vocabulary, with the adjective after the noun, agreed
+#
+# N<TAB>English noun<TAB>noun<TAB>gender (m/f)     plural deduced (grammar.plural)
+# A<TAB>English adjective<TAB>masculine adjective   feminine and plurals deduced
+# C<TAB>English word<TAB>invariable complement     "of fear", "fear" -> "de la peur"
+# F<TAB>English name<TAB>translation               fixed names (IE_ARENA_NAME of the raws)
+# Build: py tools/build.py fr interactions dict
+
+F	Necromancer	Nécromancien
+F	Animated corpse	Cadavre animé
+F	Disturbed dead	Mort dérangé
+F	Cursed	Maudit
+F	Vampire	Vampire
+F	Werebeast	Bête-garou
+F	Werewolf	Loup-garou
+F	Infected ghoul	Goule infectée
+
+# raised dead, ghouls, ghosts
+N	one	être	m
+N	corpse	cadavre	m
+N	ghoul	goule	f
+N	zombie	zombie	m
+N	stalker	traqueur	m
+N	butcher	boucher	m
+N	hunter	chasseur	m
+N	slayer	tueur	m
+N	thrall	esclave	m
+N	haunt	revenant	m
+N	shade	ombre	f
+N	wraith	spectre	m
+N	spirit	esprit	m
+# sphere cults
+N	servant	serviteur	m
+N	follower	disciple	m
+N	cultist	cultiste	m
+N	worshipper	adorateur	m
+N	adept	adepte	m
+N	priest	prêtre	m
+N	cleric	clerc	m
+N	shaman	chaman	m
+N	lord	seigneur	m
+N	master	maître	m
+N	ancient	ancien	m
+N	elder	aîné	m
+
+A	risen	ressuscité
+A	dark	sombre
+A	pale	pâle
+A	returned	revenu
+A	hollow	creux
+A	cold	froid
+A	gaunt	décharné
+A	doomed	condamné
+A	empty	vide
+A	fallen	déchu
+A	fell	funeste
+A	cursed	maudit
+A	damned	damné
+A	lost	perdu
+A	ruined	ravagé
+A	dismal	lugubre
+A	fetid	fétide
+A	rotten	pourri
+A	putrid	putride
+A	corrupted	corrompu
+A	bitter	amer
+A	bleak	morne
+A	frozen	gelé
+A	faded	estompé
+A	faint	évanescent
+A	sallow	blafard
+A	forlorn	délaissé
+A	grim	sinistre
+A	wasting	dépérissant
+A	blighted	flétri
+A	infected	infecté
+A	diseased	malade
+A	poisoned	empoisonné
+A	tainted	souillé
+A	entombed	emmuré
+A	buried	enterré
+A	sanctified	sanctifié
+A	sacred	sacré
+A	profane	profane
+A	interred	inhumé
+A	blue	bleu
+A	bright	radieux
+A	deep	profond
+A	flowing	ruisselant
+A	golden	doré
+A	hidden	caché
+A	lunar	lunaire
+A	shining	étincelant
+A	shrouded	voilé
+A	sleeping	endormi
+A	verdant	verdoyant
+A	dread	terrible
+
+C	night	de la nuit
+C	sunless	sans soleil
+C	death	de la mort
+C	void	du néant
+C	plague	de la peste
+C	crypt	des cryptes
+C	tomb	des tombeaux
+C	once-resting	jadis en repos
+C	mausoleum	du mausolée
+C	coffin	du cercueil
+C	grave	de la tombe
+C	sepulcher	du sépulcre
+C	bark	de l'écorce
+C	of bark	de l'écorce
+C	below	d'en bas
+C	brine	de la saumure
+C	of brine	de la saumure
+C	bone	des os
+C	of bones	des os
+C	bronze	du bronze
+C	of bronze	du bronze
+C	cave	des grottes
+C	cavern	des cavernes
+C	chaos	du chaos
+C	of chaos	du chaos
+C	of change	du changement
+C	cloud	des nuages
+C	of clouds	des nuages
+C	of the clouds	des nuages
+C	crescent	du croissant
+C	crystal	de cristal
+C	of crystal	de cristal
+C	of crystals	des cristaux
+C	of darkness	des ténèbres
+C	dawn	de l'aube
+C	of dawn	de l'aube
+C	of the dawn	de l'aube
+C	day	du jour
+C	of death	de la mort
+C	of dread	de l'effroi
+C	dream	des rêves
+C	of dreams	des rêves
+C	earth	de la terre
+C	of earth	de la terre
+C	of eruptions	des éruptions
+C	fear	de la peur
+C	of fear	de la peur
+C	fire	du feu
+C	of fire	du feu
+C	flame	des flammes
+C	of flames	des flammes
+C	foam	de l'écume
+C	of foam	de l'écume
+C	fog	du brouillard
+C	of fog	du brouillard
+C	forest	de la forêt
+C	of forests	des forêts
+C	of the forest	de la forêt
+C	gale	de la bourrasque
+C	of gales	des bourrasques
+C	of the gale	de la bourrasque
+C	gem	des gemmes
+C	of gems	des gemmes
+C	of gold	de l'or
+C	grass	des herbes
+C	of grasses	des herbes
+C	of the grave	de la tombe
+C	of the heights	des hauteurs
+C	hurricane	de l'ouragan
+C	ice	de la glace
+C	of ice	de la glace
+C	inferno	de l'enfer
+C	iron	de fer
+C	of iron	de fer
+C	jewel	des joyaux
+C	of jewels	des joyaux
+C	lava	de la lave
+C	of lava	de la lave
+C	leaf	des feuilles
+C	of leaves	des feuilles
+C	light	de la lumière
+C	of light	de la lumière
+C	lightning	de la foudre
+C	of lightning	de la foudre
+C	maelstrom	du maelström
+C	magma	du magma
+C	of magma	du magma
+C	marsh	du marais
+C	of the marsh	du marais
+C	metal	du métal
+C	of metal	du métal
+C	mist	de la brume
+C	of mist	de la brume
+C	moon	de la lune
+C	of the moon	de la lune
+C	morning	du matin
+C	mountain	de la montagne
+C	of the mountain	de la montagne
+C	muck	de la fange
+C	mud	de la boue
+C	of the mud	de la boue
+C	nightmare	des cauchemars
+C	of nightmares	des cauchemars
+C	noon	de midi
+C	of noon	de midi
+C	of the noon	de midi
+C	ocean	de l'océan
+C	of oceans	des océans
+C	of the ocean	de l'océan
+C	of rains	des pluies
+C	rain	de la pluie
+C	of the rain	de la pluie
+C	peak	du pic
+C	of the peak	du pic
+C	ridge	de la crête
+C	root	des racines
+C	of root	des racines
+C	salt	du sel
+C	of salt	du sel
+C	sea	de la mer
+C	of seas	des mers
+C	of the sea	de la mer
+C	shadow	de l'ombre
+C	of shadow	de l'ombre
+C	silver	d'argent
+C	of silver	d'argent
+C	sky	du ciel
+C	of the sky	du ciel
+C	of sleep	du sommeil
+C	star	des étoiles
+C	of stars	des étoiles
+C	of the stars	des étoiles
+C	steel	d'acier
+C	of steel	d'acier
+C	stone	de pierre
+C	of stone	de pierre
+C	storm	de la tempête
+C	of storms	des tempêtes
+C	of the storm	de la tempête
+C	summit	du sommet
+C	sun	du soleil
+C	of the sun	du soleil
+C	swamp	du marécage
+C	of the swamp	du marécage
+C	terror	de la terreur
+C	of terror	de la terreur
+C	tidal	des marées
+C	of tides	des marées
+C	of the tide	de la marée
+C	tornado	de la tornade
+C	tree	des arbres
+C	of trees	des arbres
+C	of the trees	des arbres
+C	tunnel	des tunnels
+C	under	des profondeurs
+C	volcano	du volcan
+C	of volcanoes	des volcans
+C	water	de l'eau
+C	of water	de l'eau
+C	of the waters	des eaux
+C	wind	du vent
+C	of wind	du vent
+C	of the wind	du vent
+C	of branches	des branches
+C	of the eclipse	de l'éclipse

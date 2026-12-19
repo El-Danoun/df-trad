@@ -1,0 +1,40 @@
+# Hand fixes for DFHack texts (UTF-8): "exact English<TAB>French"
+# They win over ui_draft.tsv. Rebuild: py tools/build.py fr ui
+Gear Assembly	Engrenage
+Kennels	Chenil
++Finely Crafted+	+Bien fabriqué+
+Magma Forge	Forge à magma
+Magma Smelter	Fonderie à magma
+cut green glass	tailler le verre vert
+recheck conditions	revérifier les conditions
+No outstanding agreements	Aucun accord en cours
+Quickstart guide	Guide de démarrage
+Control panel	Panneau de contrôle
+Enter	Entrée
+Automation	Automatisation
+Bug Fixes	Correctifs
+Gameplay	Jeu
+UI Overlays	Surcouches
+Preferences	Préférences
+Enabled	Activés
+Autostart	Démarrage auto
+Mood:	Humeur :
+Long-term mood:	Humeur de fond :
+Last save:	Dernière sauvegarde :
+Weapon	Arme
+hostile	hostile
+armor stand	râtelier d'armure
+This stockpile contains no caged units.	Ce stock ne contient aucune unité en cage.
+Deliver key input to a viewscreen.	Envoyer des touches à un écran.
+female kids	petites femelles
+male kids	petits mâles
+Custom	Personnalisé
+XFrayedX	XEffilochéX
+xFrayedx	xEffilochéx
+XXTatteredXX	XXEnlambeauxXX
+Dump North	Jeter au nord
+Mat class	Classe de mat.
+Toggle enabled	Basculer
+Launch tool-specific config UI	Réglages de l'outil
+Show full tool help or run custom command	Aide de l'outil ou commande perso.
+These run in the background and help you manage your fort. They are always safe to enable, and allow you to concentrate on other aspects of gameplay that you find more enjoyable.	Ces outils tournent en arrière-plan et vous aident à gérer la forteresse. Ils peuvent toujours être activés sans risque et vous laissent vous consacrer aux parties du jeu que vous préférez.

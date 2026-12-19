@@ -1,0 +1,2009 @@
+# anglais	français	source
+      Maimed:	      Boiteux :	lua/plugins/sort.lua
+    Nobility:	    Noblesse :	lua/plugins/sort.lua
+   Officials:	   Sortir les officiels:	lua/plugins/sort.lua
+   Top stair type:	   Type d'escalier supérieur :	scripts/gui/design.lua
+   Uniformed:	   Uniforme :	lua/plugins/sort.lua
+  No conflicts  	  Dégager les conflits  	scripts/uniform-unstick.lua
+  Show:	  Afficher :	lua/plugins/sort/info.lua
+ Clutter:	 Encombrement :	scripts/gui/advfort.lua
+ Squad:	 Équipe :	lua/plugins/sort/info.lua
+ hide Planner 	 Masquer Planificateur 	lua/plugins/buildingplan/planneroverlay.lua
+ if they leave the map or	 si ils quittent la carte ou	scripts/internal/notify/notifications.lua
+ show Planner 	 Afficher Planificateur 	lua/plugins/buildingplan/planneroverlay.lua
+(now 	Aide** : Afficher 	scripts/gui/workflow.lua
+(off-site)	Gestion famille	scripts/gui/family-affairs.lua
+(optionally select an adult male)	(sélectionner un adulte mâle, optionnel)	scripts/gui/family-affairs.lua
+(or double click)	Cible	lua/plugins/orders.lua
+* denotes cultural default 	= valeur culturelle par défaut. 	scripts/internal/gm-unit/editor_beliefs.lua
+*Superior*	Supérieur	scripts/internal/caravan/common.lua
++Fine Crafted+	Artisanat fin	scripts/internal/caravan/common.lua
++Finely Crafted+	Artisanat fin	scripts/internal/caravan/pedestal.lua
+-Well Crafted-	Bien fabriqué	scripts/internal/caravan/common.lua
+2D fill enabled	Remplissage 2D activé	lua/plugins/burrow.lua
+32 mins ago	Aujourd'hui	jeu
+3D fill enabled	Remplissage 3D activé	lua/plugins/burrow.lua
+6 invaders	6 envahisseurs	jeu
+: <none>	: <aucun>	scripts/internal/gm-unit/editor_civilization.lua
+: Add	Ajouter	scripts/gui/workflow.lua
+: Add limit, 	Ajouter limite 	scripts/gui/workflow.lua
+: Back	Retour	lua/gui/buildings.lua
+: Back, 	Retour, 	scripts/gui/autogems.lua
+: Cancel, 	Annuler, 	scripts/gui/workflow.lua
+: Clear filters, 	Effacer filtres 	scripts/gui/autogems.lua
+: Clear, 	Effacer, 	scripts/gui/autogems.lua
+: Crafts	Création	scripts/gui/workflow.lua
+: Delete	Supprimer	scripts/gui/workflow.lua
+: Done	: Terminé	scripts/gui/autogems.lua
+: Input item, 	Sélectionner un objet, 	scripts/gui/workorder-details.lua
+: Material	Matériau	scripts/gui/workshop-job.lua
+: Material, 	Matériau, 	scripts/gui/workorder-details.lua
+: On map	Sur la carte	scripts/gui/autogems.lua
+: Prev/	Précédent	lua/plugins/buildingplan/planneroverlay.lua
+: Range	Aligner	scripts/gui/workflow.lua
+: Rock crystal, 	Gemme de cristal 	scripts/gui/autogems.lua
+: Same color, 	Couleur unie, 	scripts/gui/autogems.lua
+: Select	Sélectionner	lua/gui/buildings.lua
+: Select, 	Sélectionner, 	scripts/gui/workflow.lua
+: Severity Order	Niveau d'urgence	scripts/gui/workflow.lua
+: Specific	Cible	scripts/gui/workflow.lua
+: Status	Statut	scripts/gui/workflow.lua
+: Toggle all	Basculer tout	scripts/gui/autogems.lua
+: Toggle, 	Activer gemmes 	scripts/gui/autogems.lua
+: Traits	: Attributs	scripts/gui/workorder-details.lua
+: accept	Accepter	scripts/internal/advfort/advfort_items.lua
+: add	Ajouter	scripts/internal/advfort/advfort_items.lua
+: add level 	Ajouter niveau 	scripts/internal/gm-unit/editor_skills.lua
+: back 	Retourner 	scripts/internal/gm-unit/editor_body.lua
+: cancel	Annuler	scripts/internal/advfort/advfort_items.lua
+: create wound 	Infliger une blessure 	scripts/internal/gm-unit/editor_wounds.lua
+: cycle selected 	Tourner la sélection 	scripts/internal/gm-unit/editor_orientation.lua
+: edit feature 	: modifier couleur 	scripts/internal/gm-unit/editor_colors.lua
+: edit modifier 	Modifier 	scripts/internal/gm-unit/editor_body.lua
+: edit value 	Modifier croyance 	scripts/internal/gm-unit/editor_beliefs.lua
+: edit wound 	Soigner blessure 	scripts/internal/gm-unit/editor_wounds.lua
+: fast scroll	Défilement rapide	lua/plugins/stocks.lua
+: manually enter	entrer manuellement	scripts/internal/gm-unit/editor_civilization.lua
+: raise 	Élever 	scripts/internal/gm-unit/editor_beliefs.lua
+: randomise color	Réinitialiser couleurs	scripts/internal/gm-unit/editor_colors.lua
+: randomise selected	Randomiser la sélection	scripts/internal/gm-unit/editor_body.lua
+: randomise selected 	: randomiser croyances sel. 	scripts/internal/gm-unit/editor_beliefs.lua
+: reduce	Réduire	scripts/internal/gm-unit/editor_beliefs.lua
+: reduce 	Réduire 	scripts/internal/gm-unit/editor_body.lua
+: remove	Supprimer	scripts/internal/advfort/advfort_items.lua
+: remove level 	Retirer niveau 	scripts/internal/gm-unit/editor_skills.lua
+: reset counter 	Réinitialiser compteur 	scripts/internal/gm-unit/editor_counters.lua
+: select feature 	Sélectionner 	scripts/internal/gm-unit/editor_body.lua
+: select from list	Sélectionner une civilisation	scripts/internal/gm-unit/editor_civilization.lua
+: set attribute 	Définir attribut 	scripts/internal/gm-unit/editor_attributes.lua
+: set counter 	Définir compteur 	scripts/internal/gm-unit/editor_counters.lua
+: set max attribute 	Définir attribut max 	scripts/internal/gm-unit/editor_attributes.lua
+: set to caste average	: définir sur moyenne caste	scripts/internal/gm-unit/editor_personality.lua
+: set to cultural default	: définir par défaut culturel	scripts/internal/gm-unit/editor_beliefs.lua
+: set to current civ (	: définir sur civ act.	scripts/internal/gm-unit/editor_civilization.lua
+: set to other (-1, usually enemy)	: définir sur autre (-1, ennemi)	scripts/internal/gm-unit/editor_civilization.lua
+: show learned only 	Afficher les compétences apprises seulement 	scripts/internal/gm-unit/editor_skills.lua
+<no item>	Aucun objet	scripts/gui/gm-editor.lua
+<none, advfort disabled>	<aucun, advfort désactivé>	scripts/gui/advfort.lua
+<none, changes will not persist>	<aucune, les modifs ne persisteront>	scripts/gui/advfort.lua
+<none>	Créer	scripts/internal/gm-unit/editor_civilization.lua
+<unlearned>	Désappris	scripts/internal/gm-unit/editor_skills.lua
+>>"More" indicator	Indicateur "Plus	scripts/gui/settings-manager.lua
+>>Enable ARB_sync (unstable)	>>Activer ARB_sync (instable)	scripts/gui/settings-manager.lua
+>>Enable vertical synchronization	Activer la synchronisation verticale	scripts/gui/settings-manager.lua
+>>Font (fullscreen)	Police (plein écran)	scripts/gui/settings-manager.lua
+>>Font (windowed)	Police (fenêtré)	scripts/gui/settings-manager.lua
+>>Fullscreen X dimension (columns)	Taille X en plein écran (colonnes)	scripts/gui/settings-manager.lua
+>>Fullscreen Y dimension (rows)	Hauteur plein écran (lignes)	scripts/gui/settings-manager.lua
+>>Key acceleration delay	>>Délai de répét. touches	scripts/gui/settings-manager.lua
+>>Maximum key acceleration (multiple)	>>Vitesse max. des touches (multiplicateur)	scripts/gui/settings-manager.lua
+>>Single-buffer	>>Mémoire unique	scripts/gui/settings-manager.lua
+>>Texture value behavior	>>Comportement des valeurs text.	scripts/gui/settings-manager.lua
+>>Use custom cursor	Utiliser curseur personnalisé	scripts/gui/settings-manager.lua
+>>Volume	Volume	scripts/gui/settings-manager.lua
+>>Windowed X dimension (columns)	>>Taille X (colonnes, fenêtre)	scripts/gui/settings-manager.lua
+>>Windowed Y dimension (rows)	Hauteur en fenêtre (lignes)	scripts/gui/settings-manager.lua
+A basic GUI example script.	Ex. script GUI basique.	jeu
+A collection of tweaks and bugfixes.	Une coll. de tweaks et correctifs.	jeu
+A collection of useful adventure mode tools.	Une collection d'outils utiles pour le mode aventure.	jeu
+A location	Emplacement	scripts/gui/rename.lua
+A squad	Renommer une équipe	scripts/gui/rename.lua
+A unit	Renommer une unité	scripts/gui/rename.lua
+Action:	Action :	scripts/gui/aquifer.lua
+Activate a DFHack tool that has some persistent effect.	Activer un outil DFHack ayant un effet persistant.	jeu
+Active Mods	Mods actifs	scripts/gui/mod-manager.lua
+Add	Ajouter	scripts/gui/aquifer.lua
+Add   	Ajouter   	scripts/gui/liquids.lua
+Add and remove syndromes from units.	Ajouter et retirer des syndromes aux unités.	jeu
+Add command	Ajouter commande	scripts/gui/quickcmd.lua
+Add crafting recipes to a civ.	Ajouter recettes à une civ.	jeu
+Add information on beds and bedrooms to the status screen.	Ajouter infos sur lits/chambres à l’écran statut.	jeu
+Add limit	Ajouter une limite	scripts/gui/workflow.lua
+Add marker:	Ajouter marqueur:	scripts/gui/quickfort.lua
+Add objects and reactions into an existing world.	Ajouter des objets et réactions dans un monde existant.	jeu
+Add options to tamed animals view sheet.	Ajouter des options à la fiche des bêtes domestiques.	lua/plugins/zone.lua
+Add or remove items from the build sidebar menus.	Objets : ajouter/supprimer dans les menus latéraux de config.	jeu
+Add pages to written content that have no pages.	Ajouter des pages au contenu écrit sans pages.	jeu
+Add poisons and magical effects to weapons.	Ajouter des poisons et des effets magiques aux armes.	jeu
+Add selected unit as lover	Ajouter l’unité sel. comme amant.	scripts/gui/family-affairs.lua
+Add, remove, or modify aquifers.	Nappes : ajouter, supprimer ou modifier.	jeu
+Adds a UI to the Workers tab for vanilla workshop labor restrictions.	Ajoute une interface à l'onglet Travailleurs pour les restrictions de travail des ateliers par défaut.	lua/plugins/orders.lua
+Adds a button for activating a civilian alert when the squads panel is open.	Ajoute un bouton pour activer une alerte civile lorsque le panneau des équipes est ouvert.	scripts/gui/civ-alert.lua
+Adds a button for renaming newly generated worlds.	Ajoute un bouton pour renommer les mondes auto-générés.	scripts/gui/rename.lua
+Adds a button to retire unneeded locations to the location details screen.	Ajoute un bouton pour retirer les emplacements inutiles à l'écran des détails de l'emplacement.	lua/plugins/zone.lua
+Adds a button to the erase toolbar to open the mass removal tool.	Ajoute un bouton à la barre d'outils d'effacement pour ouvrir l'outil de suppression massive.	scripts/gui/mass-remove.lua
+Adds a button to the toolbar at the bottom left corner of the screen for launching gui/sitemap.	Ajoute un bouton à la barre d'outils en bas à gauche de l'écran pour lancer l'interface carte des zones.	scripts/gui/sitemap.lua
+Adds a button to the work order details page to tell the manager to recheck conditions.	Forcer le gestionnaire à revérifier les conditions	lua/plugins/orders.lua
+Adds a button to view death cause on the dead/missing tab.	Ajoute un bouton « cause mort » dans l’onglet morts/portés disparus.	lua/plugins/sort/deathcause_button.lua
+Adds a hotkey to the vanilla units screen to launch the DFHack units interface.	Ajoute un raccourci à l'écran des unités par défaut pour lancer l'interface des unités de DFHack.	scripts/gui/manipulator.lua
+Adds a link to launch the animal assignment UI to cages and chains.	Ajoute un lien pour lancer l'interface d'affectation des animaux aux cages et chaînes.	lua/plugins/zone.lua
+Adds a link to launch the animal assignment UI to pastures and ponds.	Ajoute un lien pour lancer l'interface d'affectation des animaux aux pâturages et points d'eau.	lua/plugins/zone.lua
+Adds a link to suspended building panels for enabling suspendmanager.	Ajoute un lien vers les panneaux de construction suspendus pour activer le gestionnaire de suspension.	lua/plugins/suspendmanager.lua
+Adds a link to the equip screen to fix equipment conflicts.	Ajoute un lien à l'écran d'équip. pour corriger les conflits d'équip.	scripts/uniform-unstick.lua
+Adds a link to the mod selection screen for accessing the mod manager.	Ajoute un lien vers l'écran de sélection des mods pour accéder au gestionnaire de mods.	scripts/gui/mod-manager.lua
+Adds a panel to unbuilt buildings indicating whether a dwarf is on their way to build.	Ajoute un panneau aux bâtiments non construits indiquant si un nain est en route pour les construire.	scripts/prioritize.lua
+Adds a scrollbar (if necessary) to the list of starting dwarves.	Ajoute une barre de défilement (si nécessaire) à la liste des nains de départ.	scripts/startdwarf.lua
+Adds a search box to find and navigate to matching manager orders.	Ajoute une zone de recherche pour trouver et accéder aux ordres de gestionnaire correspondants.	lua/plugins/orders.lua
+Adds a thought to the selected unit.	Ajoute une pensée à l'unité sélectionnée.	jeu
+Adds a toggle for recreational crafting to Craftdwarf's workshops.	Ajoute un interrupteur pour le travail de loisir dans les ateliers de Craftdwarf.	scripts/idle-crafting.lua
+Adds a tooltip that shows the selected dimensions when drawing boxes.	Affiche les dimensions sélectionnées dans une infobulle lors du dessin de rectangles.	scripts/gui/design.lua
+Adds autofarm controls to the farm plot info sheet.	Ajoute les contrôles auto à la fiche du champ agricole.	lua/plugins/autofarm.lua
+Adds buttons to the embark difficulty screen for saving and restoring settings.	Ajoute des boutons à l'écran de difficulté d'embarquement pour sauvegarder et restaurer les réglages.	scripts/gui/settings-manager.lua
+Adds buttons to the fort difficulty screen for saving and restoring settings.	Ajoute des boutons à l'écran de difficulté de la forteresse pour sauvegarder et restaurer les réglages.	scripts/gui/settings-manager.lua
+Adds buttons to the standing orders screen for saving and restoring settings.	Ajoute des boutons à l'écran des ordres permanents pour sauvegarder et restaurer les réglages.	scripts/gui/settings-manager.lua
+Adds buttons to the work details screen for saving and restoring settings and for controlling labor automation.	Ajoute des boutons à l'écran des détails de travail pour sauvegarder et restaurer les réglages et pour contrôler l'automatisation des travaux.	scripts/gui/settings-manager.lua
+Adds confirmation dialogs for destructive actions.	Ajoute des confirmations pour les actions destructrices.	jeu
+Adds convenience functions for working with bins to the trade screen.	Ajoute des fonctions pratiques pour manipuler les bacs à l'écran de commerce.	scripts/internal/caravan/trade.lua
+Adds extended export progress bar to the legends main screen.	Ajoute une barre de progression étendue à l'exportation des légendes sur l'écran principal.	scripts/internal/exportlegends/asyncexport.lua
+Adds filter capabilities to the conviction screen.	Ajoute des capacités de filtre à l'écran des convictions.	lua/plugins/sort/info.lua
+Adds filter capabilities to the interrogation screen.	Ajoute des fonctionnalités de filtre à l'écran d'interrogatoire.	lua/plugins/sort/info.lua
+Adds filter capabilities to the squad assignment panel.	Ajoute des capacités de filtre au panneau d'affectation des équipes.	lua/plugins/sort.lua
+Adds filter capabilities to the work animal assignment screen.	Ajoute des fonctionnalités de filtre à l'écran d'affectation des animaux de travail.	lua/plugins/sort/info.lua
+Adds flood fill and 3D box select functionality to burrow designations.	Ajoute la remplissage par inondation et la sélection de boîte 3D aux désignations de terriers.	lua/plugins/burrow.lua
+Adds import, export, and other functions to the manager orders screen.	Ajoute des fonctions d'import, d'export et autres à l'écran des ordres du gestionnaire.	lua/plugins/orders.lua
+Adds info tooltips that follow units or appear when you hover the mouse.	Ajoute des infobulles d’infos qui suivent les unités ou apparaissent au survol de la souris.	lua/plugins/spectate.lua
+Adds information about unit preferences to the elevate unit to barony screen.	Ajoute des informations sur les préférences de l'unité à l'écran d'élévation de l'unité en baronnie.	lua/plugins/sort/diplomacy.lua
+Adds information to planned buildings about what materials are still needed.	Affiche les matériaux manquants pour les constructions planifiées.	lua/plugins/buildingplan/inspectoroverlay.lua
+Adds information to suspended building panels about why it is suspended.	Ajoute des informations sur les panneaux de construction suspendues concernant la raison de la suspension.	lua/plugins/suspendmanager.lua
+Adds keywords to conversation entries.	Ajoute mots-clés aux entrées de conv.	scripts/internal/advtools/convo.lua
+Adds link to the display furniture building panel to launch the DFHack display assignment UI.	Ajoute un lien au panneau des meubles d'affichage pour lancer l'interface d'affectation DFHack.	scripts/internal/caravan/pedestal.lua
+Adds link to the trade goods screen to launch the DFHack trade goods UI.	Ajoute un lien vers l'écran des marchandises commerciales pour lancer l'interface DFHack des marchandises commerciales.	scripts/internal/caravan/movegoods.lua
+Adds link to the trade screen to launch the DFHack trade UI.	Ajoute un lien vers l’écran de commerce pour lancer l’UI de commerce DFHack.	scripts/internal/caravan/trade.lua
+Adds link to trade depot building to launch the DFHack trade goods UI.	Ajoute un lien vers l'atelier dépôt commercial pour lancer l'interface des marchandises commerciales de DFHack.	scripts/internal/caravan/movegoods.lua
+Adds mechanism selection capabilities to the link lever/pressure plate screens.	Ajoute la sélection des mécanismes aux écrans des leviers de liaison/plaques de pression.	lua/plugins/buildingplan/mechanisms.lua
+Adds productivity actions to the stocks page.	Ajoute des actions de productivité à la page des stocks.	lua/plugins/stocks.lua
+Adds quick toggles for groups of trade agreement items.	Ajoute des bascules pour les groupes d’objets des accords commerciaux.	scripts/internal/caravan/tradeagreement.lua
+Adds search and filter capabilities to the temple and guildhall establishment screens.	Ajoute des fonctionnalités de recherche et de filtre aux écrans d'établissement de temples et de guildes.	lua/plugins/sort/locationselector.lua
+Adds search and filter functionality to info screens.	Ajoute recherche et filtres aux écrans d’info.	lua/plugins/sort/info.lua
+Adds search and filter functionality to the slab engraving panel.	Ajoute la fonctionnalité de recherche et de filtre au panneau de gravure des dalles.	lua/plugins/sort/slab.lua
+Adds search and sort functionality to the elevate unit to barony screen.	Ajoute la fonctionnalité de recherche et de tri à l'écran d'élévation d'unité au rang de baronnie.	lua/plugins/sort/diplomacy.lua
+Adds search functionality to the artifact list on the world raid screen.	Ajoute la fonctionnalité de recherche à la liste des artefacts sur l'écran des raids mondiaux.	lua/plugins/sort/world.lua
+Adds search functionality to the noble assignment page.	Ajoute la recherche à la page d'affectation des nobles.	lua/plugins/sort/info.lua
+Adds search functionality to the places overview screens.	Ajoute la fonctionnalité de recherche aux écrans d'aperçu des lieux.	lua/plugins/sort/places.lua
+Adds search functionality to the unit assignment screens.	Ajoute la recherche aux écrans d'affectation des unités.	lua/plugins/sort/unitselector.lua
+Adds sort and annotation capabilities to the squad assignment panel.	Ajoute des fonctionnalités de tri et d'annotation au panneau d'affectation des équipes.	lua/plugins/sort.lua
+Adds spectate widgets to the vanilla follow panel.	Ajoute des widgets spectateur au panneau de suivi natif.	lua/plugins/spectate.lua
+Adds the ability to filter historical figures by race in legends mode.	Ajoute la possibilité de filtrer les figures historiques par race en mode légendes.	scripts/internal/exportlegends/racefilter.lua
+Adds toggle to pets screen for autoretraining partially trained pets.	Ajoute un interrupteur à l'écran des animaux domestiques pour la formation automatique des animaux partiellement formés.	lua/plugins/logistics.lua
+Adds warning to the trade screen when you are about to offend the elves.	Ajoute un avertissement à l'écran de commerce lorsque vous risquez d'offenser les elfes.	scripts/internal/caravan/trade.lua
+Adds widget for toggling gear assemblies.	Ajoute widget pour basculer les assemblages d'équip.	scripts/machine-toggle.lua
+Adds widgets for reconfiguring pressure plates after construction.	Ajoute des widgets pour reconfigurer les plaques de pression après construction.	scripts/machine-toggle.lua
+Adds widgets for reconfiguring rollers after construction.	Ajoute des widgets pour reconfigurer les rouleaux après construction.	scripts/trackstop.lua
+Adds widgets for reconfiguring trackstops after construction.	Ajoute des widgets pour reconfigurer les arrêts de voie ferrée après construction.	scripts/trackstop.lua
+Adds widgets to the dig interface to allow uninterrupted digging through warm and damp tiles.	Ajoute des widgets à l'interface de creusement pour permettre le creusement ininterrompu à travers des dalles chaudes et humides.	lua/plugins/dig.lua
+Adjust a unit's beliefs and values.	Modif. croyances/valeurs d'une unité.	jeu
+Adjust a unit's cave adaptation level.	Ajuster le niveau d'adaptation à la grotte d'une unité.	jeu
+Adjust a unit's facets and traits.	Modif. facettes/traits d'une unité.	jeu
+Adjust a unit's goals and dreams.	Modif. objectifs & rêves d'une unité.	jeu
+Adjust a unit's skills.	Ajust. compétences d'une unité.	jeu
+Adjust characteristics of a unit according to saved profiles.	Appliquer les caractéristiques d'une unité selon les profils enregistrés.	jeu
+Adjust dwarves' skills when embarking.	Ajuster les compétences des nains au départ.	jeu
+Adjust input materials and traits for workorders.	Ajuster les mat. et traits d'entrée pour les ordres de trav.	jeu
+Adjust physical and mental attributes.	Ajuste les attributs physiques et mentaux.	jeu
+Adjust properties of caravans on the map.	Ajuster les propriétés des caravanes sur la carte.	jeu
+Adjust the input materials used for a job at a workshop.	Ajuster les matériaux d'entrée utilisés pour un travail à un atelier.	jeu
+Adopt      	Adopter      	lua/plugins/zone.lua
+Advanced	Avancé	scripts/gui/workflow.lua
+Advanced filter:	Filtre avancé :	scripts/internal/caravan/common.lua
+Advanced item filters	Filtrage avancé des objets	scripts/internal/caravan/predicates.lua
+Advanced logistics settings	Réglages avancés de la logistique	lua/plugins/stockpiles.lua
+Adventure as any living historical figure.	Vivre comme une figure historique vivante.	jeu
+Affect built	Affecté construit	scripts/gui/mass-remove.lua
+Affect built and planned	Supprimer constr. et plans affectés.	scripts/gui/mass-remove.lua
+Affect planned	Planifier l'affectation	scripts/gui/mass-remove.lua
+After resolving conflicts, be sure to click the "Update equipment" button to reassign new equipment!	Après résolution des conflits, n’oubliez pas de cliquer sur le bouton **« Mettre à jour l’équipement »** pour réattribuer le nouvel équipement !	scripts/uniform-unstick.lua
+All	Tout	lua/plugins/sort/info.lua
+All clear! Citizens return to normal	Alerte levée ! Citoyens en mode normal.	scripts/gui/civ-alert.lua
+All syndromes	Syndromes	scripts/gui/unit-syndromes.lua
+All units	Tous les nains	scripts/gui/unit-syndromes.lua
+Allow animals to be treated at hospitals.	Autoriser le traitement des animaux à l'infirmerie.	jeu
+Allow autochop to chop trees in this burrow	Autoriser l'auto-découpage des arbres dans ce terrier	scripts/gui/autochop.lua
+Allow bugged instruments to be interacted with again.	Réactiver les instruments défectueux.	jeu
+Allow bugged written materials to be interacted with again.	Réactiver les matériaux écrits défectueux.	jeu
+Allow discarded water buckets and clogged wells to be used again.	Réutiliser les seaux d'eau jetés et les puits bouchés.	scripts/internal/control-panel/registry.lua
+Allow discarded water buckets to be used again.	Réutiliser les seaux d'eau jetés.	jeu
+Allow doors that are stuck open to close.	Autoriser les portes bloquées ouvertes à se fermer.	jeu
+Allow dwarves to emigrate from the fortress when stressed.	Autoriser les nains à émigrer de la forteresse lorsqu'ils sont stressés.	jeu
+Allow dwarves to independently craft objects when they have the need.	Permettre aux nains de fabriquer indépendamment des objets lorsqu'ils en ont besoin.	jeu
+Allow idle dwarves to satisfy crafting needs:	Autoriser les nains inactifs à combler les besoins de **craft.** :	scripts/idle-crafting.lua
+Allow immortals to satisfy their cravings for food and drink.	Permettre aux immortels de satisfaire leurs envies de nourriture et de boisson.	jeu
+Allow pressure plates to measure power.	Activer les plaques de pression pour mesurer l'énergie.	jeu
+Allow resizing window	Autoriser redim. fen.	scripts/gui/settings-manager.lua
+Allow squads and messengers to rescue lost squads.	Autoriser les équipes et messagers à secourir les équipes perdues.	jeu
+Allow stuck offscreen units to enter the map.	Autoriser les unités bloquées hors écran à entrer en carte.	jeu
+Allows an adventurer to consume sapient corpses.	Permet à un aventurier de consommer des cadavres sapients.	jeu
+Allows editing of unit nicknames on the embark preparation screen.	Permet de modifier les surnoms des unités sur l'écran de préparation de l'embarquement.	scripts/gui/rename.lua
+Allows freeing unlinked mechanisms from buildings.	Libérer les mécanismes non liés des bâtiments.	lua/plugins/buildingplan/unlink_mechanisms.lua
+Allows items crafted from organic materials to wear out over time.	Permet aux objets fabriqués à partir de matériaux organiques de s’user avec le temps.	scripts/internal/control-panel/registry.lua
+Allows unlinking mechanisms and pulling linked levers from buildings.	Détacher les mécanismes et retirer les leviers liés depuis les bâtiments.	lua/plugins/buildingplan/unlink_mechanisms.lua
+Allows you to embark as any civilisation, including dead and non-dwarven ones.	Embarquer comme n'importe quelle civilisation, y compris mortes ou non-naines.	jeu
+Also export DFHack extended legends data:	Exporter aussi les légendes étendues de DFHack :	scripts/internal/exportlegends/asyncexport.lua
+Alt	Cible	scripts/gui/spectate.lua
+Alter a unit's romantic inclinations.	Modif. penchants romantiques d'une unité.	jeu
+Alter the fire rate of ranged weapons.	Modifier le taux de tir des armes à distance.	jeu
+Always pause the game when a DFHack tool window is shown (you can still unpause afterwards).	Toujours mettre le jeu en pause quand une fenêtre d'outil DFHack est affichée (vous pouvez reprendre ensuite).	scripts/internal/control-panel/registry.lua
+Always prompt before embark	Confirmer avant embarquement ?	scripts/gui/settings-manager.lua
+Ammo	Munitions	scripts/internal/quickfort/place.lua
+Amount	Quantité	lua/plugins/buildingplan/itemselection.lua
+An artifact	Renommer un artefact	scripts/gui/rename.lua
+An example lua script.	Exemple de script Lua.	jeu
+Animal	Placer bétail	scripts/internal/quickfort/place.lua
+Animal Training	Entraînement animal	scripts/internal/quickfort/zone.lua
+Animal Trap	Piège à bêtes	scripts/internal/quickfort/build.lua
+Animal and prisoner assignment	Affectation animaux/prisonniers	lua/plugins/zone.lua
+Animals	Créatures	lua/plugins/sort/info.lua
+Annotates suspended buildings with a visible marker.	Ajoute des marqueurs visibles aux bâtiments suspendus.	lua/plugins/suspendmanager.lua
+Annotates units with how many work animals they have assigned on the assign work animal screen.	Ajoute des annotations aux unités indiquant le nombre d'animaux de travail qui leur sont assignés à l'écran d'affectation des animaux de travail.	lua/plugins/sort/info.lua
+Announcement display length (adv mode)	Durée d'affichage des annonces (mode avancé)	scripts/gui/settings-manager.lua
+Any	Boutons	lua/plugins/buildingplan/mechanisms.lua
+Applies or removes binary patches.	Applique/retire les correctifs binaires.	jeu
+Apply	Appliquer	scripts/gui/autochop.lua
+Apply layout blueprints to your fort.	Appliquer les plans bleus à votre fort.	jeu
+Apply saved settings for new embarks:	Appliquer régl. sauvegardés aux embarks :	scripts/gui/settings-manager.lua
+Apply to entire level now	Appliquer à tout le niveau maintenant	scripts/gui/aquifer.lua
+Aquifer	Aquifère	scripts/gui/aquifer.lua
+Aquifers and damp tiles are revealed.	Nappes phréatiques et zones humides révélées.	scripts/gui/reveal.lua
+Archery Range	Tir à l'arc	scripts/internal/quickfort/zone.lua
+Archery Target	Cible d'archerie	scripts/internal/quickfort/build.lua
+Area 	Zone liquide 	scripts/gui/liquids.lua
+Area: 	Zone : 	scripts/gui/design.lua
+Areas with event triggers are kept hidden to avoid spoilers.	Zones avec déclencheurs d'événements masquées pour éviter les spoilers.	scripts/gui/reveal.lua
+Areas with hidden secrets have been revealed.	Zones avec secrets cachés révélées.	scripts/gui/reveal.lua
+Armok's Sandbox	Boîte à outils Armok	scripts/gui/sandbox.lua
+Armor	Équipement	scripts/internal/quickfort/place.lua
+Armor Stand	Poste d'armure	scripts/internal/quickfort/build.lua
+Artifact	Objet	lua/plugins/buildingplan/filterselection.lua
+Ashery	Foyer	scripts/internal/quickfort/build.lua
+Ask for the whereabouts of the 	Demander l'emplacement du 	scripts/internal/advtools/convo.lua
+Assign all/none	Tout sélectionner	lua/plugins/zone.lua
+Assign items for display	Afficher les objets assignés	scripts/internal/caravan/pedestal.lua
+Assign minecart:	Assigner wagonnet :	scripts/gui/quantum.lua
+Assign minecarts to hauling routes.	Assigner wagons aux routes de transport.	jeu
+Assigned elsewhere	Affecté ailleurs	scripts/internal/caravan/pedestal.lua
+Assigned here	Zone assignée ici	lua/plugins/zone.lua
+Assigns citizens to a military squad until they have fulfilled their need for Martial Training This script automatically assigns citizens with the need for military training to designated training squads.	Fichier : jeu	jeu
+Attack chance	Chance d'attaque	scripts/agitation-rebalance.lua
+Attributes editor	Éditeur d'attributs	scripts/internal/gm-unit/editor_attributes.lua
+Auto	Plan	lua/plugins/buildingplan/planneroverlay.lua
+Auto-assign egg-laying female pets to nestbox zones.	Auto-attribuer femelles pondeuses (pets) aux zones nid.	jeu
+Auto-commit on click:	Engager auto-clic :	scripts/gui/design.lua
+Auto-harvest trees when low on stockpiled logs.	Rass. auto les arbres quand stockpile bois bas.	jeu
+Auto-manage fishing labors to control your stock of fish.	Auto-gère les travaux de pêche pour contrôler votre stock de poissons.	jeu
+Autoassign to holder of role:	Autoattribuer au titulaire du rôle :	lua/plugins/preserve-rooms.lua
+Autobutcher	Abattoir auto	scripts/gui/autobutcher.lua
+Autobutcher is	Boucherie auto	scripts/gui/autobutcher.lua
+Autochop	Couper auto	scripts/gui/autochop.lua
+Autochop is	Autocoupe	scripts/gui/autochop.lua
+Autocorrect	Corriger automatiquement	scripts/gui/tiletypes.lua
+Autodetect	Détecter	scripts/gui/blueprint.lua
+Autodump	Autosauvegarde	scripts/gui/autodump.lua
+Autofarm	Autoculture	scripts/gui/autofarm.lua
+Autofarm is	Autofarm	scripts/gui/autofarm.lua
+Autofish	Pêcher auto	scripts/gui/autofish.lua
+Autofish is	Pêcher auto	scripts/gui/autofish.lua
+Automated spectator mode.	Mode spectateur automatisé.	jeu
+Automatically allocate new z-levels of sky.	Allouer auto. les niveaux-z du ciel.	jeu
+Automatically assign labors. Runs in the mode selected on the work details screen or with the mode command (legacy autolabor, modern labormanager, or starvation-only monitor).	Gérer automatiquement les travaux.	scripts/internal/control-panel/registry.lua
+Automatically assign trainers to partially trained livestock so they don't revert to wild.	Assigner automatiquement les dresseurs au bétail partiellement dressé pour qu’il ne redevienne pas sauvage.	scripts/internal/control-panel/registry.lua
+Automatically assign units with training needs to training squads. 	Assigner automatiquement les unités ayant besoin d'entraînement aux équipes d'entraînement. 	scripts/internal/control-panel/registry.lua
+Automatically boost the priority of important job types.	Augmenter automatiquement la priorité des types de travail importants.	jeu
+Automatically butcher excess livestock.	Abattre automatiquement le bétail en excès.	jeu
+Automatically cut rough gems.	Couper auto. gemmes brutes.	jeu
+Automatically engrave slabs for ghostly citizens.	Graver automatiquement les dalles pour les citoyens fantômes.	jeu
+Automatically keep your dwarves in fresh clothing.	Maintenir automatiquement vos nains vêtus d'habits frais.	jeu
+Automatically manage clothing work orders.	Gérer auto. les ordres de vêtements.	jeu
+Automatically manage dwarf labors (legacy labor matrix mode).	Gérer automatiquement les travaux des nains (mode matrice de travail hérité).	jeu
+Automatically manage dwarf labors (work detail mode).	Gérer auto. les travaux des nains (mode détail).	jeu
+Automatically manage farm crop selection.	Gestion auto. des cultures de la ferme.	jeu
+Automatically mark and route items in monitored stockpiles.	Marquer et router automatiquement les objets dans les stocks surveillés.	jeu
+Automatically milk and shear animals.	Traire et tondre automatiquement les animaux.	jeu
+Automatically milk creatures that are ready for milking.	Traire automatiquement les créatures prêtes à être traites.	scripts/internal/control-panel/registry.lua
+Automatically set labors	Définir auto. les travaux	scripts/gui/settings-manager.lua
+Automatically shear creatures that are ready for shearing.	Tondre automatiquement les créatures prêtes à être tondues.	scripts/internal/control-panel/registry.lua
+Automatically toggle seed cooking based on quantity available.	Basculer automatiquement la cuisson des graines en fonction de la quantité disponible.	jeu
+Automation	Automatisation	scripts/gui/settings-manager.lua
+Autoretrain livestock:	Réentraîner bétail auto :	lua/plugins/logistics.lua
+Autosave	Enregistrer auto	scripts/gui/settings-manager.lua
+Autostart	Démarrer auto	scripts/gui/settings-manager.lua
+Autotraining is	Entraînement automatique	scripts/gui/autotraining.lua
+Autowatch is	Autowatch	scripts/gui/autobutcher.lua
+Back	Retour	lua/gui/materials.lua
+Backend for Armok Vision.	Backend pour Vision d'Armok.	jeu
+Ballista	Catapulte	scripts/gui/siegemanager.lua
+Ballista part	Canon baliste	lua/plugins/buildingplan.lua
+Barracks	Caserne	scripts/internal/quickfort/zone.lua
+Bars	Barres	lua/plugins/buildingplan/filterselection.lua
+Bars and Blocks	Bâtons et Blocs	scripts/internal/quickfort/place.lua
+Baseline dig priority:	Priorité creus. de base :	scripts/gui/quickfort.lua
+Bed	Lit	scripts/internal/quickfort/build.lua
+Bedroom	Chambre	scripts/internal/quickfort/zone.lua
+Bedroom status	Chambre à coucher	scripts/gui/extended-status.lua
+Bedrooms	Chambres	scripts/gui/extended-status.lua
+Beliefs editor	Croyances	scripts/internal/gm-unit/editor_beliefs.lua
+Bins:	Bacs :	scripts/internal/caravan/trade.lua
+Bless units with superior stats and traits.	Bénir les unités (stats/traits sup.).	jeu
+Blocks	Blocs	lua/plugins/buildingplan/filterselection.lua
+Blueprint	Plan de construction	scripts/gui/blueprint.lua
+Blueprint completed	Plan de construction terminé	scripts/gui/blueprint.lua
+Blueprint:	Plan de construction :	scripts/gui/quickfort.lua
+Blueprints applied	Plan appliqué	scripts/internal/quickfort/meta.lua
+Body	Corps	scripts/internal/gm-unit/editor_body.lua
+Body appearance editor	Éditeur corp. (22/26)	scripts/internal/gm-unit/editor_body.lua
+Bolt Thrower	Lance-roquettes	scripts/gui/siegemanager.lua
+Bookcase	Étagère	scripts/internal/quickfort/build.lua
+Boost skills of the selected dwarf.	Améliore les compétences du nain sel.	jeu
+Bottom Stair Type:	Type d'escalier inférieur :	lua/plugins/buildingplan/planneroverlay.lua
+Boulders	Pierres	lua/plugins/buildingplan/filterselection.lua
+Bowyer's Workshop	Atelier d'arcs	scripts/internal/quickfort/build.lua
+Bring a dead adventurer back to life.	Ressusciter un aventurier mort.	jeu
+Browse graphical tile textures by their texpos values.	Parcourir les textures graphiques via leurs valeurs de texpos.	jeu
+Brush:	Pinceau :	scripts/gui/liquids.lua
+Build mode blueprints will use DFHack building planner material filter settings.	Mode construction : les plans utiliseront les réglages de filtre de matériaux du planificateur de construction DFHack.	scripts/gui/quickfort.lua
+Building	Construire	scripts/gui/design.lua
+Building material	Matériau de construction	lua/plugins/buildingplan.lua
+Building safety:	Sécurité construction :	lua/plugins/buildingplan/planneroverlay.lua
+Buildings designated	Constructions ciblées	scripts/internal/quickfort/build.lua
+Buildings marked for removal	Constructions à supprimer	scripts/internal/quickfort/build.lua
+Buildings undesignated	Constructions non désignées	scripts/internal/quickfort/build.lua
+Buildings:	Constructions :	scripts/gui/mass-remove.lua
+Burial Receptacle	Tombe	scripts/internal/quickfort/build.lua
+Burrow	Creuser	scripts/gui/autochop.lua
+Burrow tiles added	Ajout de dalles de terrier	scripts/internal/quickfort/burrow.lua
+Burrow tiles removed	Terriers supprimés	scripts/internal/quickfort/burrow.lua
+Burrow:	Terrier :	lua/plugins/sort/info.lua
+Burrow: 	Creuser : 	scripts/gui/autochop.lua
+Burrowed	Creusé	lua/plugins/sort/info.lua
+Burrows created	Creusé	scripts/internal/quickfort/burrow.lua
+Burrows destroyed	Terriers détruits	scripts/internal/quickfort/burrow.lua
+Butcher    	Abattre    	lua/plugins/zone.lua
+Butcher all	Abattre tout	scripts/gui/autobutcher.lua
+Butcher race	Abattre race	scripts/gui/autobutcher.lua
+Butcher's Shop	Boucherie	scripts/internal/quickfort/build.lua
+Butchering	Abattage	scripts/gui/autobutcher.lua
+Butchering ordered	Abattage commandé	scripts/gui/autobutcher.lua
+By group	Par groupe	scripts/gui/blueprint.lua
+By phase	Par phase	scripts/gui/blueprint.lua
+CP437 table	Tableau CP437	scripts/gui/cp437-table.lua
+Cabinet	Armoire	scripts/internal/quickfort/build.lua
+Cage	Cage	scripts/internal/quickfort/build.lua
+Cage Trap	Piège à cage	scripts/internal/quickfort/build.lua
+Call DFHack commands when reaction products are produced.	Appeler les commandes DFHack à la prod. des produits de réaction.	jeu
+Call a DFHack command at a periodic interval.	Exécuter une commande DFHack à intervalles réguliers.	jeu
+Cancel	Annuler	scripts/gui/cp437-table.lua
+Cancel removal	Annuler suppression	scripts/gui/mass-remove.lua
+Cancel trade	Annuler l'échange	scripts/internal/confirm/specs.lua
+Cancel trade agreement	Annuler l'accord commercial	scripts/internal/confirm/specs.lua
+Capture engravings.	Graver les gravures.	scripts/gui/blueprint.lua
+Capture output	Copier la sortie	scripts/gui/quickcmd.lua
+Capture smoothed tiles.	Prendre des tuiles lissées.	scripts/gui/blueprint.lua
+Carpenter's Workshop	Atelier de charpentier	scripts/internal/quickfort/build.lua
+Catapult	Catapulte	scripts/gui/siegemanager.lua
+Catapult part	Catapult	lua/plugins/buildingplan.lua
+Cause corpses, clothes, and/or food to rot away over time.	Faire pourrir les cadavres, vêtements et/ou nourriture avec le temps.	jeu
+Cause pregnancies.	Provoquer des grossesses.	jeu
+Center screen on adventurer	Centrer l'écran sur l'aventurier	scripts/gui/settings-manager.lua
+Change a unit's personality.	Changer la pers. d'une unité.	jeu
+Change heavy and varied aquifers to light aquifers.	Changer les aquifères lourds et variés en aquifères légers.	jeu
+Change item attributes (material, quality).	Attributs (matériau, qualité).	jeu
+Change regional animal populations.	Modifier les pop. animales régionales.	jeu
+Change sort	Changer tri	scripts/gui/rename.lua
+Change the beliefs/values of a unit.	Changer les croyances/valeurs d'une unité.	jeu
+Change the material of a mineral inclusion.	Changer le matériau d'une inclusion minérale.	jeu
+Change the material of an entire geology layer.	Changer le matériau d'une couche géologique entière.	jeu
+Change the needs of a unit.	Changer les besoins d'une unité.	jeu
+Change the number of dwarves you embark with.	Changer le nombre de nains embarqués.	jeu
+Change the weather.	Changer la météo.	jeu
+Change where the idlers count is displayed.	Afficher le compteur des oisifs ailleurs.	jeu
+Changes the first name of all units to "Bob".	Renomme tous les noms de famille en "Bob".	jeu
+Channel	Canal	scripts/gui/design.lua
+Check for errors in raw files.	Vérif. erreurs dans fichiers bruts.	jeu
+Choose filters	Sélectionner filtres	lua/plugins/buildingplan/filterselection.lua
+Choose items	Sélectionner des objets	lua/plugins/buildingplan/itemselection.lua
+Choose items:	Sélectionner les objets :	lua/plugins/buildingplan/planneroverlay.lua
+Choose selected unit to be the father	Choisir l'unité sélectionnée comme père	scripts/gui/family-affairs.lua
+Choose selected unit to be the mother	Choisir l'unité sélectionnée comme mère	scripts/gui/family-affairs.lua
+Choose the burrow(s) where you want your civilians to hide during danger.	Choisir le(s) terrier(s) où vos citoyens doivent se cacher en cas de danger.	scripts/gui/civ-alert.lua
+Choose where the cursor should be positioned when 	Placer le curseur à l'endroit suivant 	scripts/gui/blueprint.lua
+Citizens	Citoyens	lua/plugins/sort/info.lua
+Citizens and Residents	Citoyens et Résidents	scripts/gui/unit-syndromes.lua
+Citizens walk fast and and finish jobs instantly.	Citoyens marchent vite et terminent les travaux instantanément.	jeu
+Citizens:	Citoyens :	scripts/machine-toggle.lua
+Citizens: 	Citoyens : 	lua/plugins/sort/stressicons.lua
+Civilian alert	Alerte civile	scripts/gui/civ-alert.lua
+Civilians	Citoyens	lua/plugins/sort/info.lua
+Civilization editor	Éditeur de civilisation	scripts/internal/gm-unit/editor_civilization.lua
+Claim	Prendre	lua/plugins/stockpiles.lua
+Clay	Argile	scripts/internal/quickfort/zone.lua
+Clean 	Nettoyer 	scripts/gui/liquids.lua
+Clean the map tile under the cursor.	Nettoyer la case de la carte sous le curseur.	jeu
+Cleans up construction materials.	Nettoyer les matériaux de construction.	jeu
+Clear a lua script environment.	Effacer l'environnement Lua.	jeu
+Clear all ignored	Effacer tout ignoré	scripts/warn-stranded.lua
+Clear component	Effacer composant	scripts/gui/rename.lua
+Clear entire z-level	Effacer niveau entier	scripts/gui/design.lua
+Clear list	Effacer la liste	scripts/gui/teleport.lua
+Clear output	Effacer sortie	scripts/gui/launcher.lua
+Clear reservation	Réserver la pièce	lua/plugins/preserve-rooms.lua
+Clear selected items	Effacer les objets sélectionnés	scripts/gui/autodump.lua
+Clear the terminal screen.	Effacer l'écran du terminal.	jeu
+Click	Cible	scripts/gui/liquids.lua
+Click a stress icon in the top bar to list the citizens in that stress category.	Cliquer sur une icône de stress dans la barre supérieure pour lister les citoyens de cette catégorie de stress.	lua/plugins/sort/stressicons.lua
+Click anywhere on the map to ignore warnings and embark wherever you want.	Cliquez n'importe où sur la carte pour ignorer les avertissements et embarquer où vous le souhaitez.	scripts/gui/embark-anywhere.lua
+Click characters or type	Cliquer ou taper (caractères).	scripts/gui/cp437-table.lua
+Click here to Backspace	Retour en arrière	scripts/gui/cp437-table.lua
+Click here to continue to legends mode	Passer en mode légendes	scripts/open-legends.lua
+Click or select via	Cible	scripts/gui/launcher.lua
+Click to assign/unassign. Shift click to assign/unassign a range.	Cliquer pour assigner/désassigner. Maj + clic pour assigner/désassigner une plage.	scripts/internal/caravan/pedestal.lua
+Click to mark/unmark for trade. Shift click to mark/unmark a range of items.	Cliquer pour marquer/démarquer pour le commerce. Cliquer avec Maj pour marquer/démarquer une plage d’objets.	scripts/internal/caravan/movegoods.lua
+Click to place the first point	Placer le premier point	scripts/gui/design.lua
+Click to place the point	Placer le point ici	scripts/gui/design.lua
+Close	Fermer	scripts/gui/quickcmd.lua
+Cloth	Tissu	scripts/internal/quickfort/place.lua
+Clothier's shop	Atelier textile	scripts/internal/quickfort/build.lua
+Coins	Coin	scripts/internal/quickfort/place.lua
+Color Schemes	Schéma de couleurs	scripts/gui/color-schemes.lua
+Color editor	Éditeur de couleurs	scripts/gui/settings-manager.lua
+Colors editor	Éditeur de couleurs	scripts/internal/gm-unit/editor_colors.lua
+Combine blueprints that can be replayed together.	Combiner les plans constructifs *rejouables* ensemble.	scripts/gui/blueprint.lua
+Combine items that can be stacked together.	Combiner les objets empilables.	jeu
+Combine partial stacks in stockpiles into full stacks.	Combiner les piles partielles dans les stocks en piles complètes.	scripts/internal/control-panel/registry.lua
+Command to Execute: 	Commande à exécuter : 	scripts/gui/keybinds.lua
+Comment	Notes	scripts/gui/notes.lua
+Commit mirror changes	Mettre à jour le miroir.	scripts/gui/design.lua
+Commit shape to the map	Valider la forme sur la carte	scripts/gui/design.lua
+Companions	Ordre aux compagnons	scripts/gui/companion-order.lua
+Computational FPS cap	Limite de FPS calculée	scripts/gui/settings-manager.lua
+Configure All	Configurer tout	scripts/gui/siegemanager.lua
+Configure DFHack and manage active DFHack tools.	Configurer DFHack et gérer les outils DFHack actifs.	jeu
+Configure helper aliases for other DFHack commands.	Configurer les alias d'aide pour d'autres commandes DFHack.	jeu
+Configure which confirmation dialogs are enabled.	Configurer les boîtes de dialogue de confirmation activées.	jeu
+Configures autolabor to produce artisan dwarves.	Configurer l'autolabor pour produire des nains artisans.	jeu
+Confirm	Valider	scripts/gui/keybinds.lua
+Confirm conviction	Changer la foi	scripts/internal/confirm/specs.lua
+Confirm trade	Confirmer le commerce	scripts/internal/confirm/specs.lua
+Confirmation dialogs	Annuler	scripts/gui/confirm.lua
+Confiscates and dumps garbage owned by dwarves.	Confisque et jette les déchets appartenant aux nains.	jeu
+Constructions:	Constructions :	scripts/gui/mass-remove.lua
+Container	Conteneur	scripts/internal/quickfort/build.lua
+Continue	Poursuivre	lua/plugins/buildingplan/itemselection.lua
+Continue job if available	Poursuivre si disponible	scripts/gui/advfort.lua
+Control discovery flags for map features.	Contrôle flags de découverte (éléments carte).	jeu
+Control panel	Panneau de contrôle	lua/plugins/overlay.lua
+Convert	Convertir	scripts/gui/aquifer.lua
+Converts the selected unit to be a fortress citizen.	Fait du nain sélectionné un citoyen de la forteresse.	jeu
+Copied	Copié	scripts/gui/launcher.lua
+Copy output to clipboard	Copier sortie → presse-papiers	scripts/gui/launcher.lua
+Copy, paste, and transform dig designations.	Copier, coller et modifier les désignations de creusement.	jeu
+Corpses	Cadavres	scripts/internal/quickfort/place.lua
+Counters editor	Éditeur de compteurs	scripts/internal/gm-unit/editor_counters.lua
+Counting raw fish:	Compter le poisson brut :	scripts/gui/autofish.lua
+Counts map blocks with flowing liquids.	Blocs de carte avec liquides en écoulement.	jeu
+Covers the crop list of farm plots managed by autofarm.	Couvre la liste des cultures des parcelles gérées par autofarm.	lua/plugins/autofarm.lua
+Craftsdwarf's Workshop	Atelier du Nain Artisan	scripts/internal/quickfort/build.lua
+Create	Créer	scripts/internal/notes/note_manager.lua
+Create a unit.	Créer une unité.	jeu
+Create an infinite magma or water source.	Créer une source de magma ou d'eau infinie.	jeu
+Create arbitrary items.	Créer objets arbitraires.	jeu
+Create arbitrary units.	Créer des unités.	jeu
+Create deities.	Créer des divinités.	jeu
+Create folder for world name	Créer dossier pour le monde.	scripts/gui/export-world-map.lua
+Create hotkeys that will run DFHack commands.	Créer des raccourcis pour exécuter des commandes DFHack.	jeu
+Create item	Créer objet	scripts/gui/sandbox.lua
+Create manager workorders.	Créer ordres (gestionnaire).	jeu
+Create output pile:	Créer pile de sortie :	scripts/gui/quantum.lua
+Create subfolder for world date	Créer sous-doss. pour date du monde.	scripts/gui/export-world-map.lua
+Create tomb zones for unzoned coffins.	Créer zones tombes pour cercueils non zonés.	jeu
+Create units, trees, or items.	Créer des unités, arbres ou objets.	jeu
+Creates a pit straight to the underworld.	Creer un puits droit vers l’Outremonde.	jeu
+Creates flows at the specified location.	Crée des flux à l'emplacement spécifié.	jeu
+Creatures:	Créatures :	scripts/machine-toggle.lua
+Crops are chosen automatically based on your	Plantes cultivées choisies automatiquement selon vos	lua/plugins/autofarm.lua
+Crown the selected unit as a monarch.	Couronner l'unité sélectionnée comme monarque.	jeu
+Ctrl	Contrôle	scripts/gui/spectate.lua
+Ctrl+Click checkbox	Cocher pour cibler	scripts/internal/caravan/trade.lua
+Ctrl+d	Cible	jeu
+Ctrl+g	Aller au jeu	jeu
+Ctrl+h	Ouvrir	jeu
+Current blueprint:	Plan actif :	scripts/gui/quickfort.lua
+Current filter:	Filtre actuel :	lua/plugins/buildingplan/filterselection.lua
+Currently: 	Actuellement : 	scripts/internal/gm-unit/editor_civilization.lua
+Curve Point	Point de courbe	scripts/internal/design/shapes.lua
+Custom	Placer	scripts/internal/quickfort/place.lua
+Cut down all trees in this burrow	Abrattre tous les arbres dans ce terrier	scripts/gui/autochop.lua
+Cycle all	Tourner tout	scripts/gui/launcher.lua
+Cycle filter	Filtre cycle	scripts/gui/launcher.lua
+DF Journal	Journal DF	scripts/gui/journal.lua
+DF Notes	Notes DF	scripts/gui/notes.lua
+DFHack	Dwarf Hack	jeu
+DFHack Control Panel	Panneau de contrôle DFHack	scripts/gui/control-panel.lua
+DFHack Quickstart Guide	Guide rapide DFHack	scripts/quickstart-guide.lua
+DFHack assign	Zone assigner	lua/plugins/zone.lua
+DFHack autobutcher	Cibler les animaux	lua/plugins/zone.lua
+DFHack citizen management	Gestion des citoyens	scripts/gui/manipulator.lua
+DFHack confirm	Confirmer	scripts/internal/confirm/specs.lua
+DFHack move trade goods	Déplacer les marchandises commerciales	scripts/internal/caravan/movegoods.lua
+DFHack searches full text	Rechercher texte complet	scripts/internal/control-panel/registry.lua
+DFHack tools autopause game	Outils DFHack	scripts/internal/control-panel/registry.lua
+DFHack trade UI	Gestion commerce	scripts/internal/caravan/trade.lua
+Damp dig	Creuser humide	lua/plugins/dig.lua
+Damp dig:	Creuser humide :	lua/plugins/dig.lua
+Deactivate a DFHack tool that has some persistent effect.	Désactiver un outil DFHack ayant un effet persistant.	jeu
+Debug	Débogage	scripts/gui/design.lua
+Deceased or missing	Décédés ou disparus	lua/plugins/sort/info.lua
+Decorated only:	Décoratif uniquement :	lua/plugins/buildingplan/filterselection.lua
+Decrease level	Baisser niveau	scripts/gui/liquids.lua
+Default	Gestion Famille	scripts/gui/family-affairs.lua
+Default embark size (x:y)	Taille embarq. déf. (x:y)	scripts/gui/settings-manager.lua
+Delay after recentering (ms)	Retard après recentrage (ms)	scripts/gui/settings-manager.lua
+Delete	Supprimer	scripts/gui/mod-manager.lua
+Delete Keybind	Supprimer le raccourci	scripts/gui/keybinds.lua
+Delete Saved Keybinds	Suppr. raccourcis enregistrés	scripts/gui/keybinds.lua
+Delete command	Supprimer la commande	scripts/gui/quickcmd.lua
+Delete file	Supprimer fichier	lua/plugins/orders.lua
+Delete filter	Supprimer filtre	lua/plugins/buildingplan/filterselection.lua
+Delete hauling route	Supprimer l'itinéraire de transport	scripts/internal/confirm/specs.lua
+Delete hauling stop	Supprimer l'arrêt de transport	scripts/internal/confirm/specs.lua
+Delete row	Supprimer la ligne	scripts/gui/autobutcher.lua
+Delete selected blueprint	Supprimer le plan sélectionné	scripts/gui/quickfort.lua
+Delete selected entry	Suppr. entrée sélectionnée	scripts/gui/gm-editor.lua
+Delete uniform	Supprimer l'uniforme	scripts/internal/confirm/specs.lua
+Deletes all free items in the game.	Supprime tous les objets libres du jeu.	jeu
+Deliver key input to a viewscreen.	Envoyer touches au panneau d'affichage.	jeu
+Depot is reachable by:	Dépôt accessible par :	scripts/gui/pathable.lua
+Describe how a command is implemented.	Fichier : jeu	jeu
+Describes the status of the current moody dwarf: gathering materials, working, or stuck	Décrit le statut du nain actuel de mauvaise humeur : collecte de matériaux, travail ou bloqué.	scripts/internal/notify/notifications.lua
+Deselect items in trade list	Désél. objets liste commerce	scripts/internal/caravan/trade.lua
+Deselect unit	Désélectionner l'unité	scripts/gui/teleport.lua
+Design	Conception	scripts/gui/design.lua
+Design designation utility with shapes.	Utilitaire de désignation de formes.	jeu
+Designate buildings or constructions to cancel removal.	Annuler la désignation des constructions ou bâtiments à supprimer.	scripts/gui/mass-remove.lua
+Designate buildings, constructions, stockpiles, and/or zones for removal.	Désigner les bâtiments, constructions, stocks et/ou zones à supprimer.	scripts/gui/mass-remove.lua
+Designate creatures for pitting.	Désigner des créatures pour le **pit**.	jeu
+Designate trees for chopping and shrubs for gathering.	Désigner les arbres à abattre et les arbustes à récolter.	jeu
+Designate trees for chopping now	Désigner les arbres à abattre maintenant	scripts/gui/autochop.lua
+Designation:	Désignation :	scripts/gui/design.lua
+Destroy invader items when they die.	Détr. objets envahisseurs à leur mort.	jeu
+Destroy items	Détruire les objets	scripts/gui/autodump.lua
+Destroy items marked for dumping under the keyboard cursor.	Détruire les objets marqués pour l'élimination sous le curseur clavier.	jeu
+Destroy the selected item.	Détruire l'objet sélectionné.	jeu
+Detect conflicts	Détecter les conflits	scripts/uniform-unstick.lua
+Detects dangerous actions and prompts with confirmation dialogs.	Détecte les actions dangereuses et affiche des boîtes de dialogue de confirmation.	scripts/confirm.lua
+Dig	Creuser	scripts/gui/design.lua
+Dig a whole vein, following through z-levels.	Creuser une veine entière, en traversant les niveaux z.	jeu
+Dig a whole vein.	Creuser une veine entière.	jeu
+Dig all veins of a given type.	Creuser toutes les veines d'un type.	jeu
+Dig designate a circle (filled or hollow).	Creuser : désigner un cercle (plein ou creux).	jeu
+Dig layerstone, following through z-levels.	Creuser la pierre en couches, traversant les niveaux Z.	jeu
+Dig layerstone.	Creuser pierre de taille.	jeu
+Dining Hall	Salle à manger	scripts/internal/quickfort/zone.lua
+Direction	Direction	scripts/trackstop.lua
+Dirt Road	Route en terre	scripts/internal/quickfort/build.lua
+Disabled	Géré	lua/plugins/suspendmanager.lua
+Discard records about what was visible before revealing the map.	Effacer les enregistrements des éléments visibles avant la révélation de la carte.	jeu
+Discard uniform changes	Annuler les modifs. uniformes	scripts/internal/confirm/specs.lua
+Discover memory offsets for new variables.	Détecter les offsets mémoire de nouvelles variables.	jeu
+Dismiss	Ignorer	scripts/gui/prerelease-warning.lua
+Dismiss merchants that are stuck off the edge of the map.	Chasser les marchands coincés au bord de la carte.	jeu
+Display Furniture	Afficher les meubles	scripts/internal/quickfort/build.lua
+Display changes in key modifier state.	Afficher les modifs. des touches modif. (état).	jeu
+Display detailed information about a unit.	Afficher les informations détaillées sur une unité.	jeu
+Display help about a command or plugin.	Afficher l'aide sur une commande ou un module.	jeu
+Display intro movies	Afficher les films d'introduction	scripts/gui/settings-manager.lua
+Display low-level properties of the selected building.	Afficher les propriétés bas niveau du bâtiment sélectionné.	jeu
+Display low-level properties of the selected tile.	Afficher les propriétés bas niveau de la case sélectionnée.	jeu
+Display low-level properties of the selected unit.	Afficher les propriétés bas niveau de l'unité sélectionnée.	jeu
+Display progress bars for learning skills on unit viewsheets.	Afficher les barres de progression d'apprentissage des compétences dans les fiches des unités.	scripts/internal/unit-info-viewer/skills-progress.lua
+Display raw memory of a DF data structure.	Afficher mémoire brute d’une structure DF.	jeu
+Display the item lists that the selected item is part of.	Afficher les listes d'objets dont l'objet sélectionné fait partie.	jeu
+Display what DF version has handled the current save.	Afficher la version de DF ayant traité la sauvegarde actuelle.	jeu
+Displays a message when a mod preset has been automatically applied.	Affiche un message lors de l'application automatique d'un preset de mod.	scripts/gui/mod-manager.lua
+Displays a message when saved difficulty settings have been automatically applied.	Affiche un message lorsque les réglages de difficulté enregistrés ont été appliqués automatiquement.	scripts/gui/settings-manager.lua
+Displays an indicator on fertile eggs.	Affiche un indicateur sur les œufs fertiles.	scripts/internal/control-panel/registry.lua
+Displays and adjusts stockflow work order settings for the selected stockpile.	Affiche et ajuste les réglages des ordres de travail de flux de stock pour le stock sélectionné.	lua/plugins/stockflow.lua
+Displays flask contents in the item name, similar to barrels and bins.	Afficher le contenu des fioles dans le nom de l'objet, comme pour les tonneaux et les bacs.	scripts/internal/control-panel/registry.lua
+Displays percentages on partially-consumed items like hospital cloth.	Affiche les pourcentages sur les objets partiellement consommés comme les linges d’hôpital.	scripts/internal/control-panel/registry.lua
+Displays the grid coordinates of mouse clicks in the console.	Affiche les coordonnées de grille des clics de souris dans la console.	jeu
+Displays titles for books instead of a material description.	Affiche les titres des livres au lieu d'une description de matériau.	scripts/internal/control-panel/registry.lua
+Dissolve spouse relationship	Dissoudre la relation conjugale	scripts/gui/family-affairs.lua
+Do not show again	Ne plus afficher	scripts/gui/prerelease-warning.lua
+Do now:	Faire maintenant :	lua/plugins/buildingplan/planneroverlay.lua
+Domesticated	Domestique	lua/plugins/zone.lua
+Don't auto free	Libérer automatiquement	lua/plugins/buildingplan/unlink_mechanisms.lua
+Don't show tools that give you god-like powers wherever DFHack tools are listed.	Ne pas afficher les outils donnant des pouvoirs divins dans les listes des outils DFHack.	scripts/internal/control-panel/registry.lua
+Done	Fini	lua/plugins/buildingplan/filterselection.lua
+Door	Porte	scripts/internal/quickfort/build.lua
+Dormitory	Chambre à coucher	scripts/internal/quickfort/zone.lua
+Double click or	Clic gauche	scripts/gui/quickfort.lua
+Down	Bas	lua/plugins/buildingplan/planneroverlay.lua
+Down Stair	Descendre	scripts/internal/quickfort/build.lua
+Down z-levels	Descendre les niveaux	scripts/gui/quickfort.lua
+Drag 	Tirer 	scripts/gui/liquids.lua
+Drain	Drainer	scripts/gui/aquifer.lua
+Draw boxes around units to select	Encadrer les unités pour les sélectionner	scripts/gui/teleport.lua
+Draw:	Afficher:	scripts/gui/pathable.lua
+Draws designations in shapes.	Dessine les désignations en formes.	jeu
+Drop tattered clothing, but don't mark it for dumping. Pairs well with tailor and tailor confiscate false.	Jeter les vêtements usés, sans les marquer pour l'élimination. Fonctionne bien avec atelier couture et confisquer couture désactivé.	scripts/internal/control-panel/registry.lua
+Dump	Dumper	scripts/trackstop.lua
+Dump East	Construire à l'est	scripts/internal/quickfort/build.lua
+Dump North	Nord	scripts/internal/quickfort/build.lua
+Dump RPC endpoint info.	Afficher infos point RPC.	jeu
+Dump South	Creuser Sud	scripts/internal/quickfort/build.lua
+Dump West	Creuser à l'ouest	scripts/internal/quickfort/build.lua
+Dump direction:	Déversement :	scripts/gui/quantum.lua
+Dump the contents of the table of global addresses.	Vider le contenu de la table des adresses globales.	jeu
+Dump to tile under mouse cursor	Dumper dans la case sous le curseur	scripts/gui/autodump.lua
+Dumping	Vider	lua/plugins/stockpiles.lua
+Dungeon	Donjon	scripts/internal/quickfort/zone.lua
+Duplicate an existing military uniform.	Dupliquer une tenue militaire existante.	jeu
+Dwarf Fortress is currently suspended by gui/gm-editor	Dwarf Fortress est actuellement suspendu par gm-editor	scripts/gui/gm-editor.lua
+Dyer's Shop	Teinturier	scripts/internal/quickfort/build.lua
+East	Est	scripts/gui/quantum.lua
+EatRaw	Manger cru	scripts/gui/kitchen-info.lua
+Echo parameters to the output.	Afficher les paramètres d'écho en sortie.	jeu
+Ecstatic	Exalté	jeu
+Edit	Modifier	scripts/gui/notes.lua
+Edit Keybind	Modifier raccourci	scripts/gui/keybinds.lua
+Edit command	Modifier la commande	scripts/gui/quickcmd.lua
+Edit in-game language-based names.	Modifier les noms en jeu (langue).	jeu
+Edit name	Renommer	scripts/gui/quickcmd.lua
+Edit selected entry as a number (for enums)	Modif. l'entrée sel. en nombre (énums)	scripts/gui/gm-editor.lua
+Edit setting	Modifier réglage	scripts/gui/control-panel.lua
+Egg layers:	Ponteurs :	lua/plugins/zone.lua
+Elevation Grid Export (elevation.dat, elevation.vrt)	Export grille élév. (elevation.dat, elevation.vrt)	scripts/gui/export-world-map.lua
+Embark Anyone	Embarquer tous	scripts/embark-anyone.lua
+Embark Anywhere	Embarquer partout	scripts/gui/embark-anywhere.lua
+Embark wherever you want.	Embarquer où vous voulez.	jeu
+Empties stuck items from wheelbarrows.	Vider les objets coincés dans les brouettes.	jeu
+Empty only:	Vider uniquement :	lua/plugins/buildingplan/planneroverlay.lua
+Empty the contents of containers onto the floor.	Vider le contenu des contenants par terre.	jeu
+Enable artifacts	Activer les artefacts	scripts/gui/settings-manager.lua
+Enable cave-ins	Activer effondrements	scripts/gui/settings-manager.lua
+Enable compressed saves	Activer sauvegardes compressées	scripts/gui/settings-manager.lua
+Enable graphics	Activer graphiques	scripts/gui/settings-manager.lua
+Enable if you don't want old clothes to be dumped. Pairs well with cleanowned-nodump.	Activer si vous ne voulez pas que les vieux vêtements soient jetés. Fonctionne bien avec `cleanowned-nodump`.	scripts/internal/control-panel/registry.lua
+Enable if you usually don't want to use boulders for construction.	Activer si vous ne souhaitez généralement pas utiliser des blocs de pierre pour la construction.	scripts/internal/control-panel/registry.lua
+Enable if you usually don't want to use logs for construction.	Désactiver si vous utilisez généralement les logs pour la construction.	scripts/internal/control-panel/registry.lua
+Enable if you usually farm pig tails for the clothing industry.	Activer si vous cultivez souvent des queues de cochon pour l'industrie textile.	scripts/internal/control-panel/registry.lua
+Enable if you usually want to raise chickens.	Activer si vous voulez généralement élever des poulets.	scripts/internal/control-panel/registry.lua
+Enable if you usually want to raise geese.	Activer si vous voulez généralement élever des oies.	scripts/internal/control-panel/registry.lua
+Enable if you usually want to raise peafowl.	Activer si vous voulez généralement élever des paons.	scripts/internal/control-panel/registry.lua
+Enable if you usually want to raise turkeys.	Activer si vous voulez généralement élever des dindes.	scripts/internal/control-panel/registry.lua
+Enable if you want deteriorate to run on all supported categories instead of just corpses.	Activer pour que la détérioration s'applique à toutes les catégories prises en charge et non seulement aux cadavres.	scripts/internal/control-panel/registry.lua
+Enable if you want to slow item deterioration down so they take about a year to rot away.	Ralentir la détérioration des objets pour qu'ils mettent environ un an à pourrir.	scripts/internal/control-panel/registry.lua
+Enable if you want to speed item deterioration up so they take less than a month to rot away.	Accélérer la détérioration des objets pour qu'ils pourrissent en moins d'un mois.	scripts/internal/control-panel/registry.lua
+Enable invaders	Activer les envahisseurs	scripts/gui/settings-manager.lua
+Enable mouse	Activer la souris	scripts/gui/settings-manager.lua
+Enable object testing arena	Activer l'arène de test d'objets	scripts/gui/settings-manager.lua
+Enable sound	Activer le son	scripts/gui/settings-manager.lua
+Enable temperature	Activer la température	scripts/gui/settings-manager.lua
+Enable traps in adventure mode	Activer les pièges en mode aventure	scripts/gui/settings-manager.lua
+Enable weather	Activer la météo	scripts/gui/settings-manager.lua
+Enabled	Activé	lua/plugins/suspendmanager.lua
+Encourage dwarves to discard tattered clothing at the dump when there is new available clothing.	Encourager les nains à jeter les vêtements usés à la décharge lorsqu’il y a des vêtements neufs disponibles.	scripts/internal/control-panel/registry.lua
+English	Rename	scripts/gui/rename.lua
+English (ex: 1,234,567)	Français (ex: 1 234 567)	scripts/internal/control-panel/registry.lua
+Engrave	Graver	scripts/gui/design.lua
+Engraved only:	Gravé uniquement :	lua/plugins/buildingplan/planneroverlay.lua
+Engravings protected from destruction	Gravures protégées contre la destruction	scripts/internal/quickfort/dig.lua
+Enhanced fortress stock management interface.	Interface améliorée de gestion des stocks de forteresse.	jeu
+Ensure at least one phase is enabled or enable autodetect	Activer au moins une phase ou activer l'autodétection	scripts/gui/blueprint.lua
+Ensure blueprint bounds are set	Vérif. limites du plan (blueprint)	scripts/gui/blueprint.lua
+Ensure military dwarves choose appropriate weapons.	Vérif. que les nains militaires choisissent des armes adaptées.	jeu
+Ensure that your maps have no more than 2 layers of aquifer.	Vérifiez que vos cartes ne contiennent pas plus de 2 couches d'aquifère.	scripts/internal/control-panel/registry.lua
+Ensure the population cap is respected.	Respecter la limite de population.	jeu
+Enter	Cultiver	scripts/gui/autofarm.lua
+Entomb any corpse into tomb zones.	Enterrer tout cadavre dans les zones de sépulture.	jeu
+Equipment conflict report	Rapport de conflit d'équipement	scripts/uniform-unstick.lua
+Equipment conflict report:	Conflit d'équipement : rapport :	scripts/uniform-unstick.lua
+Erase	Effacer	scripts/internal/quickfort/burrow.lua
+Error	Erreur	scripts/gui/adv-finder.lua
+Ethical transgressions	Infractions éthiques	scripts/internal/caravan/trade.lua
+Exceptional	Exceptionnel	lua/plugins/buildingplan/filterselection.lua
+Exclude	Exclure	lua/plugins/sort.lua
+Exclude mixed bins	Exclure les bacs mélangés	scripts/internal/caravan/common.lua
+Execute a batch file of DFHack commands.	Exécuter un fichier de commandes DFHack.	jeu
+Expected location tier:	Niveau local. attendu :	scripts/internal/caravan/pedestal.lua
+Experience:	Expérience :	scripts/internal/unit-info-viewer/skills-progress.lua
+Experiment with lighting overlays.	Expérimenter avec les surcouches lumineuses.	jeu
+Export Geological Layers (layers.csv)	Exporter les couches géologiques (couches.csv)	scripts/gui/export-world-map.lua
+Export Manager Orders	Gestionnaire : Export. ord.	lua/plugins/orders.lua
+Export Plant and Animal Populations (*_pops.csv)	Export. plantes/animaux (*_pops.csv)	scripts/gui/export-world-map.lua
+Export World Map	Carte du monde	scripts/gui/export-world-map.lua
+Export displayed text to a Markdown file.	Exporter le texte affiché dans un fichier Markdown.	jeu
+Export map tile data to a JSON file.	Exporter les tuiles de la carte en JSON.	jeu
+Export memory addresses for Dwarf Therapist configuration.	Exporter les adresses mémoire pour la configuration de Dwarf Therapist.	jeu
+Export the loaded world's worldgen parameters to world_gen.	Exporter les paramètres de génération du monde chargé dans world_gen.	jeu
+Export the world map.	Exporter carte monde.	jeu
+Export to clipboard (single line)	Exporter (ligne unique)	scripts/gui/mod-manager.lua
+Export to clipboard (with links)	Exporter (liens) → presse-papiers	scripts/gui/mod-manager.lua
+Export to csv	Exporter en CSV	scripts/gui/manipulator.lua
+Export world map data for GIS and other external tools.	Exporter les données de la carte (SIG/outils externes).	jeu
+Exports extended legends data for external viewing.	Exporter légendes étendues (ext.) pour visualisation externe.	jeu
+Exports information about DFHack for bug reports.	Exporte les infos DFHack pour rapports de bugs.	jeu
+Exports the text you see on the screen for posting to the forums.	Exporte le texte affiché à l'écran pour publication sur les forums.	jeu
+Exposes the setting for reserved barrels on the standing orders screen.	Afficher les réglages des tonneaux réservés à l'écran des ordres permanents.	scripts/gui/settings-manager.lua
+Extend item and unit descriptions with more information.	Afficher plus d’informations sur les objets et les unités.	jeu
+Extend the functionality and usability of siege engines.	Améliorer le fonctionnement et l'utilisabilité des engins de siège.	jeu
+Extract	Extraire	scripts/gui/kitchen-info.lua
+F adults	Cibler adultes	scripts/gui/autobutcher.lua
+Failed to load some mods from the preset.	Échec chargement de certains mods depuis la config. auto.	scripts/gui/mod-manager.lua
+Failed to load some mods from your default preset.	Échec de chargement de certains mods depuis votre config. auto.	scripts/gui/mod-manager.lua
+Family manager	Gestion des familles	scripts/gui/family-affairs.lua
+Farm Plot	Parcelle agricole	scripts/internal/quickfort/build.lua
+Farmer's Workshop	Atelier agricole	scripts/internal/quickfort/build.lua
+Father:	Père :	scripts/gui/family-affairs.lua
+Favorites	Préférés	scripts/gui/manipulator.lua
+Feeder select:	Nourrisseur :	scripts/gui/quantum.lua
+Female	Cible : Femelle	scripts/gui/autobutcher.lua
+Female adults	Cibles adultes femelles	scripts/gui/autobutcher.lua
+Female: 	Femelle : 	scripts/internal/gm-unit/editor_orientation.lua
+File output format.	Format de sortie du fichier.	scripts/gui/blueprint.lua
+File:	Fichier :	scripts/gui/settings-manager.lua
+Fill	Remplir	scripts/gui/tiletypes.lua
+Filter by race:	Filtrer par race :	scripts/internal/exportlegends/racefilter.lua
+Filter race 	Race 	scripts/internal/gm-unit/editor_civilization.lua
+Filters:	Filtres :	scripts/gui/quickfort.lua
+Find Target	Trouver cible	scripts/gui/adv-finder.lua
+Find a value by entering a predicate	Trouver une valeur en entrant une condition	scripts/gui/gm-editor.lua
+Find and track historical figures and artifacts A real-time tracker for historical figures and artifacts.	Suivre les personnages et artefacts historiques	jeu
+Find books that contain the secrets of life and death.	Trouver les livres contenant les secrets de la vie et de la mort.	jeu
+Find object with this ID, forcing dialog box	Trouver l'objet avec cet ID (boîte de dialogue forcée)	scripts/gui/gm-editor.lua
+Find object with this ID, using ref-target if available	Trouver l'objet (ID), cible réf. si dispo.	scripts/gui/gm-editor.lua
+Find out the cause of death for a creature.	Déterminer la cause de la mort d'une créature.	jeu
+Finder	Trouveur	scripts/gui/adv-finder.lua
+Finely Crafted	Artisanat fin	lua/plugins/buildingplan/filterselection.lua
+Finished Goods	Produits finis	scripts/internal/quickfort/place.lua
+Fire	Allumer	lua/plugins/buildingplan/mechanisms.lua
+Fire-safe material	Matériau résistant au feu	lua/plugins/buildingplan.lua
+First Name	Nom	scripts/gui/rename.lua
+Fishery	Pêche	scripts/internal/quickfort/build.lua
+Fishing	Pêche	scripts/internal/quickfort/zone.lua
+Fix FPS death.	Corriger les morts par FPS.	jeu
+Fix nicknames being erased or not displayed.	Corriger les surnoms effacés ou non affichés.	jeu
+Fix phantom occupancy issues.	Corriger les occup. fantômes.	jeu
+Fix quivers and training ammo items to allow archery practice to take place.	Corriger les carquois et les munitions d'entraînement pour permettre la pratique de l'archerie.	scripts/internal/control-panel/registry.lua
+Fix units still being assigned to burrows after death.	Corriger les unités assignées à des terriers après leur mort.	scripts/internal/control-panel/registry.lua
+Fixes buggy tavern dances.	Corrige les danses de taverne buggées.	jeu
+Fixes instances of units claiming the same item or an item they don't own.	Corrige les cas où des unités revendiquent le même objet ou un objet qui ne leur appartient pas.	scripts/internal/control-panel/registry.lua
+Fixes metal duplication exploits by setting the melt return for all items to ~95%, reduced by 10% for each wear level.	Corrige les exploits de duplication de métal en fixant le retour de fonte pour tous les objets à ~95 %, réduit de 10 % par niveau d’usure.	scripts/internal/control-panel/registry.lua
+Fixes ownership links.	Corrige les liens de prop.	jeu
+Fixes reactions not producing gloves in sets with correct handedness.	Corrige les réactions ne produisant pas de gants dans les ensembles avec la bonne latéralité.	scripts/internal/control-panel/registry.lua
+Fixes sleeping units belonging to a camp that never wake up.	Réparer les unités endormies d’un camp bloquées en sommeil.	jeu
+Fixes some game crashes caused by corrupt military equipment.	Corrige certains plantages du jeu liés à l'équipement militaire corrompu.	jeu
+Fixes unengravable corrupted tiles so they are able to be engraved.	Réparer les tuiles corrompues non gravables pour qu'elles puissent l'être.	jeu
+Flip	Inverser	scripts/gui/design.lua
+Flood fill on double click:	Remplissage auto au double-clic :	lua/plugins/burrow.lua
+Flood-fill selected traffic designation from cursor.	Remplir désignation trafic sélectionnée depuis curseur.	jeu
+Floodgate	Barrage	scripts/internal/quickfort/build.lua
+Floor	Plancher	scripts/gui/design.lua
+Floor Bars	Barres au sol	scripts/internal/quickfort/build.lua
+Floor Grate	Plaque au sol	scripts/internal/quickfort/build.lua
+Floor Hatch	Porte de sol	scripts/internal/quickfort/build.lua
+Focus Context: 	Contexte : 	scripts/gui/keybinds.lua
+Follow	Suivre	scripts/gui/spectate.lua
+Font (fullscreen)	Police (plein écran)	scripts/gui/settings-manager.lua
+Font (windowed)	Police (fenêtré)	scripts/gui/settings-manager.lua
+Food	Nourriture	scripts/internal/quickfort/place.lua
+Forbid	Interdire	lua/plugins/stockpiles.lua
+Forbid after teleporting	Interdire après téléportation	scripts/gui/autodump.lua
+Forbid and list forbidden items on the map.	Interdire et lister les objets interdits (map).	jeu
+Force a unit to equip an item.	Équiper un objet à une unité.	jeu
+Forces DF to pause.	Forcer la pause du jeu.	jeu
+Forcibly closes the current screen.	Fermer l'écran actuel de force.	jeu
+Foreign-made only	Produits étrangers uniquement	scripts/internal/caravan/common.lua
+Fort journal with a multi-line text editor.	Journal fort. Éditeur texte multiline.	jeu
+Fort-made only	Produits de forteresse uniquement	scripts/internal/caravan/common.lua
+Fortification	Forteresse	scripts/gui/design.lua
+Free	Détacher	lua/plugins/buildingplan/unlink_mechanisms.lua
+Free all	Libérer tout	lua/plugins/buildingplan/unlink_mechanisms.lua
+Free local and target	Libérer local et cible.	lua/plugins/buildingplan/unlink_mechanisms.lua
+Free local mechanism	Détacher mécanisme local	lua/plugins/buildingplan/unlink_mechanisms.lua
+Free target mechanism	Libérer le mécanisme cible	lua/plugins/buildingplan/unlink_mechanisms.lua
+Friction	Frottement	scripts/trackstop.lua
+Fullscreen X dimension (columns)	Largeur écran complet (cols) :	scripts/gui/settings-manager.lua
+Fullscreen Y dimension (rows)	Hauteur écran complet (lignes)	scripts/gui/settings-manager.lua
+Fully heal the selected unit.	Guérir l’unité sélectionnée.	jeu
+Furniture	Meuble	scripts/internal/quickfort/place.lua
+GUI interface for ``autotraining`` This is an in-game configuration interface for autotraining.	Interface graphique pour l’**entraînement automatique	jeu
+GameMaster's Editor	Maître du Jeu Éditeur	scripts/gui/gm-editor.lua
+GameMaster's editor	Maître de jeu : éditeur	scripts/gui/gm-editor.lua
+Garbage Dump	Déchetterie	scripts/internal/quickfort/zone.lua
+Gather/Pick Fruit	Cueillir/Fruits	scripts/internal/quickfort/zone.lua
+Gear Assembly	Assemblage d'outils	scripts/internal/quickfort/build.lua
+Geld       	Argent       	lua/plugins/zone.lua
+Geld and ungeld animals.	Animaux *geld* et *ungeld*.	jeu
+Gem	Pierre précieuse	scripts/internal/quickfort/place.lua
+Gem Window	Fenêtre Gemme	scripts/internal/quickfort/build.lua
+General options:	Options générales :	scripts/gui/autotraining.lua
+Generate an image based on perlin noise.	Générer une image à partir de bruit de Perlin.	jeu
+Generate main_hover_instruction enum XML structures.	Générer les struct. XML de l'énum. *main_hover_instruction*.	jeu
+Generate manager orders	Générer ordres gestionnaire	scripts/gui/quickfort.lua
+Generate pregnancy	Générer une grossesse	scripts/gui/family-affairs.lua
+Generate random name	Générer un nom aléatoire	scripts/gui/rename.lua
+Generated blueprint file(s):\n	Fichiers de plan générés :\n	scripts/gui/blueprint.lua
+Gets an art image chunk by index, loading from disk if necessary.	Obtenir un fragment d'image artistique par index, en le chargeant depuis le disque si nécessaire.	jeu
+Give dwarves random unique nicknames.	Donner des surnoms uniques aléatoires aux nains.	jeu
+Gives a summary of visible wildlife on the map.	Résumé de la faune visible sur la carte.	scripts/internal/notify/notifications.lua
+Glass Furnace	Foyer en verre	scripts/internal/quickfort/build.lua
+Glass Window	Fenêtre en verre	scripts/internal/quickfort/build.lua
+Global: X	Cible globale : X	scripts/gui/adv-finder.lua
+Go back	Retourner	lua/plugins/buildingplan/itemselection.lua
+Go it alone in your fortress and attempt the hermit challenge.	Vivre en ermite dans votre forteresse et tenter le défi de l'ermite.	jeu
+Go to the Standing Orders tab in the Labor screen to save your current settings.	Aller à l’onglet **Ordre Permanent** dans l’écran **Travail** pour enregistrer vos réglages actuels.	scripts/internal/control-panel/registry.lua
+Go to the Work Details tab in the Labor screen to save your current definitions.	Aller à l’onglet **Détails du travail** dans l’écran **Travail** pour enregistrer vos définitions actuelles.	scripts/internal/control-panel/registry.lua
+Goblin 	Créature 	scripts/gui/advfort.lua
+Good luck!	Bonne chance !	scripts/gui/embark-anywhere.lua
+Gracefully stop any currently-running Lua scripts.	Arrêter élégamment les scripts Lua en cours.	jeu
+Graphical FPS cap	Limite FPS graphique	scripts/gui/settings-manager.lua
+Grazers:	Pâturage :	lua/plugins/zone.lua
+Group disposition	Disposition des groupes	scripts/gui/sandbox.lua
+Group items:	Regrouper les objets :	scripts/internal/caravan/movegoods.lua
+Grow and remove shrubs or trees.	Cultiver/retirer arbustes ou arbres.	jeu
+Halts loyalty cascades where dwarves are fighting dwarves.	Arrête les cascades de loyauté où les nains se battent entre eux.	jeu
+Has Trainer	A un dresseur	lua/plugins/zone.lua
+Hates combat:	Déteste le combat :	lua/plugins/sort.lua
+Heavy	Pondéré	scripts/gui/aquifer.lua
+Help	Aide	scripts/gui/gm-editor.lua
+Help create reaction triggers.	Créer des déclencheurs de réactions.	jeu
+Hidden	Caché	scripts/gui/tiletypes.lua
+Hidden:	Caché :	scripts/gui/quickfort.lua
+Hide	Cacher	scripts/gui/quickfort.lua
+Hide banned and risky items	Masquer objets interdits/risqués	scripts/internal/caravan/common.lua
+Hide banned items	Masquer les objets interdits	scripts/internal/caravan/common.lua
+Hide burrows with no chop/clear order set: 	Masquer les terriers sans ordre **chop./clr.** : 	scripts/gui/autochop.lua
+Hide burrows with no trees: 	Masquer les terriers sans arbres : 	scripts/gui/autochop.lua
+Hide column	Masquer colonne	scripts/gui/manipulator.lua
+Hide console on startup (MS Windows only)	Masq. console au démarrage (Win uniquement)	scripts/internal/control-panel/registry.lua
+Hide established:	Masquer les zones établies:	lua/plugins/sort/locationselector.lua
+Hide everything, then reveal tiles with a path to a unit.	Masquer tout, puis révéler les cases avec un chemin vers une unité.	jeu
+Hide favorites	Masquer les préférés	lua/plugins/buildingplan/planneroverlay.lua
+Hide forbidden items:	Masquer les objets bloqués :	scripts/internal/caravan/movegoods.lua
+Hide group	Masquer groupe	scripts/gui/manipulator.lua
+Hide new fort tutorial popups.	Cacher les popups tutoriel forteresse.	jeu
+Hide the DFHack terminal window.	Masquer la fenêtre du terminal DFHack.	jeu
+Hide the external DFHack terminal window on startup. Use the "show" command to unhide it.	Masquer la fenêtre terminale externe de DFHack au démarrage. Utiliser la commande "afficher" pour la faire réapparaître.	scripts/internal/control-panel/registry.lua
+Hide the interface layer.	Masquer la couche d'interface.	jeu
+Hide unavailable:	Masquer indisponibles :	lua/plugins/buildingplan/filterselection.lua
+Hide unreachable items:	Masquer les objets hors portée :	scripts/internal/caravan/pedestal.lua
+Hide written items:	Masquer les objets écrits:	scripts/internal/caravan/pedestal.lua
+Hides the vanilla trade goods selection button.	Masque le bouton « march. vanille » de sélection.	scripts/internal/caravan/movegoods.lua
+Highlights pathable tiles.	Mettre en évidence les cases praticables.	jeu
+Highlights tiles reachable from the cursor or a trade depot.	Mettre en surbrillance les cases accessibles depuis le curseur ou un dépôt.	jeu
+Hive	Ruche	scripts/internal/quickfort/build.lua
+Hold to show:	Maintenir pour afficher :	scripts/gui/spectate.lua
+Hollow area:	Zone creuse :	lua/plugins/buildingplan/planneroverlay.lua
+Hostile	Hostile	lua/plugins/zone.lua
+Hotkey	Raccourci	scripts/gui/quickcmd.lua
+Hotkey: 	Dig** : Creuser: 	lua/plugins/dig.lua
+Hover	Suivre	scripts/gui/spectate.lua
+How long to wait for the second click of a double click, in ms.	Durée d'attente pour le second clic d'un double-clic, en ms.	scripts/internal/control-panel/registry.lua
+Idlers indicator (fortress mode)	Indic. paresseux (mode forteresse)	scripts/gui/settings-manager.lua
+Ignore all	Oublier tout	scripts/warn-stranded.lua
+Ignore ethical restrictions	Ignorer les restrictions éthiques	scripts/internal/caravan/common.lua
+Ignore mandate restrictions	Ignorer les restrictions de mandat	scripts/internal/caravan/common.lua
+Ignored noble positions:	Postes de noble ignorés :	scripts/gui/autotraining.lua
+Immediately autosave the game.	Enregistrer auto. maintenant.	jeu
+Import and export DF settings.	Importer/exporter réglages DF.	jeu
+Import and export stockpile settings.	Importer et exporter les réglages des stocks.	jeu
+Import, export, or modify stockpile settings.	Importer, exporter ou modifier les réglages du stock.	jeu
+Import/Delete Manager Orders	Gestionnaire : Importer/Suppr. ordres	lua/plugins/orders.lua
+Improves temperature update performance.	Améliore perf. des mises à jour de température.	scripts/internal/control-panel/registry.lua
+In built cage	Cage intégrée	lua/plugins/zone.lua
+In graphics mode, solid tiles that are not adjacent to open space are not rendered. Switch to ASCII mode to see them.	En mode graphique, les tuiles pleines non adjacentes à un espace ouvert ne sont pas affichées. Passez en mode ASCII pour les voir.	scripts/gui/reveal.lua
+In loose cage	En cage lâche	lua/plugins/zone.lua
+In other pasture	Pâturage cible	lua/plugins/zone.lua
+In other pit/pond	Dans un puits/étang	lua/plugins/zone.lua
+In pasture	Pâturage	lua/plugins/zone.lua
+In pit/pond	Creuser/étang	lua/plugins/zone.lua
+In stockpiled cage	En cage stockée	lua/plugins/zone.lua
+In-game DFHack command launcher with integrated help.	Lanceur de commandes DFHack en jeu avec aide intégrée.	jeu
+In-game quickstart guide for new users of DFHack.	Guide rapide DFHack pour débutants : config. en jeu.	jeu
+Include	Inclure	lua/plugins/sort.lua
+Include citizen units 	Incl. unités civ. 	scripts/gui/teleport.lua
+Include forbidden items	Inclure les objets interdits	scripts/gui/autodump.lua
+Include friendly units	Inclure les unités amicales	scripts/gui/teleport.lua
+Include hostile units 	Inclure les unités hostiles 	scripts/gui/teleport.lua
+Include items claimed by jobs	Incl. objets réclamés par les trav.	scripts/gui/autodump.lua
+Include items dropped by traders	Inclure les objets des marchands	scripts/gui/autodump.lua
+Include mixed bins	Inclure les bacs mélangés	scripts/internal/caravan/common.lua
+Increase level	Augmenter niveau	scripts/gui/liquids.lua
+Inner Tiles:	Tuiles internes :	scripts/gui/design.lua
+Insert a new value to the vector	Ajouter une valeur au vecteur	scripts/gui/gm-editor.lua
+Inside containers:	Déplacer les objets dans les conteneurs :	scripts/internal/caravan/movegoods.lua
+Inspect and edit DF game data.	Inspecter/modifier les données DF.	jeu
+Inspect and edit unit attributes.	Inspect./modif. attributs unité.	jeu
+Inspect and pull levers.	Inspecter/activer leviers.	jeu
+Inspect minecart coordinates and speeds.	Inspect. coords. & vitesses wagons-mineurs.	jeu
+Inspect properties of the selected item.	Inspecter les propriétés de l'objet sélectionné.	jeu
+Inspect syndrome details.	Inspecter le syndrome.	jeu
+Inspect where a unit is going and how it's getting there.	Inspecter la destination d'une unité et son trajet.	jeu
+Instantly complete dig designations.	Auto-compléter les désignations de creusement.	jeu
+Instantly completes building construction jobs.	Terminer instantanément les travaux de construction.	jeu
+Instantly exit DF without saving.	Quitter sans sauvegarder.	jeu
+Instantly grow planted seeds into crops.	Pousser instant. les graines plantées en récoltes.	jeu
+Instrument	Cible	scripts/internal/quickfort/build.lua
+Intelligently suspend and unsuspend jobs.	Suspendre/reprendre les travaux auto.	jeu
+Interactive panel for managing map-specific notes.	Tableau interactif pour gérer les notes par carte.	jeu
+Interactively paint liquids onto the map.	Peindre des liquides sur la carte (interactif).	jeu
+Interactively shape the map.	Modéliser la carte interactivement.	jeu
+Intercept handled hotkeys	Gérer les touches interceptées	scripts/internal/control-panel/registry.lua
+Interface cannot be hidden in ASCII mode.	Interface ne peut pas être masquée en mode ASCII.	scripts/hide-interface.lua
+Interviewed:	Interviewé :	lua/plugins/sort/info.lua
+Invalid key sequences	Séquence invalide	scripts/internal/quickfort/command.lua
+Invalidates all work orders once a month, allowing conditions to be rechecked.	Réinitialise tous les ordres de travail une fois par mois, permettant de revérifier les conditions.	scripts/internal/control-panel/registry.lua
+Invert selection	Inverser sélection	lua/plugins/buildingplan/filterselection.lua
+Invert:	Inverser :	scripts/gui/design.lua
+Invoke hotkeys from the interactive menu.	Utiliser les raccourcis depuis le menu interactif.	jeu
+Irrit	Réveil	scripts/agitation-rebalance.lua
+Irrit. Threat	Réduire menace	scripts/agitation-rebalance.lua
+Issue orders to companions.	Donner des ordres aux compagnons.	jeu
+Item	Objet	scripts/gui/workflow.lua
+Item origins:	Origines des objets :	scripts/internal/caravan/common.lua
+Item quality	Qualité	lua/plugins/buildingplan/filterselection.lua
+Items matching:	Objets correspondants :	scripts/gui/workflow.lua
+Jeweler's Workshop	Atelier de joaillerie	scripts/internal/quickfort/build.lua
+Jump to column	Aller à la colonne	scripts/gui/manipulator.lua
+Jump to column:	Aller à la colonne :	scripts/gui/manipulator.lua
+Juveniles:	Juveniles :	lua/plugins/zone.lua
+Kennels	Chiens	scripts/internal/quickfort/build.lua
+Key repeat delay (ms)	Délai rép. touche (ms)	scripts/gui/settings-manager.lua
+Keybindings:	Raccourcis :	scripts/gui/advfort.lua
+Keybinds	Raccourcis	scripts/gui/keybinds.lua
+Keybinds are saved to "	Raccourcis enregistrés dans	scripts/gui/keybinds.lua
+Keystrokes sent	Touches envoyées	scripts/internal/quickfort/config.lua
+Kill a historical figure.	Tuer une figure historique.	jeu
+Kill things.	Tuer.	jeu
+Kiln	Fourneau	scripts/internal/quickfort/build.lua
+Kitchen	Cuisine	scripts/internal/quickfort/build.lua
+Labor automation:	Automatisation des travaux :	scripts/gui/settings-manager.lua
+Language:	Langue :	scripts/gui/rename.lua
+Large number formatting	Formatage des grands nombres	scripts/internal/control-panel/registry.lua
+Last save:	Dernière sauvegarde :	jeu
+Last save: 	Dernier sauvegarde : 	scripts/internal/notify/notifications.lua
+Launch tool-specific config UI	Ouvrir l'UI config. spécifique à l'outil.	scripts/gui/control-panel.lua
+Launch widget position adjustment UI	Ouvrir l'UI de réglage de pos. des widgets	scripts/gui/control-panel.lua
+Leather	Cuir	scripts/internal/quickfort/place.lua
+Leather Works	Atelier de Cuir	scripts/internal/quickfort/build.lua
+Leave alone	Laisser	scripts/gui/mass-remove.lua
+Left	Gauche	lua/plugins/buildingplan/itemselection.lua
+Lever	Construire	scripts/internal/quickfort/build.lua
+Library:	Bibliothèque :	scripts/gui/quickfort.lua
+Light	Lumière	scripts/gui/aquifer.lua
+Lights things on fire.	Allumer des objets.	jeu
+Limit the maximum size of migrant waves.	Limiter la taille maximale des vagues de migrants.	jeu
+Liquid display	Affichage des liquides	scripts/gui/settings-manager.lua
+List and zoom to people, locations, or artifacts.	Lister et zoomer sur les personnes, lieux ou artefacts.	jeu
+List available DFHack commands.	Lister les cmd DFHack.	jeu
+List available plugins and whether they are enabled.	Liste des plugins disponibles et leur état (activé/désactivé).	jeu
+List guildhall and temple agreements.	Lister les accords de la guilde et du temple.	jeu
+List input items for the selected building type.	Lister les intrants pour le bât. sélectionné.	jeu
+List of active contexts, separated by |.\n	Liste des contextes actifs, séparés par |.\n	scripts/gui/keybinds.lua
+List or compare two tiletype material groups.	Lister ou comparer deux groupes de matériaux de cases.	jeu
+List the categories of DFHack tools or the tools with those tags.	Lister les catégories d'outils DFHack ou les outils avec ces étiquettes.	jeu
+List the loaded RemoteFortressReader version.	Lister la version de RemoteFortressReader chargée.	jeu
+Live monitor and logger for input events.	Surveillance et journalisation en direct des événements d'entrée.	jeu
+Livestock	Élevage	scripts/gui/unit-syndromes.lua
+Load	Charger	scripts/gui/mod-manager.lua
+Load Region Details!	Charger les détails de la région !	scripts/gui/export-world-map.lua
+Load a savegame.	Charger une partie sauvegardée.	jeu
+Load and register a plugin library.	Charger et enregistrer une bibl. plugin.	jeu
+Load for new embarks:	Charger pour embarquements :	scripts/gui/settings-manager.lua
+Load game: 	Charger jeu : 	scripts/gui/load-screen.lua
+Load new blueprint	Charger un plan neuf	scripts/gui/quickfort.lua
+Load quickfort blueprint	Charger plan bleuprint rapide.	scripts/gui/quickfort.lua
+Load saved settings	Charger les réglages sauvegardés	scripts/gui/settings-manager.lua
+Load saved standing orders	Charger les ordres enregistrés	scripts/gui/settings-manager.lua
+Load selected blueprint	Charger le plan sélectionné	scripts/gui/quickfort.lua
+Load work details	Charger détails travail	scripts/gui/settings-manager.lua
+Loaded	Chargé	scripts/gui/settings-manager.lua
+Local feature visibility	Visibilité des fonctionnalités locales	scripts/gui/settings-manager.lua
+Lock target:	Cibler :	scripts/gui/pathable.lua
+Log	Plan	lua/plugins/buildingplan.lua
+Log map rejects	Refuser les rejets de carte	scripts/gui/settings-manager.lua
+Logs	Journaux	lua/plugins/buildingplan/filterselection.lua
+Long-term mood:	Moralité à long terme :	jeu
+Long-term mood: 	Moralité à long terme : 	scripts/internal/unit-info-viewer/overall-mood.lua
+Loom	Métier à tisser	scripts/internal/quickfort/build.lua
+Lua script coverage report generator.	Rapport de couv. Lua (scripts).	jeu
+M adults	Cibler adultes	scripts/gui/autobutcher.lua
+Macro instruction delay (ms)	Retard d'instruction de macro (ms)	scripts/gui/settings-manager.lua
+Magma	Magma	lua/plugins/buildingplan/mechanisms.lua
+Magma Forge	Forge de magma	scripts/internal/quickfort/build.lua
+Magma Glass Furnace	Foyer de verre de magma	scripts/internal/quickfort/build.lua
+Magma Kiln	Foyer de magma	scripts/internal/quickfort/build.lua
+Magma Smelter	Foyer de fusion magmatique	scripts/internal/quickfort/build.lua
+Magma not included.	Magma exclu.	scripts/gui/advfort.lua
+Magma-safe material	Matériau résistant à la lave	lua/plugins/buildingplan.lua
+Main Axis	Axe principal	scripts/internal/design/shapes.lua
+Make DF topmost window	Rendre DF fenêtre active.	scripts/gui/settings-manager.lua
+Make a dwarf supernaturally speedy.	Rendre un nain surnaturellement rapide.	jeu
+Make abandoned full wheelbarrows usable again.	Réactiver les brouettes abandonnées pleines.	scripts/internal/control-panel/registry.lua
+Make agitated wildlife and cavern invasions less persistent.	Rendre les invasions de la faune agitée et des cavernes moins persistantes.	jeu
+Make an item appear on a table.	Placer un objet sur une table.	jeu
+Make backup copies of automatic saves	Copies auto. de sauvegardes automatiques	scripts/gui/settings-manager.lua
+Make backups of your saves often!	Sauvegardez vos sauvegardes fréquemment !	scripts/gui/prerelease-warning.lua
+Make citizens more miserable.	Rendre les citoyens plus misérables.	jeu
+Make floating webs drop to the ground.	Faire tomber les toiles flottantes au sol.	jeu
+Make military units reevaluate their uniforms.	Réévaluer les uniformes des unités militaires.	jeu
+Make top priority:	Prioriser en haut :	scripts/prioritize.lua
+Makes existing carving designations visible when in ASCII mode.	Rend visibles les désignations de taille existantes en mode ASCII.	lua/plugins/dig.lua
+Male	Cible	scripts/gui/autobutcher.lua
+Male adults	Cibles adultes mâles	scripts/gui/autobutcher.lua
+Male: 	Homme : 	scripts/internal/gm-unit/editor_orientation.lua
+Manage activity zones, cages, and the animals therein.	Gérer les zones act., cages et animaux.	jeu
+Manage autofarm crop thresholds.	Gérer les seuils auto. des cultures.	jeu
+Manage automated item production rules.	Gérer les règles de prod. auto. d’objets.	jeu
+Manage manager orders.	Gérer ord. du gestionnaire.	jeu
+Manage map-specific notes.	Gérer les notes par carte.	jeu
+Manage onscreen widgets.	Gérer les widgets à l'écran.	jeu
+Manage romantic relationships and generate pregnancies.	Gérer les relations romantiques et générer des grossesses.	jeu
+Manage room assignments for off-map units and noble roles.	Gérer les pièces hors-carte et rôles nobles (affect.).	jeu
+Manage rooms owned by a dwarf.	Gérer les salles d’un nain.	jeu
+Manage runtime debug print filters.	Gérer les filtres d'affich. de débog. en temps réel.	jeu
+Manage siege engines at a glance This interface provides a list of siege engines, their ammo count, and current active jobs whilst providing shortcuts to configure their firing/standy mode and view them in-world.	Gérer les engins de siège d'un coup d'œil	jeu
+Manage your dfhack keybinds visually.	Gérer vos raccourcis dfhack visuellement.	jeu
+Manages seed and plant cooking based on seed stock levels.	Gère la cuisson des semences/plantes selon les stocks de semences.	jeu
+Manange your active mods.	Gérer vos mods actifs.	jeu
+Manipulate vermin colonies and hives.	Gérer les colonies de vermines et les ruches.	jeu
+Manual	Manuel	scripts/gui/quantum.lua
+Manual edits will be overwritten.	Modifications manuelles écrasées.	scripts/gui/settings-manager.lua
+Manually	Placer	lua/plugins/buildingplan/planneroverlay.lua
+Mark all fortress goods	Marquer tous les biens (fort.)	scripts/internal/confirm/specs.lua
+Mark all merchant goods	Marquer **marchandises** auto.	scripts/internal/confirm/specs.lua
+Mark the job related to what you're looking at as high priority.	Marquer le travail lié à ce que vous regardez comme prioritaire.	jeu
+Mason's Workshop	Atelier de maçonnerie	scripts/internal/quickfort/build.lua
+Mass Remove	Supprimer en masse	scripts/gui/mass-remove.lua
+Mass select things to remove.	Sélection massive pour suppression.	jeu
+Mass-pit caged creatures	Libérer cagés (masse)	scripts/gui/masspit.lua
+Masterful	Maîtrise	lua/plugins/buildingplan/filterselection.lua
+Mat class	Classe Mat	scripts/gui/workflow.lua
+Matching tools	Outils correspondants	scripts/gui/launcher.lua
+Material	Matériau	lua/plugins/buildingplan/filterselection.lua
+Material Values	Valeurs des matériaux	scripts/gui/tiletypes.lua
+Material etc	Matériaux etc	scripts/gui/workflow.lua
+Material:	Matériau :	scripts/gui/tiletypes.lua
+Max	Maximiser	scripts/internal/caravan/common.lua
+Max Depth:	Profondeur max :	scripts/machine-toggle.lua
+Max Weight:	Poids max :	scripts/machine-toggle.lua
+Max condition:	Condition max :	scripts/internal/caravan/common.lua
+Max disposition:	Disposition max :	lua/plugins/zone.lua
+Max quality:	Max qualité :	lua/plugins/buildingplan/filterselection.lua
+Max skill:	Maximiser la compétence:	lua/plugins/orders.lua
+Max status:	Statut max :	lua/plugins/zone.lua
+Max value:	Valeur max :	scripts/internal/caravan/common.lua
+Maximum fish target: 	Cible max. poissons : 	scripts/gui/autofish.lua
+Mechanic's Workshop	Atelier mécanique	scripts/internal/quickfort/build.lua
+Mechanism	Mécanisme	lua/plugins/buildingplan.lua
+Mechanism in target will be freed and moved to the ground.	Mécanisme de la cible sera libéré et déplacé au sol.	lua/plugins/buildingplan/unlink_mechanisms.lua
+Mechanism in target will be kept in the building. You can free it later.	Mécanisme dans la cible sera conservé dans la construction. Vous pouvez le libérer plus tard.	lua/plugins/buildingplan/unlink_mechanisms.lua
+Mechanism safety:	Mécanisme : Sécurité:	lua/plugins/buildingplan/mechanisms.lua
+Mechanisms in linked buildings will be freed and moved to the ground.	Mécanismes des bâtiments liés seront libérés et déplacés au sol.	lua/plugins/buildingplan/unlink_mechanisms.lua
+Mechanisms in linked buildings will be kept in the buildings. You can free them later.	Mécanismes des bâtiments liés seront conservés dans les bâtiments. Vous pourrez les libérer plus tard.	lua/plugins/buildingplan/unlink_mechanisms.lua
+Meeting Area	Zone de rassemblement	scripts/internal/quickfort/zone.lua
+Melt masterworks	Faire fondre les œuvres maîtresses	lua/plugins/stockpiles.lua
+Melting	Fonte	lua/plugins/stockpiles.lua
+Mess with the justice system.	Manipuler le système judiciaire.	jeu
+Metalsmith's Forge	Forge du forgeron	scripts/internal/quickfort/build.lua
+Military	Sortie militaire	lua/plugins/sort/info.lua
+Mill	Moulin	scripts/gui/kitchen-info.lua
+Millstone	Moulin à grain	scripts/internal/quickfort/build.lua
+Min Depth:	Profondeur min :	scripts/machine-toggle.lua
+Min Weight:	Poids min :	scripts/machine-toggle.lua
+Min condition:	Min. condition :	scripts/internal/caravan/common.lua
+Min disposition:	Disposition minimale :	lua/plugins/zone.lua
+Min quality:	Qualité min :	lua/plugins/buildingplan/filterselection.lua
+Min skill:	Compétence min :	lua/plugins/orders.lua
+Min status:	Statut min :	lua/plugins/zone.lua
+Min value:	Valeur min :	scripts/internal/caravan/common.lua
+Minecarts:	Minecarts :	scripts/machine-toggle.lua
+Minimal text .csv	Texte minimal .csv	scripts/gui/blueprint.lua
+Mirror diagonal: 	Refleter en diagonale : 	scripts/gui/design.lua
+Mirror horizontal: 	Symétrie horizontale : 	scripts/gui/design.lua
+Mirror vertical: 	Symétrie verticale : 	scripts/gui/design.lua
+Mismatched resolution behavior	Comportement de résolution non correspondante	scripts/gui/settings-manager.lua
+Missing	Trouver	scripts/gui/adv-finder.lua
+Missing nemesis records have been known to cause	Enregistrements de némésis manquants connus pour causer	scripts/internal/notify/notifications.lua
+Mod	Gestionnaire de mods	scripts/gui/mod-manager.lua
+Mod Manager	Gestionnaire de mods	scripts/gui/mod-manager.lua
+Mode:	Mode :	scripts/gui/liquids.lua
+Modify the colors in the DF UI.	Modif. couleurs de l'UI DF.	jeu
+Modify the colors used by the DF UI.	Modifier les couleurs de l'interface de DF.	jeu
+Modify the duration of the pre-game world update.	Modifier la durée de la mise à jour du monde avant le jeu.	jeu
+Modify the pet population cap.	Modif. la limite des animaux domestiques.	jeu
+Modify unit preferences.	Préf. unité.	jeu
+Modify unit skills.	Modifier les compétences.	jeu
+Modlist Manager	Gestionnaire de mods	scripts/gui/mod-manager.lua
+Monitors irritation and shows chances of invasion.	Surveille l'irritation et affiche les chances d'invasion.	scripts/agitation-rebalance.lua
+Mood:	Moralité :	jeu
+Mood: 	Moralité : 	scripts/internal/unit-info-viewer/overall-mood.lua
+More Options	Options avancées	scripts/gui/tiletypes.lua
+More information (DFHack):	Infos DFHack : +	scripts/view-item-info.lua
+More options	Options avancées	scripts/gui/tiletypes.lua
+Mortal mode: hide "armok" tools	Mode mortel : cacher outils Armok.	scripts/internal/control-panel/registry.lua
+Mother:	Mère :	scripts/gui/family-affairs.lua
+Mouse double click speed (ms)	Vit. double-clic souris (ms)	scripts/internal/control-panel/registry.lua
+Mouse initial scroll repeat delay (ms)	Délai initial de répét. souris (ms)	scripts/internal/control-panel/registry.lua
+Mouse scroll repeat delay (ms)	Délai rép. défilement souris (ms)	scripts/internal/control-panel/registry.lua
+Move any draggable points	Déplacer tout point déplaçable	scripts/gui/design.lua
+Move goods to/from depot	Déplacer les stocks vers/depuis le dépôt.	scripts/internal/caravan/movegoods.lua
+Move items into a unit's inventory.	Placer des objets dans l'inventaire d'une équipe.	jeu
+Move map view to location of target	Déplacer la vue vers la cible.	scripts/gui/gm-editor.lua
+Move the center point	Déplacer le point central	scripts/gui/design.lua
+Moves stuck wildlife off the map so new waves can enter.	Dép. la faune bloquée hors carte pour autoriser de nouvelles vagues.	jeu
+Multi	Multiplier	scripts/gui/quantum.lua
+Multi-function unit management interface.	Gestionnaire multifonction des unités.	jeu
+Multi-rebuild	Rebâtir plusieurs	lua/plugins/buildingplan/filterselection.lua
+Name	Nom	lua/plugins/buildingplan/itemselection.lua
+Name components:	Nom des composants :	scripts/gui/rename.lua
+Name:	Nom :	scripts/gui/family-affairs.lua
+Name: 	Nom : 	scripts/gui/quantum.lua
+Need threshold for training: 	Seuil d'entraînement : 	scripts/gui/autotraining.lua
+Nest Box	Boîte de nidification	scripts/internal/quickfort/build.lua
+New Keybind	Lier une touche	scripts/gui/keybinds.lua
+New note	Nouvelle note	scripts/gui/notes.lua
+New vanilla mods are not included in the preset.	Nouveaux mods natifs absents de la config. par défaut.	scripts/gui/mod-manager.lua
+New workflow constraint	Nouvelle contrainte de flux.	scripts/gui/workflow.lua
+Next	Suivant	scripts/quickstart-guide.lua
+Next Section	Prochaine section	scripts/internal/journal/table_of_contents.lua
+Next component	Prochain composant	scripts/gui/rename.lua
+Next job in the list	Prochain travail de la liste	scripts/gui/advfort.lua
+Nickname behavior (adventure mode)	Comportement du surnom (mode aventure)	scripts/gui/settings-manager.lua
+Nickname behavior (fortress mode)	Comportement du surnom (mode forteresse)	scripts/gui/settings-manager.lua
+Nickname behavior (legends mode)	Comportement du surnom (mode légendes)	scripts/gui/settings-manager.lua
+No additional civilizations found.	Aucune civ. supplémentaire trouvée.	scripts/embark-anyone.lua
+No artifacts around here.	Aucun artefact dans le coin.	scripts/gui/sitemap.lua
+No burrows defined. Please define one to use for the civalert.	Aucun terrier défini. Définissez-en un pour utiliser civalert.	scripts/gui/civ-alert.lua
+No files generated (see console for any error output)	Aucun fichier généré (voir la console pour les messages d'erreur)	scripts/gui/blueprint.lua
+No help available.	Aucune aide disponible.	jeu
+No items required.	Aucun objet requis.	lua/plugins/buildingplan/planneroverlay.lua
+No matching buildings	Aucun bât. correspondant.	lua/gui/buildings.lua
+No matching constraints	Aucune contrainte valide.	scripts/gui/workflow.lua
+No matching items	Aucun objet correspondant	scripts/gui/tiletypes.lua
+No matching materials	Matériaux introuvables.	lua/gui/materials.lua
+No outstanding agreements	Accords en attente : aucun	scripts/gui/petitions.lua
+No pond/pit zones found! Create one first.	Aucune zone mare/puits ! Créez-en une.	scripts/gui/masspit.lua
+No results	Aucun résultat	scripts/gui/adv-finder.lua
+No selected units	Aucune unité sélectionnée	scripts/gui/teleport.lua
+No stockpiles with caged creatures found! Create one first.	Aucun stock contenant des créatures en cage trouvé ! Crée-en un d'abord.	scripts/gui/masspit.lua
+No units on the map are missing their nemesis records.	Aucune unité sur la carte n’a perdu ses enregistrements de némésis.	scripts/internal/notify/notifications.lua
+No worker	Ouvrier absent	scripts/gui/workshop-job.lua
+Nobody around. Spooky!	Personne ici. Frissons !	scripts/gui/sitemap.lua
+None	Conserver les salles	lua/plugins/preserve-rooms.lua
+None (ex: 1234567)	Aucun	scripts/internal/control-panel/registry.lua
+None (please select a unit)	Aucun (sélec. un nain).	scripts/gui/family-affairs.lua
+None (please select an adult female)	Aucun (sélectionnez une femme adulte).	scripts/gui/family-affairs.lua
+North	Nord	scripts/gui/quantum.lua
+Not available in adventure mode.	Non disponible en mode aventure.	scripts/gui/pathable.lua
+Note	Note	scripts/internal/notes/note_manager.lua
+Note: 	Note : 	scripts/gui/gm-editor.lua
+Notification settings	Réglages des notifications	scripts/gui/notify.lua
+Notifies when a production mandate is within 1 month of expiring.	Avertit quand un mandat de production expire dans moins d'un mois.	scripts/internal/notify/notifications.lua
+Notifies when a squad is stuck on the world map.	Avertit lorsqu'une équipe est bloquée sur la carte du monde.	scripts/internal/notify/notifications.lua
+Notifies when an invasion is stuck off the map, blocking migrants and caravans.	Avertit lorsqu'une invasion est bloquée hors de la carte, bloquant les migrants et les caravanes.	scripts/internal/notify/notifications.lua
+Notifies when there are active invaders on the map.	Avertit en cas d'invasion active sur la carte.	scripts/internal/notify/notifications.lua
+Notifies when there are agitated animals on the map.	Avertit en cas d'animaux agités sur la carte.	scripts/internal/notify/notifications.lua
+Notifies when there are no squads set up for training	Avertit quand aucune équipe n'est configurée pour l'entraînement	scripts/internal/notify/notifications.lua
+Notifies when there are non-invader hostiles (e.g. megabeasts) on the map.	Avertit en cas de présence d’ennemis non-invasifs (ex. : mégabêtes) sur la carte.	scripts/internal/notify/notifications.lua
+Notifies when thieving or mischievous creatures are on the map.	Avertit en cas de présence de créatures voleurs ou malicieuses sur la carte.	scripts/internal/notify/notifications.lua
+Notifies when traders are ready to trade at the depot.	Avertit quand les marchands sont prêts à commercer au **dépôt**.	scripts/internal/notify/notifications.lua
+Notifies when units are stranded from the main group.	Avertit quand des unités sont séparées du groupe principal.	scripts/internal/notify/notifications.lua
+Notifies when you have agreed to build (but have not yet built) a guildhall or temple.	Avertit quand vous avez accepté de construire (mais n’avez pas encore construit) une guilde ou un temple.	scripts/internal/notify/notifications.lua
+Now planting: ?	En train de planter : ?	lua/plugins/autofarm.lua
+Number formatting style for DFHack tool UIs.	Formatage des nombres pour les UIs des outils DFHack.	scripts/internal/control-panel/registry.lua
+Number of barrels to reserve: 	Nombre de barils à réserver : 	scripts/gui/settings-manager.lua
+Number of weapons:	Nombre d'armes :	lua/plugins/buildingplan/planneroverlay.lua
+OK to build	Construire	lua/plugins/buildingplan/planneroverlay.lua
+Obscure engravings by default	Gravures obscures par défaut	scripts/gui/settings-manager.lua
+Off	Désact.	lua/gui/widgets/labels/toggle_hotkey_label.lua
+Offer fortress goods	Proposer des biens de forteresse	scripts/internal/confirm/specs.lua
+Offering Place	Autel	scripts/internal/quickfort/build.lua
+Office	Bureau	scripts/internal/quickfort/zone.lua
+On (even)	Allumer (pair)	scripts/gui/design.lua
+On (odd)	Activer (impair)	scripts/gui/design.lua
+On restraint	Contrôler	lua/plugins/zone.lua
+Only	Trier	lua/plugins/sort.lua
+Open Legends Mode	Mode Légendes	scripts/open-legends.lua
+Open a legends screen from fort or adventure mode.	Ouvrir écran légendes (mode forteresse/aventure).	jeu
+Open reference offseted by index	Ouvrir la référence décalée par l'index	scripts/gui/gm-editor.lua
+Open selected entry as something else	Ouvrir la sélection en tant qu'autre chose	scripts/gui/gm-editor.lua
+Order	Ordre	scripts/gui/quantum.lua
+Ordinary	Standard	lua/plugins/buildingplan/filterselection.lua
+Orientation editor	Éditeur d'orientation	scripts/internal/gm-unit/editor_orientation.lua
+Other squads:	Équipes :	lua/plugins/sort.lua
+Other visitors	Visiteurs divers	lua/plugins/sort/info.lua
+Others	Autres	lua/plugins/sort/info.lua
+Out	Sortir	scripts/gui/quickcmd.lua
+Outer Tiles:	Tuiles extérieures :	scripts/gui/design.lua
+Outline map blocks on the map screen.	Délimiter les blocs sur la carte.	jeu
+Overlay 	Surcouche 	scripts/gui/spectate.lua
+Overlay to allow changing track stop and roller settings after construction.	Surcouche pour modifier les réglages des arrêts de voie et des rouleaux après construction.	jeu
+Overlay to modify pressure plates and gear assemblies after construction.	Surcouche pour modifier les plaques de pression et les assemblages de mécanismes après construction.	jeu
+Paint	Peindre	scripts/gui/tiletypes.lua
+Paint mode:	Mode peinture :	scripts/gui/liquids.lua
+Paints tiles of specified types onto the map.	Appliquer des tuiles des types spécifiés sur la carte.	jeu
+Partially trained	Partiellement formé	lua/plugins/zone.lua
+Pathability Viewer	Affichage des chemins	scripts/gui/pathable.lua
+Pathability group:	Groupe de cheminement :	scripts/gui/pathable.lua
+Pause after autosaving	Pause après auto-sauv.	scripts/gui/settings-manager.lua
+Pause this confirmation	Confirmer la pause	lua/gui/dialogs.lua
+Paved Road	Route pavée	scripts/internal/quickfort/build.lua
+Pen/Pasture	Pâturage	scripts/internal/quickfort/zone.lua
+Perform basic checks for DFHack release readiness.	Vérifier la préparation de DFHack pour une sortie.	jeu
+Perform bulk operations on groups of items.	Opérations en masse sur groupes d'objets.	jeu
+Perform fort-like jobs in adventure mode.	Tâches de forteresse en mode aventure.	jeu
+Permitted General Work Order Labors	Labours autorisés (ordres gén. de travail)	lua/plugins/orders.lua
+Personality editor	Éditeur de personnalité	scripts/internal/gm-unit/editor_personality.lua
+Pet	Animal	lua/plugins/zone.lua
+Petitions	Demandes	scripts/gui/petitions.lua
+Pit/Pond	Fosse/Bassin	scripts/internal/quickfort/zone.lua
+Place any extra points	Placer pts extra (max) :	scripts/gui/design.lua
+Place magma, water or obsidian.	Placer magma, eau ou obsidienne.	jeu
+Plan building placement before you have materials.	Prévis. emplacement avant mat.	jeu
+Please click here to create an Autosave	Créer une sauvegarde automatique	scripts/open-legends.lua
+Please deselect any selected buildings, stockpiles or zones before attempting to remove them.	Veuillez désélectionner tous les bâtiments, stocks ou zones sélectionnés avant de les supprimer.	scripts/gui/mass-remove.lua
+Please enter a filename	Nom du fichier à sauvegarder	lua/plugins/orders.lua
+Please enter a site to see locations.	Veuillez entrer un site pour voir les emplacements.	scripts/gui/sitemap.lua
+Please report this to the DFHack team.	Signaler ceci à l'équipe DFHack.	scripts/gui/prerelease-warning.lua
+Please select a unit.	Sélectionnez une unité.	scripts/gui/unit-info-viewer.lua
+Population cap	Limite population	scripts/gui/settings-manager.lua
+Pre-release build	Version pré-lancement	lua/plugins/overlay.lua
+Pregnancy term (in months):	Durée de grossesse (en mois) :	scripts/gui/family-affairs.lua
+Prepares the game for spawning creatures by switching to arena.	Prépare le jeu pour l'apparition des créatures en passant en mode arène.	jeu
+Preserve tomb assignments when assigned units die.	Conserver les assign. de tombes si les unités assignées meurent.	jeu
+Preset is being unmarked as the default for safety.	Désélection en cours (par sécurité) du modèle par défaut.	scripts/gui/mod-manager.lua
+Press	Afficher	scripts/gui/kitchen-info.lua
+Pressure Plate	Plaque de pression	scripts/internal/quickfort/build.lua
+Pretty text .csv	Afficher le plan	scripts/gui/blueprint.lua
+Prev Section	Précédent	scripts/internal/journal/table_of_contents.lua
+Prev component	Précédent élément	scripts/gui/rename.lua
+Prevent blocking jobs:	Empêcher les travaux bloquants :	scripts/gui/suspendmanager.lua
+Prevent dwarves from getting stuck and refusing to work.	Empêcher les nains de se coincer et de refuser de travailler.	scripts/internal/control-panel/registry.lua
+Prevent dwarves from getting stuck in Worship! states.	Empêcher les nains de rester coincés dans les états d’adoration !	jeu
+Prevent infinite accumulation of roaming undead.	Empêcher l'accumulation infinie d'undead errants.	jeu
+Prevent item scatter when a site is reclaimed or visited.	Empêcher la dispersion des objets lors de la récl. ou visite d’un site.	jeu
+Prevent key events handled by DFHack windows from also affecting the vanilla widgets.	Empêcher les événements clavier gérés par les fenêtres DFHack d'affecter aussi les widgets originaux.	scripts/internal/control-panel/registry.lua
+Prevent the game from re-pausing right after unpausing.	Empêcher le jeu de repauser juste après avoir repris.	jeu
+Prevents NOEXERT units from getting tired when training.	Empêche les unités **NOEXERT** de se fatiguer pendant l'entraînement.	jeu
+Prevents adamantine clothing from wearing out while being worn.	Empêche les vêtements en adamantine de s’user lorsqu’ils sont portés.	scripts/internal/control-panel/registry.lua
+Prevents legends mode from being exited while an export is in progress.	Empêche la sortie du mode légendes pendant qu'une exportation est en cours.	scripts/internal/exportlegends/asyncexport.lua
+Prevents the game from re-pausing right after the first unpause when "pause on load" is enabled.	Empêche le jeu de repauser immédiatement après le premier dépause lorsque « pause au chargement » est activé.	scripts/internal/control-panel/registry.lua
+Preview manager orders	Aperçu des ordres du gérant	scripts/gui/quickfort.lua
+Previous job in the list	Précédent travail de la liste	scripts/gui/advfort.lua
+Print a tree_info visualization of the tree at the cursor.	Afficher une visualisation d'arbre_info de l'arbre sous le curseur.	jeu
+Print memory ranges of the DF process.	Afficher les plages de mémoire du processus DF.	jeu
+Print mode	Mode d'affichage	scripts/gui/settings-manager.lua
+Priority:	Priorité :	scripts/gui/design.lua
+Pristine	Propre	scripts/internal/caravan/common.lua
+Process priority	Priorité des tâches	scripts/gui/settings-manager.lua
+Profession editor	Éditeur métier	scripts/internal/gm-unit/editor_profession.lua
+Progress Bar:	Barre de progression :	scripts/internal/unit-info-viewer/skills-progress.lua
+Protect fertile eggs incubating in a nestbox.	Protéger les œufs fertiles incubés dans un nid.	jeu
+Protect trees that produce brewable items	Protéger les arbres à ingrédients brassables.	scripts/gui/autochop.lua
+Protect trees that produce cookable items	Protéger arbres (aliments cuisinables)	scripts/gui/autochop.lua
+Protect trees that produce edible items	Protéger les arbres à récolte comestible.	scripts/gui/autochop.lua
+Protect useful items from being cooked.	Prévenir la cuisson des objets utiles.	jeu
+Provides a Lua API for accessing network sockets.	Fournit une API Lua pour accéder aux sockets réseau.	jeu
+Provides a Lua API for random distributions.	Fournit une API Lua pour les distributions aléatoires.	jeu
+Provides a Lua API for reacting to in-game events.	Fournit une API Lua pour réagir aux événements du jeu.	jeu
+Provides a Lua API for reading xlsx files.	Fournit une API Lua pour lire les fichiers xlsx.	jeu
+Provides commands for cleaning spatter from the map.	Nettoyer les éclaboussures de la carte.	jeu
+Provides commands for controlling debug log verbosity.	Contrôle le niveau de détail des logs de débogage.	jeu
+Provides commands for designating tiles for digging.	Fournit des commandes pour désigner des tuiles à creuser.	jeu
+Provides commands that help you analyze natural resources.	Fournit des commandes pour analyser les ressources naturelles.	jeu
+Provides the backend logic for fix/occupancy.	Logique arrière-plan pour *fix/occupation*.	jeu
+Psychic 	Télépathie 	scripts/gui/gm-editor.lua
+Put out fires.	Éteindre les feux.	jeu
+Quantity	Quantité	scripts/gui/seedwatch.lua
+Quantum	Quantum	scripts/gui/quantum.lua
+Quern	Meule	scripts/internal/quickfort/build.lua
+Queue manager jobs based on free space in stockpiles.	Gérer les tâches du gestionnaire selon l'espace libre dans les stocks.	jeu
+Queue order	Ordre en attente	lua/plugins/buildingplan/planneroverlay.lua
+Quick Command	Commande rapide	scripts/gui/quickcmd.lua
+Quickfort	Forteresse rapide	scripts/gui/quickfort.lua
+Quickly adjust burrow tiles and units.	Ajust. rapide des tuiles et unités du terrier.	jeu
+Quickly and easily create quantum stockpiles.	Créer rapidement des stocks quantiques.	jeu
+Quickly get your civilians to safety.	Rapidement évacuer vos citoyens en sécurité.	jeu
+Quickly run saved commands.	Exécuter les commandes enregistrées.	jeu
+Quickly view, butcher, or geld groups of animals.	Voir rapidement, abattre ou castrer des groupes d'animaux.	jeu
+Quickstart guide	Guide rapide	lua/plugins/hotkeys.lua
+Race	Race	scripts/gui/autobutcher.lua
+Raises adventurer stats to max.	Augmente les stats de l’aventurier à max.	jeu
+Raises to East	Monter à l'est	scripts/internal/quickfort/build.lua
+Raises to North	Monter au nord	scripts/internal/quickfort/build.lua
+Raises to South	Monter au sud	scripts/internal/quickfort/build.lua
+Raises to West	Monter à l'ouest	scripts/internal/quickfort/build.lua
+Ramp	Ramp	scripts/gui/design.lua
+Ramps	Pentes	scripts/gui/design.lua
+Random	Renommer	scripts/gui/rename.lua
+Randomize component	Réorganiser aléatoirement	scripts/gui/rename.lua
+Randomly select DFHack scripts to run.	Exécuter aléatoirement les scripts DFHack.	jeu
+Re-run finder	Relancer la recherche	scripts/internal/confirm/specs.lua
+Recently used	Utilisé récemment	lua/plugins/buildingplan/itemselection.lua
+Record a live game map in a quickfort blueprint.	Enregistrer une carte live → plan *quickfort*.	jeu
+Reduce stress values for fortress dwarves.	Réduire le stress des nains (valeurs).	jeu
+Reduce the time that dwarves idle after completing a job.	Réduire le temps d'inactivité des nains après un travail.	jeu
+Refuse	Refuser	scripts/internal/quickfort/place.lua
+Region Map Export (regions.csv)	Export carte régions (régions.csv)	scripts/gui/export-world-map.lua
+Regrow surface grass and cavern moss.	Régénérer herbe/mousse (surf./cav.).	jeu
+Reinforced Wall	Mur renforcé	scripts/internal/quickfort/build.lua
+Reinforced Walls	Murs renforcés	scripts/gui/design.lua
+Reload a loaded plugin.	Recharger un plugin chargé.	jeu
+Remove	Retirer	scripts/gui/liquids.lua
+Remove Designation	Supprimer la désignation	scripts/gui/design.lua
+Remove burrow	Supprimer le terrier	scripts/internal/confirm/specs.lua
+Remove contaminants from tiles, items, and creatures.	Nettoyer les contaminants des cases, objets et créatures.	jeu
+Remove dead units from the list so migrants can arrive again.	Supprimer les unités mortes de la liste pour permettre l'arrivée de migrants.	jeu
+Remove depot	Supprimer dépôt	scripts/internal/confirm/specs.lua
+Remove items from caged prisoners.	Retirer les objets des prisonniers cagés.	jeu
+Remove lover	Retirer l'amant	scripts/gui/family-affairs.lua
+Remove manger order	Supprimer ordre de travail	scripts/internal/confirm/specs.lua
+Remove or schedule for removal	Supprimer ou planifier la suppression	scripts/gui/mass-remove.lua
+Remove stockpile	Supprimer le stock	scripts/internal/confirm/specs.lua
+Remove wear from items in your fort.	Retirer l'usure des objets de votre fort.	jeu
+Remove zone	Supprimer la zone	scripts/internal/confirm/specs.lua
+Removes a civil war.	Supprime une guerre civile.	jeu
+Removes all ramps designated for removal from the map.	Supprime toutes les rampes marquées pour suppression de la carte.	jeu
+Removes all smoke from the map.	Supprime toute la fumée de la carte.	jeu
+Removes all unhappy thoughts due to lack of clothing.	Supprime toutes les pensées mécontentes dues au manque de vêtements.	jeu
+Removes all webs from the map.	Supprime toutes les toiles d’auto.	jeu
+Removes emotions associated with seeing a dead body.	Supprime les émotions liées à la vue d'un cadavre.	jeu
+Removes jobs with an id of -1 from units.	Supprime les tâches (id -1) des unités.	jeu
+Removes unusable liquids from caravan manifests.	Supprime les liquides inutilisables des listes de caravane.	jeu
+Rename	Renommer	scripts/gui/mod-manager.lua
+Rename units or items with the DF name generator.	Renommer unités/objets via le gén. de noms DF.	jeu
+Rename world	Renommer le monde	scripts/gui/rename.lua
+Render map notes.	Afficher les notes.	scripts/notes.lua
+Rendu HD-2D : terrain 3D de la forteresse sous l'interface de DF.	Rendu HD-2D : terrain 3D de la forteresse sous l'interface DF.	jeu
+Repair or replace a fortress's dead/missing land holder.	Rétablir ou remplacer le propriétaire foncier mort/manquant d'une forteresse.	jeu
+Repeat tiletypes command at cursor (with brush).	Répéter type de carreau au curseur (pinceau).	jeu
+Repeat tiletypes command at cursor (with single tile brush).	Répéter type de carreau au curseur (pinceau 1).	jeu
+Repeat:	Construire:	scripts/gui/quickfort.lua
+Replace	Remplacer	scripts/gui/tiletypes.lua
+Replace DF's continue game screen with a searchable list.	Remplacer écran *Reprise* DF par liste *recherchable*.	jeu
+Replentishes mined-out adamantine.	Reconstitue l'adamantite épuisée.	jeu
+Report cursor and mouse position, along with other info.	Rapport curseur/souris + infos (config. `report_mouse`).	jeu
+Report unit job transitions as they happen.	Signaler les transitions d’ordres des unités (auto).	jeu
+Reports citizens who can't reach any other citizens.	Signaler les citoyens incapables d'atteindre d'autres citoyens.	jeu
+Reports missing nemesis records, indicating savegame corruption.	Signale les enregistrements de nemesis manquants, indiquant une corruption de la sauvegarde.	scripts/internal/notify/notifications.lua
+Reports units that are dangerously hungry, thirsty, or drowsy.	Signale les unités dangereusement affamées, assoiffées ou somnolentes.	scripts/internal/notify/notifications.lua
+Reposition DFHack overlay widgets.	Réorganiser les widgets de la surcouche DFHack.	jeu
+Reposition overlay widgets	Réajust. surcouche widgets	scripts/gui/overlay.lua
+Reset	Réinitialiser	scripts/gui/design.lua
+Reset selected to default	Réinitialiser la sélection aux défauts.	scripts/gui/autofarm.lua
+Reset tag filter	Réinitialiser filtre	scripts/gui/launcher.lua
+Reset to default	Réinitialiser aux valeurs par défaut	scripts/gui/control-panel.lua
+Resets unit age.	Réinitialiser l'âge.	jeu
+Residents	Habitants	lua/plugins/sort/info.lua
+Resize armor and clothing.	Redimensionner armures/vêtements.	jeu
+Restore defaults	Réinitialiser les valeurs par défaut	scripts/gui/control-panel.lua
+Restore map on close:	Rétab. carte à la fermeture :	scripts/gui/reveal.lua
+Restraint	Confinement	scripts/internal/quickfort/build.lua
+Restrict traffic on every visible square with liquid.	Restreindre le trafic sur chaque case visible avec liquide.	jeu
+Restrict traffic on squares above visible ice.	Restreindre le trafic sur les cases au-dessus de la glace visible.	jeu
+Resume suspended building construction jobs.	Reprendre les ordres de construction suspendus.	jeu
+Retire location	Retirer emplacement	lua/plugins/zone.lua
+Retracting	Retirer	scripts/internal/quickfort/build.lua
+Return to game	Revenir au jeu	scripts/gui/sandbox.lua
+Reveal	Révéler	scripts/gui/reveal.lua
+Reveal all sites in the world.	Révéler tous les sites du monde.	jeu
+Reveal in World	Révéler dans le monde	scripts/gui/siegemanager.lua
+Reveal map tiles.	Révéler les tuiles de la carte.	jeu
+Reveal or hide the world map.	Afficher/masquer la carte du monde.	jeu
+Reveal sneaking units.	Afficher les unités furtives.	jeu
+Reveal the map.	Révéler la carte.	jeu
+Revert a revealed map to its unrevealed state.	Rétablir la carte révélée à son état non révélé.	jeu
+Rewrites the veins to make them extend in 3D space.	Réécrit les veines pour les étendre en 3D.	jeu
+Right	Droite	lua/plugins/buildingplan/itemselection.lua
+Right click on this window to cancel.	Annuler avec un clic droit sur cette fenêtre.	scripts/gui/embark-anywhere.lua
+Risky visitors	Visiteurs risqués	lua/plugins/sort/info.lua
+River	Cours d'eau	scripts/gui/liquids.lua
+River Export (rivers.csv)	Export rivières (rivers.csv)	scripts/gui/export-world-map.lua
+Road Export (roads.geojson)	Export routes (roads.geojson)	scripts/gui/export-world-map.lua
+Roaming	Errer	lua/plugins/zone.lua
+Rotate	Faire tourner	scripts/gui/design.lua
+Run DFHack commands based on the the civ id of the current fort.	Exécuter les commandes DFHack basées sur l'ID de la civilisation de la forteresse actuelle.	jeu
+Run DFHack commands when a unit attacks or defends.	Exécuter les cmd DFHack à l’attaque/défense d’une unité.	jeu
+Run DFHack commands when a unit uses an item.	Exécuter les commandes DFHack à l’usage d’un objet par une unité.	jeu
+Run DFHack commands when custom reactions complete.	Exécuter les cmd DFHack à la fin des réactions perso.	jeu
+Run DFHack commands when projectiles hit their targets.	Exécuter les cmd DFHack à l'impact des projectiles.	jeu
+Run Lua script commands.	Exécuter les commandes Lua.	jeu
+Run Map Exports!	Exporter la carte !	scripts/gui/export-world-map.lua
+Run commands only if they haven't been run before in this world.	Exécuter les commandes uniquement si elles n'ont pas déjà été exécutées dans ce monde.	jeu
+Run commands when a fortress is first started.	Exécuter les commandes au démarrage d'une forteresse.	jeu
+Run commands when game state changes occur.	Exécuter des commandes aux changements d'état du jeu.	jeu
+Run dynamically generated script code.	Exécuter un script gén. dynam.	jeu
+Run multiple DFHack commands.	Exécuter plusieurs commandes DFHack.	jeu
+Run tiletypes commands (seperated by ' ; ').	Exécuter les cmd. de type de tuile (séparées par ';'):	jeu
+SI suffix (ex: 1.23M)	Afficher suffixes SI (ex: 1,23M)	scripts/internal/control-panel/registry.lua
+Sand	Sable	scripts/internal/quickfort/zone.lua
+Save	Enregistrer	scripts/gui/control-panel.lua
+Save Keybinds	Enregistrer raccourcis	scripts/gui/keybinds.lua
+Save after embarking	Enregistrer après embarquement	scripts/gui/settings-manager.lua
+Save current	Enregistrer actuel	scripts/gui/mod-manager.lua
+Save settings	Enregistrer les réglages	scripts/gui/settings-manager.lua
+Save standing orders (all tabs)	Enregistrer ordres (tous onglets)	scripts/gui/settings-manager.lua
+Save work details	Enregistrer détails travail	scripts/gui/settings-manager.lua
+Saved	Enregistré	scripts/gui/settings-manager.lua
+Saved settings restored	Réglages sauvg. restaurés	scripts/gui/settings-manager.lua
+Scan DF structures for errors.	Vérif. struct. DF pour erreurs.	jeu
+Scan for and print likely vtable addresses.	Rechercher et afficher les adresses vtable probables.	jeu
+Scan the map for metal ores.	Balayer la carte pour minerais (métal).	jeu
+Schedule cheese making jobs based on milk reserves.	Planifier fabrication fromage (réserves lait).	jeu
+Scientific (ex: 1.2e+06)	Scientifique (ex: 1,2e+06)	scripts/internal/control-panel/registry.lua
+Screw	Perce	lua/plugins/buildingplan.lua
+Screw Press	Presse à vis	scripts/internal/quickfort/build.lua
+Scroll the game world and region maps when the mouse reaches the window border.	Faire défiler la carte du monde et de la région lorsque la souris atteint le bord de la fenêtre.	jeu
+Search	Rechercher	lua/plugins/orders.lua
+Search and sort lists shown in the DF interface.	Recherche et tri des listes dans l'interface de DF.	jeu
+Search/print data algorithmically.	Recherche/impr. données alg.	jeu
+Search: 	Rechercher : 	lua/plugins/zone.lua
+Seat	Siège	scripts/internal/quickfort/build.lua
+Second Curve Point	Point de courbe 2	scripts/internal/design/shapes.lua
+See help for option details:	Voir aide pour détails des options :	scripts/gui/spectate.lua
+See inside containers:	Voir les contenants :	scripts/internal/caravan/pedestal.lua
+See live updates of changing values	Voir les mises à jour en direct des valeurs.	scripts/gui/gm-editor.lua
+See the preferences of a dwarf or set them to a designated profile.	Voir les préférences d'un nain ou les définir selon un profil désigné.	jeu
+Seedwatch	Suivi des semailles	scripts/gui/seedwatch.lua
+Seedwatch is	Observation des semailles	scripts/gui/seedwatch.lua
+Seize merchant goods	Saisir les marchandises marchandes	scripts/internal/confirm/specs.lua
+Select	Sélectionner	scripts/gui/tiletypes.lua
+Select (or click on) an animal stockpile with caged creatures to pit.	Sélectionner (ou cliquer sur) un stock de bétail captif pour le combat.	scripts/gui/masspit.lua
+Select Building	Sélectionner un bâtiment	lua/gui/buildings.lua
+Select Item	Sélectionner objet	scripts/gui/tiletypes.lua
+Select Material	Sélectionner Matériau	lua/gui/materials.lua
+Select Stockpile Order	Ordre stockpile :	lua/plugins/stockflow.lua
+Select a Key Combination	Choisir une comb. de touches	scripts/gui/keybinds.lua
+Select a civilization to add to the list of origin civs:	Ajouter une civilisation à la liste des civilisations d'origine :	scripts/embark-anyone.lua
+Select all	Sélectionner tout	scripts/gui/manipulator.lua
+Select all items on this z-level	Sélec. tous les objets (niveau-z)	scripts/gui/autodump.lua
+Select all/none	Sélectionner tout/rien	lua/plugins/sort/unitselector.lua
+Select blueprint phases to export.	Sélectionner phases plan à exporter.	scripts/gui/blueprint.lua
+Select by value	Sélectionner par valeur	scripts/internal/caravan/tradeagreement.lua
+Select exports to place in dfhack-config/map-export:	Sélectionner les exports à placer dans dfhack-config/map-export :	scripts/gui/export-world-map.lua
+Select map area to modify	Sélectionner une zone à modifier.	scripts/gui/aquifer.lua
+Select new target	Renommer la cible	scripts/gui/rename.lua
+Select one of the possible outputs:	Sélectionnez l'une des sorties possibles :	scripts/gui/workflow.lua
+Select or click on a stockpile	Sélectionner ou cliquer sur un stock.	scripts/gui/masspit.lua
+Select or designate an exploratory pattern.	Choisir ou désigner un motif d'exploration.	jeu
+Select someone to add to the "Specific Person" list:	Ajouter quelqu'un à la liste "Personne spécifique" :	scripts/unretire-anyone.lua
+Select squads for automatic training:	Sélection escouades pour entraînement auto :	scripts/gui/autotraining.lua
+Select the 	Cible 	scripts/gui/blueprint.lua
+Select to zoom to unit. Double click to toggle unit ignore. Shift double click to toggle a group.	Sélectionner pour zoomer sur l'unité. Double-clic pour ignorer/désactiver l'unité. Double-clic + Shift pour basculer un groupe.	scripts/warn-stranded.lua
+Select trade goods	Sélectionner les marchandises	scripts/internal/caravan/trade.lua
+Select units to exclude from automatic training:	Sélectionner les unités à exclure de l’**auto**-entraînement :	scripts/gui/autotraining.lua
+Selected units:	Unités sélectionnées :	scripts/gui/teleport.lua
+Send text to parent	Envoyer texte au parent	scripts/gui/cp437-table.lua
+Set   	Ajouter   	scripts/gui/liquids.lua
+Set all	Toutes les fermes	scripts/gui/autofarm.lua
+Set all targets	Définir toutes les cibles	scripts/gui/seedwatch.lua
+Set as default	Définir comme par défaut	scripts/gui/mod-manager.lua
+Set building inside/outside restrictions.	Restrictions de construction (int./ext.).	jeu
+Set by using a lua function	Définir via une fonction Lua	scripts/gui/gm-editor.lua
+Set father's spouse as the mother	Définir l'épouse du père comme mère	scripts/gui/family-affairs.lua
+Set mental attributes of a dwarf to an ideal.	Régler les attributs mentaux d'un nain à l'idéal.	jeu
+Set mother's spouse as the father	Définir l'époux de la mère comme père	scripts/gui/family-affairs.lua
+Set num reserved	Réserver des cases	scripts/gui/settings-manager.lua
+Set physical attributes of a dwarf to an ideal.	Rétablir les attributs physiques d'un nain à l'idéal.	jeu
+Set reserved barrels	Définir les tonneaux réservés	scripts/gui/settings-manager.lua
+Set row targets to 0	Réinitialiser les cibles	scripts/gui/autobutcher.lua
+Set row targets to N	Définir les cibles par rangée	scripts/gui/autobutcher.lua
+Set selected unit as spouse	Épouser l'unité sélectionnée	scripts/gui/family-affairs.lua
+Set strange mood preferences.	Préf. humeur étranges.	jeu
+Set the combat-hardened value on a unit.	Définir *combat-expérimenté* sur une unité.	jeu
+Set the graphics FPS cap.	Définir la limite FPS graph.	jeu
+Set the personality of a dwarf to an ideal.	Définir la personnalité d'un nain comme idéale.	jeu
+Set traffic designation for the entire map.	Définir la désignation de trafic pour toute la carte.	jeu
+Sets available points at the embark screen.	Définir les pts disponibles à l'écran d'embarquement.	jeu
+Settings	Réglages	lua/gui/dialogs.lua
+Shape Values	Formes	scripts/gui/tiletypes.lua
+Shape:	Forme :	scripts/gui/design.lua
+Sheets	Feuilles	scripts/internal/quickfort/place.lua
+Shift	Suivre	scripts/gui/spectate.lua
+Shift click or	Clic gauche ou	scripts/gui/quickfort.lua
+Shift click to select multiple.	Shift+clic pour sélection multiple.	scripts/gui/manipulator.lua
+Shift+Click checkbox	Cocher pour échanger	scripts/internal/caravan/trade.lua
+Shift+Scroll	Déplacer le stock	lua/plugins/stocks.lua
+Shift+Tab	Précédent	scripts/gui/launcher.lua
+Shift+click to edit the label of a favorite	Modifier l'étiquette d'un favori avec Shift+clic	lua/plugins/buildingplan/planneroverlay.lua
+Shift-Enter	Ajouter un point d'intérêt.	scripts/gui/sitemap.lua
+Show	Afficher	scripts/gui/quickfort.lua
+Show DFHack version number and quick links on the DF title page.	Afficher la version de DFHack et les liens rapides sur la page titre de DF.	lua/plugins/overlay.lua
+Show FPS indicator	Afficher indicateur FPS	scripts/gui/settings-manager.lua
+Show Types:	Afficher types :	scripts/gui/siegemanager.lua
+Show a quick overview of critical stock quantities.	Afficher un aperçu rapide des quantités critiques de stock.	jeu
+Show alignment guides:	Afficher guides d'algnmt :	scripts/gui/design.lua
+Show all history (fortress mode)	Afficher l'hist. (mode forteresse)	scripts/gui/settings-manager.lua
+Show below threshold:	Afficher sous seuil :	scripts/gui/autofarm.lua
+Show books:	Afficher livres :	scripts/gui/adv-finder.lua
+Show building menu	Afficher menu construction	scripts/gui/advfort.lua
+Show combat reports for a unit.	Afficher rapports combat unité.	jeu
+Show current items offset	Afficher décalage objets act.	scripts/gui/gm-editor.lua
+Show dead:	Afficher les morts :	scripts/gui/adv-finder.lua
+Show death cause	Afficher cause de mort	lua/plugins/sort/deathcause_button.lua
+Show favorites	Afficher les préférés	lua/plugins/buildingplan/planneroverlay.lua
+Show filters:	Afficher filtres:	scripts/internal/caravan/trade.lua
+Show food item uses in the kitchen status screen.	Afficher les usages des aliments dans l’écran stat. de la cuisine.	jeu
+Show full tool help or run custom command	Afficher l'aide outil ou commande perso.	scripts/gui/control-panel.lua
+Show glyph, color, and texture info for screen and map tiles.	Afficher les informations sur les glyphes, couleurs et textures des tuiles de l'écran et de la carte.	jeu
+Show hidden:	Afficher caché :	scripts/gui/pathable.lua
+Show historical events.	Événements historiques.	jeu
+Show how to craft instruments or create work orders for them.	Montrer comment fabriquer des instruments ou créer des ordres de travail pour eux.	jeu
+Show info on DF map location hotkeys.	Afficher infos touches chaudes carte DF.	jeu
+Show item quality indicators	Afficher qualité des objets.	scripts/gui/settings-manager.lua
+Show migration wave membership and history.	Afficher les vagues de migration : membres & hist.	jeu
+Show notifications for important events.	Afficher les notifs. pour les évts. importants.	jeu
+Show only citizens who need a slab:	Afficher les citoyens nécessitant une dalle :	lua/plugins/sort/slab.lua
+Show only ethically acceptable items	Obj. éthiquement acceptables uniquement.	scripts/internal/caravan/common.lua
+Show only ethically unacceptable items	Objets moralement inacceptables uniquement.	scripts/internal/caravan/common.lua
+Show only in stock:	Afficher uniquement en stock :	scripts/gui/seedwatch.lua
+Show only requested items:	Afficher les objets demandés :	scripts/internal/caravan/common.lua
+Show only rows with non-zero targets	Afficher lignes avec cibles > 0.	scripts/gui/autobutcher.lua
+Show overlay help	Afficher l'aide des surcouches	scripts/gui/control-panel.lua
+Show past agreements:	Afficher accords passés :	scripts/gui/petitions.lua
+Show raw resources available on the map.	Afficher ressources brutes (carte).	jeu
+Show the viewed unit's current and long-term mood on their sheet.	Afficher l'humeur actuelle et à long terme de l'unité sur sa fiche.	scripts/internal/unit-info-viewer/overall-mood.lua
+Show this help	Afficher l'aide	scripts/gui/gm-editor.lua
+Show/hide numeric liquid depth on the map.	Afficher/masquer la profondeur des liquides sur la carte.	jeu
+Show:	Afficher :	lua/plugins/sort.lua
+Showing	Affichage	scripts/gui/overlay.lua
+Showing:	Affichage :	scripts/gui/launcher.lua
+Shown:	Affiché :	scripts/gui/manipulator.lua
+Shows a bleeding bar when you are losing blood.	Affiche une barre de perte de sang (saignement) en cours.	scripts/internal/notify/notifications.lua
+Shows a panel when a stockpile is selected for stockpile automation.	Affiche un panneau pour l'automatisation du stock quand un stock est sélectionné.	lua/plugins/stockpiles.lua
+Shows a panel when minecart route stop conditions are being edited.	Affiche un panneau lors de l'édition des conditions d'arrêt des voies de wagonnet.	lua/plugins/stockpiles.lua
+Shows a suffocation bar when you are drowning or breathless.	Affiche une barre d'étouffement en noyade ou à bout de souffle.	scripts/internal/notify/notifications.lua
+Shows a warning if you are using a pre-release build of DFHack.	Affiche un avertissement si vous utilisez une version pré-release de DFHack.	jeu
+Shows all items needed for active strange mood.	Afficher tous les objets pour l’humeur étrange active.	jeu
+Shows list of active notifications in adventure mode.	Liste des notifications actives en mode aventure.	scripts/gui/notify.lua
+Shows list of active notifications in fort mode.	Affiche les notifs actives en mode forteresse.	scripts/gui/notify.lua
+Shows number of injured citizens and a warning if there is no functional hospital.	Affiche le nombre de citoyens blessés et un avertissement s'il n'y a pas d'hôpital fonctionnel.	scripts/internal/notify/notifications.lua
+Shows the DFHack logo context menu button on adventure mode screens.	Afficher le bouton du menu contextuel du logo DFHack sur les écrans du mode aventure.	lua/plugins/hotkeys.lua
+Shows the DFHack logo context menu button on most screens.	Affiche le bouton menu logo DFHack sur la plupart écrans.	lua/plugins/hotkeys.lua
+Shows the DFHack logo context menu button on the embark and new game screens.	Afficher le bouton de menu contextuel du logo DFHack sur les écrans d'embarquement et de nouvelle partie.	lua/plugins/hotkeys.lua
+Shows the DFHack logo context menu button on the legends screen.	Afficher le bouton de menu contextuel du logo DFHack à l'écran des légendes.	lua/plugins/hotkeys.lua
+Shows the DFHack logo context menu button on the new adventure screen.	Afficher le bouton du menu contextuel du logo DFHack sur l'écran de nouvelle aventure.	lua/plugins/hotkeys.lua
+Shows the building planner interface panel when building buildings.	Afficher le panneau de planification de construction lors de la construction de bâtiments.	lua/plugins/buildingplan/planneroverlay.lua
+Shows the sexual orientation of units.	Afficher l'orientation sexuelle des unités.	jeu
+Shows whether a zone has been reserved for a unit or role.	Affiche si une zone est réservée pour une unité ou un rôle.	lua/plugins/preserve-rooms.lua
+Siege Manager	Gestion des sièges	scripts/gui/siegemanager.lua
+Siege Workshop	Atelier de siège	scripts/internal/quickfort/build.lua
+Similar tools	Outils similaires	scripts/gui/launcher.lua
+Simple client for testing event callbacks.	Client simple pour tester les rappels d'événements.	jeu
+Single	Cible unique	scripts/gui/quantum.lua
+Single level stair:	Escalier simple :	lua/plugins/buildingplan/planneroverlay.lua
+Site Export (sites.csv)	Export site (sites.csv)	scripts/gui/export-world-map.lua
+Site:	Site :	scripts/gui/advfort.lua
+Sitemap	Carte des zones	scripts/gui/sitemap.lua
+Skill editor	Éditeur de compétences	scripts/internal/gm-unit/editor_skills.lua
+Skip combat animations and announcements with a click or key press.	Passer les animations et annonces de combat avec un clic ou une touche.	scripts/internal/advtools/fastcombat.lua
+Skyview	Vue du ciel	scripts/gui/tiletypes.lua
+Slab	Bloc	scripts/internal/quickfort/build.lua
+Small, cut gem	Petite gemme taillée	lua/plugins/buildingplan.lua
+Smelter	Foyer	scripts/internal/quickfort/build.lua
+Smooth	Lisse	scripts/gui/design.lua
+Smoothly animate movement in the fortress viewport.	Animer le mvmt dans la vue de la forteresse (fluide).	jeu
+Soap Maker's Workshop	Atelier du Savonnier	scripts/internal/quickfort/build.lua
+Solve FPS issues caused by fluctuating temperature.	Résoudre les FPS liés aux variations de température.	jeu
+Some vanilla mods have been updated.	Mods intégrés mis à jour.	scripts/gui/mod-manager.lua
+Sort	Cibler	scripts/gui/manipulator.lua
+Sort by:	Trier par :	lua/plugins/zone.lua
+Sort manager orders by repeat frequency so one-time orders can be completed.	Trier les ordres du gestionnaire par fréquence de répétition pour terminer les ordres ponctuels en premier.	scripts/internal/control-panel/registry.lua
+Sort/reverse sort	Trier / Inverser le tri	scripts/gui/manipulator.lua
+Sound alarm! Citizens run to safety!	Alerte sonnée ! Citoyens vers abri !	scripts/gui/civ-alert.lua
+South	Sud	scripts/gui/quantum.lua
+Spawn a liquid at a given position.	Créer un liquide à une pos. donnée.	jeu
+Spawn liquid menu	Liquide : créer	scripts/gui/liquids.lua
+Spawn tree	Créer arbre	scripts/gui/sandbox.lua
+Spawn trees.	Faire pousser des arbres.	jeu
+Spawn unit	Créer unité	scripts/gui/sandbox.lua
+Special Values	Valeurs spéciales	scripts/gui/tiletypes.lua
+Special:	Spécial :	scripts/gui/tiletypes.lua
+Spectate	Surveiller	scripts/gui/spectate.lua
+Spectate mode 	Mode spectateur 	scripts/gui/spectate.lua
+Speed	Vitesse	scripts/trackstop.lua
+Spike	Pique	lua/plugins/buildingplan.lua
+Split blueprints into multiple files.	Diviser les plans en plusieurs fichiers.	scripts/gui/blueprint.lua
+Spouse:	Épouse :	scripts/gui/family-affairs.lua
+Squad:	Équipe :	lua/plugins/sort/info.lua
+Stairs	Escalier	scripts/gui/design.lua
+Start a fort deep underground.	Créer une forteresse en profondeur.	jeu
+Start in windowed mode	Démarrer en mode fenêtre	scripts/gui/settings-manager.lua
+Start new group	Créer groupe	scripts/gui/sandbox.lua
+Start typing filter, Enter to finish	Commence à taper le filtre, Entrée pour finir.	scripts/gui/gm-editor.lua
+Start up the stonesense visualiser.	Lancer le visualiseur de la pierre-sens.	jeu
+State:	État :	scripts/machine-toggle.lua
+Statue	Statue	scripts/internal/quickfort/build.lua
+Still	Construire	scripts/internal/quickfort/build.lua
+Stock	Stock	scripts/gui/autofarm.lua
+Stock / Limit	Stock / Limite	scripts/gui/workflow.lua
+Stockflow	Gestion des stocks	lua/plugins/stockflow.lua
+Stockpile tiles designated	Stockpile : cases désignées	scripts/internal/quickfort/place.lua
+Stockpile tiles skipped (tile occupied)	Stockpiles ignorés (case occupée)	scripts/internal/quickfort/place.lua
+Stockpiles designated	Stocks désignés	scripts/internal/quickfort/place.lua
+Stockpiles removed	Stocks supprimés	scripts/internal/quickfort/place.lua
+Stockpiles:	Stockpiles :	scripts/gui/mass-remove.lua
+Stone	Pierre	scripts/internal/quickfort/place.lua
+Stone Types	Types de pierre	scripts/gui/tiletypes.lua
+Stone-Fall Trap	Piège de chute en pierre	scripts/internal/quickfort/build.lua
+Stone:	Pierre :	scripts/gui/tiletypes.lua
+Stranded citizen warning	Avert. : cit. abandonné	scripts/warn-stranded.lua
+Stress	Stress	scripts/gui/manipulator.lua
+Strict population cap	Limite pop. stricte	scripts/gui/settings-manager.lua
+Subterranean	Souterrain	scripts/gui/tiletypes.lua
+Summarize the cumulative needs of a unit or the entire fort.	Résumé des besoins cumulés d'une unité ou de la forteresse entière.	jeu
+Summon items from the aether.	Appeler des objets depuis l'éther.	jeu
+Superior	Supérieur	lua/plugins/buildingplan/filterselection.lua
+Support	Cible	scripts/internal/quickfort/build.lua
+Suspended	En pause	scripts/gui/workshop-job.lua
+Suspendmanager	Gestionnaire de suspension	scripts/gui/suspendmanager.lua
+Suspendmanager is	Gestionnaire de suspension	lua/plugins/suspendmanager.lua
+Suspends building construction jobs.	Arrête les ordres de construction.	jeu
+Swap color palettes when the seasons change.	Changer les palettes de couleurs avec les saisons.	jeu
+Switch betwen reveal and unreveal.	Basculer entre révéler et masquer.	jeu
+Switch to selected unit	Passer à l’unité sel.	scripts/gui/family-affairs.lua
+Synchronize or randomize windmill movement.	Synchroniser/randomiser le mouvement des moulins à vent.	jeu
+System locale	Langue système	scripts/internal/control-panel/registry.lua
+Tab	Onglet	scripts/gui/launcher.lua
+Table	Tableau	scripts/internal/quickfort/build.lua
+Tagged tools	Outils étiquetés	scripts/gui/launcher.lua
+Tags:	Tags :	scripts/gui/launcher.lua
+Take control of your adventurer's killer.	Prenez le contrôle du tueur de votre aventurier.	jeu
+Take direct control of any visible unit.	Contrôlez directement toute unité visible.	jeu
+Tame and train animals.	Dompter/entraîner animaux.	jeu
+Tanner's Shop	Tannerie	scripts/internal/quickfort/build.lua
+Target	Cible	scripts/gui/seedwatch.lua
+Target (global):	Cible globale :	scripts/gui/adv-finder.lua
+Target number of logs: 	Nombre cible de bûches : 	scripts/gui/autochop.lua
+Target:	Cible :	lua/plugins/buildingplan/mechanisms.lua
+Task units to store their owned items.	Ordonner aux unités de stocker leurs objets.	jeu
+Teleport	Téléporter	scripts/gui/teleport.lua
+Teleport a unit anywhere.	Télép. une unité n'importe où.	jeu
+Teleport items marked for dumping to the keyboard cursor.	Téléporter les objets marqués pour le dépôt vers le curseur du clavier.	jeu
+Teleport or destroy items.	Téléporter/détruire les objets.	jeu
+Teleport to your quest log map cursor.	Téléporter vers la carte du journal (souris).	jeu
+Teleport units anywhere.	Télép. les unités partout.	jeu
+Teleport units to mouse cursor	Téléporter les unités à la souris	scripts/gui/teleport.lua
+Teleport your adventurer to the mouse cursor.	Téléporter votre aventurier au curseur de la souris.	jeu
+Temple	Sanctuaire	scripts/gui/sitemap.lua
+Temporarily satisfy the needs of a unit.	Combler temporairement les besoins d'une unité.	jeu
+The civilization of this fortress	Renommer la civ. de cette forteresse :	scripts/gui/rename.lua
+The delay before scrolling quickly when holding the mouse button down on a scrollbar, in ms.	Délai avant le défilement rapide (en ms) lors du maintien du bouton de la souris sur une barre de défilement.	scripts/internal/control-panel/registry.lua
+The delay between events when holding the mouse button down on a scrollbar, in ms.	Délai entre les événements lors du maintien du bouton de la souris sur une barre de défilement (en ms).	scripts/internal/control-panel/registry.lua
+The government of this fortress	Gouvernement de cette forteresse	scripts/gui/rename.lua
+The map is revealed.	Carte révélée.	scripts/gui/reveal.lua
+The world	Le monde	scripts/gui/rename.lua
+There may be unforeseen consequences when embarking where the game doesn't expect.	Embarquer là où le jeu ne l'anticipe peut avoir des conséquences imprévues.	scripts/gui/embark-anywhere.lua
+These are DFHack overlays that add information and	Ces surcouches DFHack ajoutent des informations et	scripts/gui/control-panel.lua
+These are DFHack overlays that add information and functionality to native DF screens. You can toggle whether they are enabled here, or you can reposition them with gui/overlay.	Surcouches DFHack ajoutant des informations et fonctionnalités aux écrans natifs de DF.	jeu
+These are the customizable DFHack system settings.	Réglages du système DFHack personnalisables.	scripts/gui/control-panel.lua
+These are the tools that can be enabled right now. Most tools can only be enabled when you have a fort loaded. Once enabled, tools will stay enabled when you save and reload your fort. If you want them to be auto-enabled for new forts, please see the "Autostart" tab.	Outils disponibles à activer maintenant. La plupart ne peuvent être activés qu’avec une forteresse chargée. Une fois activés, les outils restent actifs après sauvegarde et rechargement. Pour les activer automatiquement dans de nouvelles forteresses, consultez l’onglet « Démarrage automatique ».	jeu
+These automatically fix dangerous or annoying vanilla	Corrige auto. les dangers/ennuis du jeu de base.	scripts/gui/control-panel.lua
+These automatically fix dangerous or annoying vanilla bugs. You should generally have all of these enabled.	Corriger automatiquement les bugs dangereux ou gênants du jeu de base.	jeu
+These change or extend gameplay. Read their help docs to	Ces scripts modifient/étendent le gameplay. Lisez leur doc. d’aide.	scripts/gui/control-panel.lua
+These change or extend gameplay. Read their help docs to see what they do and enable the ones that appeal to you.	Fichiers : jeu	jeu
+These mechanisms will be freed and moved to the ground.	Libérer ces mécanismes et les déplacer au sol.	lua/plugins/buildingplan/unlink_mechanisms.lua
+These mechanisms will be kept in the building. You can free them later.	Ces mécanismes resteront dans la construction. Vous pourrez les libérer plus tard.	lua/plugins/buildingplan/unlink_mechanisms.lua
+These options will affect the selection of "Generic Materials" for all future buildings.	Ces options influencent la sélection des « Matériaux génériques » pour toutes les futures constructions.	lua/plugins/buildingplan/filterselection.lua
+These run in the background and help you manage your	Gestionnaires de fond	scripts/gui/control-panel.lua
+These run in the background and help you manage your fort. They are always safe to enable, and allow you to concentrate on other aspects of gameplay that you find more enjoyable.	Ces s'exécutent en arrière-plan et aident à gérer votre forteresse. Ils sont toujours sûrs à activer et permettent de se concentrer sur d'autres aspects du jeu que vous trouvez plus agréables.	jeu
+These units on the map are missing their nemesis records:	Ces unités sur la carte manquent leurs enregistrements de némésis :	scripts/internal/notify/notifications.lua
+This farm is managed by autofarm	Cette ferme est gérée par autofarm.	lua/plugins/autofarm.lua
+This fortress/site	Renommer la forteresse/site	scripts/gui/rename.lua
+This is your last chance to save your game.	Dernière chance d'enregistrer votre partie.	scripts/open-legends.lua
+This mechanism will be freed and moved to the ground.	Libérer ce mécanisme et le déplacer au sol.	lua/plugins/buildingplan/unlink_mechanisms.lua
+This mechanism will be kept in the building. You can free it later.	Conserver ce mécanisme dans la construction. Vous pourrez le libérer plus tard.	lua/plugins/buildingplan/unlink_mechanisms.lua
+This save game contains units which are missing	Ce jeu enregistré contient des unités manquantes	scripts/internal/notify/notifications.lua
+This save game may be corrupt.	Enregistrement peut être corrompu.	scripts/internal/notify/notifications.lua
+This stockpile contains no caged units.	Ce stock contient aucune unité en cage.	scripts/gui/masspit.lua
+This will not remove any keybinds set by other init files.	Cela ne supprime aucun raccourci défini par d'autres fichiers init.	scripts/gui/keybinds.lua
+Thrash your enemies with a flying suplex.	Frapper vos ennemis avec un suplex aérien.	jeu
+Thread	Préparer	scripts/gui/kitchen-info.lua
+Threshold	Seuil	scripts/gui/autofarm.lua
+Tiles configured	Tuiles configurées	scripts/internal/quickfort/query.lua
+Tiles not configured due to missing buildings	Tuiles non configurées (manque de bâtiments)	scripts/internal/quickfort/query.lua
+Tiles outside map boundary	Tuiles hors carte.	scripts/internal/quickfort/command.lua
+Tiles that could not be designated for digging	Tuiles non désignées pour le creusement	scripts/internal/quickfort/dig.lua
+Tiles whose priority had to be clamped to 1	Tuiles dont la priorité a dû être limitée à 1	scripts/internal/quickfort/dig.lua
+Tiles whose priority had to be clamped to 7	Tuiles dont la priorité a dû être limitée à 7	scripts/internal/quickfort/dig.lua
+Tiletypes	Types de tuiles	scripts/gui/tiletypes.lua
+ToBag	À sac	scripts/gui/kitchen-info.lua
+Toggle	Basculer	lua/plugins/buildingplan/filterselection.lua
+Toggle all	Basculer tout	lua/plugins/orders.lua
+Toggle between read-only and read-write	Basculer entre lecture seule et écriture.	scripts/gui/gm-editor.lua
+Toggle enabled	Activer/désactiver	scripts/gui/control-panel.lua
+Toggle group	Basculer groupe	scripts/warn-stranded.lua
+Toggle ignore	Ignorer	scripts/warn-stranded.lua
+Toggle infertility for units.	Basculer la stérilité des unités.	jeu
+Toggle overlay	Basculer surcouche	scripts/gui/control-panel.lua
+Toggle quick item select	Sélection rapide (ON/OFF)	scripts/gui/advfort.lua
+Toggle selected	Basculer sélection	lua/plugins/orders.lua
+Toggle table of contents	Afficher/masquer le sommaire	scripts/gui/journal.lua
+Toggle watch	Basculer surveillance	scripts/gui/autobutcher.lua
+Toggle/edit setting	Modifier réglage	scripts/gui/control-panel.lua
+Toggles an adventurer's ghost status.	Basculer le statut de fantôme d'un aventurier.	jeu
+Toggles the keyboard cursor.	Basculer le curseur clavier.	jeu
+Tomb	Tombeau	scripts/internal/quickfort/zone.lua
+Tooltips:	Tooltips :	scripts/gui/spectate.lua
+Top stair type:   	Type d'escalier supérieur :   	lua/plugins/buildingplan/planneroverlay.lua
+Total	Total	scripts/gui/autobutcher.lua
+Total Stockpiled Items	Objets en stock total	lua/plugins/logistics.lua
+Total stock	Stock total	scripts/gui/autobutcher.lua
+Total:	Total :	scripts/gui/manipulator.lua
+Track announcements and reports and echo them to the console.	Suivre les annonces et rapports et les afficher dans la console.	jeu
+Traction Bench	Banc de traction	scripts/internal/quickfort/build.lua
+Trade Depot	Dépôt commercial	scripts/internal/quickfort/build.lua
+Trade bin with contents	Échanger le bac + contenu.	scripts/internal/caravan/trade.lua
+Trade contents only	Contenu commercial uniquement	scripts/internal/caravan/trade.lua
+Trading	Échange	lua/plugins/stockpiles.lua
+Traduction fran├ºaise de DF.	Fichier : jeu	jeu
+Training	Entraînement	lua/plugins/stockpiles.lua
+Training Setup	Formation	scripts/gui/autotraining.lua
+Transcendent	Cible transcendante	scripts/gui/adv-finder.lua
+Transform a unit into another unit type.	Transformer une unité en un autre type d'unité.	jeu
+Transform:	Transformer:	scripts/gui/quickfort.lua
+Traveling	Voyageant	scripts/gui/adv-finder.lua
+Trigger DFHack commands when units acquire syndromes.	Déclencher les commandes DFHack à l’acquisition de syndromes par les unités.	jeu
+Trigger a migrant wave.	Vague migrat. déclenchée.	jeu
+Trigger a strange mood.	Déclencher humeur étrange.	jeu
+Trigger in-game events.	Événements du jeu (auto).	jeu
+Try to resolve conflicts	Résoudre les conflits	scripts/uniform-unstick.lua
+Tune units to perform underrepresented job roles in your fortress.	Rééquilibrer les unités pour effectuer des rôles de travail sous-représentés dans votre forteresse.	jeu
+Type	Type	lua/plugins/buildingplan/filterselection.lua
+Unburrowed	Déterré	lua/plugins/sort/info.lua
+Unbutcher all	Déboucher tout	scripts/gui/autobutcher.lua
+Unbutcher race	Déséquiper race	scripts/gui/autobutcher.lua
+Uncap the frame limiter while the game saves or loads.	Débloquer la limite FPS lors des sauvegardes/lectures.	jeu
+Underground	Trouver souterrain	scripts/gui/adv-finder.lua
+Undesignate all trees now	Désigner aucun arbre maintenant	scripts/gui/autochop.lua
+Undesignate building base materials for dumping.	Désigner les matériaux de construction comme déchets.	jeu
+Undo blueprint	Annuler plan	scripts/gui/quickfort.lua
+Undo destroy items	Annuler destruction objets	scripts/gui/autodump.lua
+Undo gelding for an animal.	Annuler le castration d'un animal.	jeu
+Unforbid all items.	Délier tous les objets.	jeu
+Unhide column	Afficher colonne	scripts/gui/manipulator.lua
+Unhide column:	Afficher colonne:	scripts/gui/manipulator.lua
+Unhides the DFHack terminal window.	Montrer la fenêtre terminal de DFHack.	jeu
+Unit Overview and Manipulator	Aperçu et manipulateur d'unité	scripts/gui/manipulator.lua
+Unit Syndromes	Syndromes des unités	scripts/gui/unit-syndromes.lua
+Unit info	Info nain	scripts/gui/unit-info-viewer.lua
+Units with missing nemesis records will	Nains sans enregistrements de némésis manquants	scripts/internal/notify/notifications.lua
+Unknown	Plan de construction	lua/plugins/buildingplan.lua
+Unlink	Détacher	lua/plugins/buildingplan/unlink_mechanisms.lua
+Unlink all	Délier tout	lua/plugins/buildingplan/unlink_mechanisms.lua
+Unlink mode	Détacher les mécanismes	lua/plugins/buildingplan/unlink_mechanisms.lua
+Unload a plugin from memory.	Décharger un plugin de la mémoire.	jeu
+Unmark all fortress goods	Désél. tous les biens de la fort.	scripts/internal/confirm/specs.lua
+Unnamed 	Embarquer tous 	scripts/embark-anyone.lua
+Unstick noble symbols that cannot be re-designated.	Détacher les symboles nobles non redésignables.	jeu
+Unsuitable tiles for building	Tuiles impropres à la construction	scripts/internal/quickfort/build.lua
+Untrainable	Inapprivoisable	lua/plugins/zone.lua
+Up Stair	Monter l'escalier	scripts/internal/quickfort/build.lua
+Up z-levels	Monter de niveau	scripts/gui/quickfort.lua
+Up/Down Stair	Escalier	scripts/internal/quickfort/build.lua
+UpDown	Monter/Descendre	lua/plugins/buildingplan/planneroverlay.lua
+Upright Spear/Spike	Lance-pique	scripts/internal/quickfort/build.lua
+Use all/none	Utiliser tout/rien	lua/plugins/buildingplan/itemselection.lua
+Use arrow keys or middle click drag to navigate cells. Left click or ENTER to toggle cell.	Utiliser les touches fléchées ou cliquer-glisser avec le bouton du milieu pour naviguer entre les cases. Cliquer gauche ou **ENTRÉE** pour basculer la case.	scripts/gui/manipulator.lua
+Use job at the tile you are standing	Travaille à la case où vous êtes debout	scripts/gui/advfort.lua
+Use job down	Baisse le travail	scripts/gui/advfort.lua
+Use job up	Monter en grade	scripts/gui/advfort.lua
+Use one	Utiliser un	lua/plugins/buildingplan/itemselection.lua
+Use one fewer	Moins d’un	lua/plugins/buildingplan/itemselection.lua
+Use settings from liquids at cursor position.	Utiliser les réglages des liquides sous le curseur.	jeu
+Value	Valeur	lua/plugins/buildingplan/itemselection.lua
+Vanilla mods:	Mods de base :	scripts/gui/mod-manager.lua
+Variant:	Type :	scripts/gui/tiletypes.lua
+Varied ground tiles	Tuiles de sol variées	scripts/gui/settings-manager.lua
+Verify that game entities are referenced by the correct vectors.	Vérifier que les entités du jeu sont référencées par les bons vecteurs.	jeu
+Vertical Axle	Axe vertical	scripts/internal/quickfort/build.lua
+Vertical Bars	Barres verticales	scripts/internal/quickfort/build.lua
+View or adjust a unit's preferences.	Afficher/modifier les préf. d'une unité.	jeu
+View or alter diplomatic relationships.	Voir ou modifier les relations diplomatiques.	jeu
+View, add, remove, or modify aquifers.	Affleurements : ajouter, supprimer ou modifier.	jeu
+Virtual keyboard for typing with the mouse.	Clavier virtuel pour taper avec la souris.	jeu
+Visibility improvements for warm and damp map tiles.	Amélior. visibilité tuiles chaudes/humides.	lua/plugins/dig.lua
+Visualize and inspect biome regions on the map.	Visualiser les régions bioclim. sur la carte.	jeu
+Visualize minecart guide paths.	Afficher les guides de wagons-mines.	jeu
+WARNING: This keybind may be disruptive to gameplay.\nProceed cautiously.	AVERTISSEMENT : Ce raccourci peut perturber le jeu.	scripts/gui/keybinds.lua
+Waiting for items:	Attente des objets :	lua/plugins/buildingplan/inspectoroverlay.lua
+Wake up sleeping units and stop parties.	Réveil unités dorm. et stop partis.	jeu
+Walking spreads spatter (adv mode)	Étaler la marche (mode avancé)	scripts/gui/settings-manager.lua
+Walking spreads spatter (fort mode)	Étaler la marche (mode forteresse)	scripts/gui/settings-manager.lua
+Wall	Mur	scripts/internal/quickfort/build.lua
+Wall Grate	Mur Grille	scripts/internal/quickfort/build.lua
+Walls	Murs	scripts/gui/design.lua
+Warm dig	Creuser chaud	lua/plugins/dig.lua
+Warm dig:	Creuser chaud :	lua/plugins/dig.lua
+Warns when job postings stay unclaimed for more than a day while labormanager (or monitor mode) is active.	Avertit si les offres de travail restent sans candidat plus d'un jour avec le gestionnaire de travail (ou le mode surveillance) actif.	scripts/internal/notify/notifications.lua
+Watch live values and diff structure snapshots.	Surveiller les valeurs en direct et les diffs de structure.	jeu
+Watch?	Suivre ?	scripts/gui/autobutcher.lua
+Water	Eau	scripts/gui/liquids.lua
+Water Source	Source d'eau	scripts/internal/quickfort/zone.lua
+Weapon	Arme	lua/plugins/buildingplan.lua
+Weapon Rack	Rack d'armes	scripts/internal/quickfort/build.lua
+Weapon Trap	Piège à armes	scripts/internal/quickfort/build.lua
+Weapons	Armes	scripts/internal/quickfort/place.lua
+Well	Puits	scripts/internal/quickfort/build.lua
+Well Crafted	Bien fabriqué	lua/plugins/buildingplan/filterselection.lua
+West	Ouest	scripts/gui/quantum.lua
+When adjusting condition details, makes right click cancel selection instead of exiting.	Annuler la sélection avec clic droit au lieu de quitter lors de l'ajustement des détails de condition.	lua/plugins/orders.lua
+When adjusting condition quantities, makes right click cancel selection instead of exiting.	Annuler la sélection avec clic droit lors de l'ajustement des quantités de conditions, au lieu de quitter.	lua/plugins/orders.lua
+When adjusting order quantity details, makes right click cancel selection instead of exiting.	Annuler la sélection avec clic droit lors de l'ajustement des détails de quantité d'ordre, au lieu de quitter.	lua/plugins/orders.lua
+When drawing boxes, makes right click cancel selection instead of exiting.	Annuler la sélection avec clic droit au lieu de quitter.	scripts/gui/design.lua
+When repositioning a widget, touch a boundary edge	Déplacer un widget : toucher un bord limite	scripts/gui/overlay.lua
+When searching, whether to match anywhere in the text (true) or just at the start of words (false).	Correspondance de recherche : correspondre n'importe où dans le texte (vrai) ou uniquement au début des mots (faux).	scripts/internal/control-panel/registry.lua
+Wild (trainable)	Sauvage (dressable)	lua/plugins/zone.lua
+Wild animals	Animaux sauvages	scripts/gui/unit-syndromes.lua
+Wilderness (	Exploration	scripts/gui/adv-finder.lua
+Windowed X dimension (columns)	Taille en colonnes (fenêtre)	scripts/gui/settings-manager.lua
+Windowed Y dimension (rows)	Hauteur en fenêtre (lignes)	scripts/gui/settings-manager.lua
+With filters	Avec filtres	lua/plugins/buildingplan/planneroverlay.lua
+With infants:	Avec bébés :	lua/plugins/sort.lua
+Wood	Bois	scripts/internal/quickfort/place.lua
+Wood Furnace	Foyer en bois	scripts/internal/quickfort/build.lua
+Workflow Status	Statut du flux	scripts/gui/workflow.lua
+Workshop menu	Atelier	scripts/gui/advfort.lua
+Wounds editor	Blessures	scripts/internal/gm-unit/editor_wounds.lua
+Write info to the gamelog for Soundsense.	Écrire les infos dans le journal pour SensSonore.	jeu
+XFrayedX	Dégâts	scripts/internal/caravan/common.lua
+XXTatteredXX	Caravane en lambeaux	scripts/internal/caravan/common.lua
+Yes	Activer	lua/plugins/zone.lua
+Yes, proceed	Valider	lua/gui/dialogs.lua
+Zone tiles designated	Zone : Tuiles désignées	scripts/internal/quickfort/zone.lua
+Zone tiles skipped (tile occupied)	Zones ignorées (case occupée)	scripts/internal/quickfort/zone.lua
+Zones designated	Zones désignées	scripts/internal/quickfort/zone.lua
+Zones removed	Zones supprimées	scripts/internal/quickfort/zone.lua
+Zones:	Zones :	scripts/gui/mass-remove.lua
+Zoom speed	Vitesse zoom	scripts/gui/settings-manager.lua
+Zoom to	Centrer sur	scripts/gui/manipulator.lua
+Zoom to depot	Aller au dépôt	scripts/gui/pathable.lua
+Zoom to source	Aller à la source	scripts/gui/manipulator.lua
+Zoom to unit	Centrer sur l'unité	scripts/gui/manipulator.lua
+[DFHack]#	[DFHack]#	scripts/gui/launcher.lua
+[clear]	Effacer	lua/plugins/buildingplan/planneroverlay.lua
+[details]	[Détails]	scripts/internal/caravan/common.lua
+[edit]	Modifier	scripts/internal/caravan/common.lua
+adjust filters	Ajustement filtres	lua/plugins/buildingplan/inspectoroverlay.lua
+all overlays	Afficher toutes les surcouches	scripts/gui/overlay.lua
+ambusher skill	Tirer à l'embuscade	lua/plugins/sort.lua
+ammo=	munitions	scripts/gui/siegemanager.lua
+an untitled work	Travail sans titre	scripts/fix/codex-pages.lua
+animal trap	Piège à bétail	scripts/internal/quickfort/orders.lua
+any item	n'importe quel objet	scripts/gui/workshop-job.lua
+any material	Matériau quelconque	scripts/gui/workflow.lua
+armor stand	Équipement d'armure	scripts/internal/quickfort/orders.lua
+arrival order	Ordre d'arrivée	lua/plugins/sort.lua
+as agreed on 	Conforme à l'accord 	scripts/gui/petitions.lua
+autofarm is	Autofarm	lua/plugins/autofarm.lua
+autogems dashboard	Tableau des gemmes	scripts/gui/autogems.lua
+autotraining: no squads selected	autotraining : aucune équipe sélectionnée	scripts/internal/notify/notifications.lua
+axe skill	Compétence	lua/plugins/sort.lua
+ballista parts	Tirer baliste	scripts/internal/quickfort/orders.lua
+bolt thrower parts	Lancer des pieux	scripts/internal/quickfort/orders.lua
+boulders (default)	Pierres (par défaut)	scripts/gui/siege-engine.lua
+catapult parts	Lancer catapulte	scripts/internal/quickfort/orders.lua
+choose_start_site/SiteFinder	Choisir site/Trouveur	scripts/internal/confirm/specs.lua
+cloth rope	Fabriquer corde	scripts/internal/quickfort/orders.lua
+collapse all	Déplier tout	scripts/internal/caravan/trade.lua
+collapse bins	Réduire les bacs	scripts/internal/caravan/trade.lua
+configure autofarm	Configurer l'autoferme	lua/plugins/autofarm.lua
+crashes during game save and when retiring forts.	Erreurs à l'enregistrement et à la retraite des forts.	scripts/internal/notify/notifications.lua
+crossbow skill	Tir à l'arbalète	lua/plugins/sort.lua
+custom workshop	Atelier personnalisé	lua/gui/buildings.lua
+cut green glass	Couper verre vert	scripts/internal/quickfort/orders.lua
+delete wound	Supprimer blessure	scripts/internal/gm-unit/editor_wounds.lua
+display case	Caisse d'affichage	scripts/internal/quickfort/orders.lua
+dwarfmode/AssignUniform	Mode nain/Uniforme auto.	scripts/internal/confirm/specs.lua
+dwarfmode/Burrow	Mode Nain	scripts/internal/confirm/specs.lua
+dwarfmode/Diplomacy/Requests	Afficher tous les mandats	scripts/internal/confirm/specs.lua
+dwarfmode/Hauling	Mode Transport	scripts/internal/confirm/specs.lua
+dwarfmode/Info/JUSTICE/Convicting	dwarfmode/Info/JUSTICE/Condamner	scripts/internal/confirm/specs.lua
+dwarfmode/Info/WORK_ORDERS/Default	Afficher les ordres de travail par défaut	scripts/internal/confirm/specs.lua
+dwarfmode/Squads/Equipment/Customizing/Default	Nain/Équipes/Équipement/Personnalisation/Défaut	scripts/internal/confirm/specs.lua
+dwarfmode/Stockpile	Stockpile	scripts/internal/confirm/specs.lua
+dwarfmode/Trade/Default	Mode nain/Dépôt/Defaut	scripts/internal/confirm/specs.lua
+dwarfmode/ViewSheets/BUILDING/TradeDepot	Mode nain/Vues/Feuilles/CONSTRUCTION/Dépôt comm.	scripts/internal/confirm/specs.lua
+dwarfmode/Zone	Zone	scripts/internal/confirm/specs.lua
+engrave:	Grave :	scripts/gui/blueprint.lua
+enormous wooden corkscrew	Gros tire-bouchon en bois	scripts/internal/quickfort/orders.lua
+expand all	Déplier tout	lua/plugins/stocks.lua
+f kids	Cibler les enfants	scripts/gui/autobutcher.lua
+female kids	Ciblez les filles	scripts/gui/autobutcher.lua
+format:	Ajouter : Ajouter:	scripts/gui/blueprint.lua
+generated materials	Matériaux générés	scripts/gui/tiletypes.lua
+green glass window	Fenêtre en verre vert	scripts/internal/quickfort/orders.lua
+hammer skill	Compétence en martelage	lua/plugins/sort.lua
+has use 	utilisé 	lua/gui/materials.lua
+history search: 	Recherche historique : 	scripts/gui/launcher.lua
+hostile (undead)	hostile (mort-vivant)	scripts/gui/sandbox.lua
+if the fort is retired.	Si la forteresse est abandonnée.	scripts/internal/notify/notifications.lua
+iron anvil	Enclume en fer	scripts/internal/quickfort/orders.lua
+iron battle axe	forger hache de guerre en fer	scripts/internal/quickfort/orders.lua
+iron spear	forger lance	scripts/internal/quickfort/orders.lua
+is 	est 	lua/gui/materials.lua
+legacy (autolabor)	Gestion des travaux automatiques (ancien)	scripts/gui/settings-manager.lua
+m kids	Cible enfants	scripts/gui/autobutcher.lua
+mace skill	Cible : crosse	lua/plugins/sort.lua
+magnetite ore	Magnétite	scripts/internal/quickfort/orders.lua
+make kids	Élever les petits	scripts/gui/autobutcher.lua
+make top priority	Priorité absolue	lua/plugins/buildingplan/inspectoroverlay.lua
+male kids	Cibler les jeunes mâles	scripts/gui/autobutcher.lua
+manage this farm manually	Gérer cet élevage manuellement	lua/plugins/autofarm.lua
+managed by autofarm	Géré par l'auto-ferme	lua/plugins/autofarm.lua
+managed manually	Géré manuellement	lua/plugins/autofarm.lua
+melee effectiveness	Efficacité au corps-à-corps	lua/plugins/sort.lua
+melee potential	Potentiel au corps-à-corps	lua/plugins/sort.lua
+meta:	Libellé court :	scripts/gui/blueprint.lua
+modern (labormanager)	Gestion (labormanager)	scripts/gui/settings-manager.lua
+monitor (warnings only)	Surveiller (alertes)	scripts/gui/settings-manager.lua
+moody dwarf can't find needed item!	Nain morose ne trouve pas l'objet requis !	scripts/internal/notify/notifications.lua
+moody dwarf can't find needed workshop!	Nain morose ne trouve pas l'atelier nécessaire !	scripts/internal/notify/notifications.lua
+name: 	Nom : 	scripts/gui/blueprint.lua
+need for training	Besoin d'entraînement	lua/plugins/sort.lua
+nemesis vector not sorted	Vecteur de la Némésis non trié	scripts/internal/notify/notifications.lua
+next item	Prochain objet	lua/plugins/buildingplan/planneroverlay.lua
+next/previous slot	Slot suivant	lua/plugins/buildingplan/planneroverlay.lua
+no dumping	Déposer interdit	scripts/gui/advfort.lua
+no traits	Aucune caractéristique	scripts/gui/workorder-details.lua
+not 	Pêcher auto 	scripts/gui/autofish.lua
+ore of 	minerai de 	lua/gui/materials.lua
+overlays for the current contexts	Surcouches pour les contextes actuels	scripts/gui/overlay.lua
+part of speech	type de mot	scripts/gui/rename.lua
+permanently disappear	Disparaître définitivement	scripts/internal/notify/notifications.lua
+phases:	Phases :	scripts/gui/blueprint.lua
+pick (mining) skill	Cibler compétence (minage)	lua/plugins/sort.lua
+playback start:	Lancer la lecture:	scripts/gui/blueprint.lua
+quit to desktop and restart	Revenir au bureau et redémarrer	scripts/open-legends.lua
+ranged effectiveness	Efficacité à distance	lua/plugins/sort.lua
+ranged potential	Potentiel à distance	lua/plugins/sort.lua
+re-check conditions	Vérifier les conditions	lua/plugins/orders.lua
+reaction class 	Type de réaction 	lua/gui/materials.lua
+recheck conditions	Vérifier conditions	lua/plugins/orders.lua
+remove empties	Supprimer les vides	lua/plugins/stocks.lua
+reset selected widget to its default position	Réinitialiser le widget à sa pos. par défaut.	scripts/gui/overlay.lua
+rock 	Cible roche 	scripts/internal/quickfort/orders.lua
+set default	Définir par défaut	scripts/gui/color-schemes.lua
+set/apply selected	Appliquer le plan sélectionné	lua/plugins/buildingplan/planneroverlay.lua
+settings-manager v	Gestionnaire de réglages	scripts/gui/settings-manager.lua
+siege engine	catapulte	lua/gui/buildings.lua
+smooth:	Lisser :	scripts/gui/blueprint.lua
+spear skill	Lancer de lance	lua/plugins/sort.lua
+split:	Diviser:	scripts/gui/blueprint.lua
+stress level	niveau de stress	lua/plugins/sort.lua
+sword skill	Compétence épée	lua/plugins/sort.lua
+tactics skill	Compétence tactique	lua/plugins/sort.lua
+teacher skill	Améliorer compétence	lua/plugins/sort.lua
+test tool for validating behavior of infinite-sky and related construction/cave-column code.	Outil de test pour valider le comportement du ciel infini et du code lié aux colonnes de construction/caverne.	jeu
+their assigned nemesis records.	Afficher les némésis assignés.	scripts/internal/notify/notifications.lua
+this farm is	ferme ici	lua/plugins/autofarm.lua
+toggle all	Basculer tout	scripts/gui/blueprint.lua
+trap components	Pièges	scripts/gui/siege-engine.lua
+two-way ticket	Billet aller-retour	scripts/open-legends.lua
+unset flags	Déf. drapeaux	lua/gui/materials.lua
+unset ore	Désélectionner minerai	lua/gui/materials.lua
+unset producing	Produire : désactivé	lua/gui/materials.lua
+unset reaction class	Désactiver classe de réaction	lua/gui/materials.lua
+unset use	Désactiver	lua/gui/materials.lua
+weapon rack	Rack à armes	scripts/internal/quickfort/orders.lua
+wooden cage	Cage en bois	scripts/internal/quickfort/orders.lua
+xWornx	Équipé	scripts/internal/caravan/common.lua

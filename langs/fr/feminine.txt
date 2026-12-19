@@ -1,0 +1,19 @@
+# Feminine forms by hand (masculine<TAB>feminine), they win over the rules of langs/fr/grammar.py
+# Same as the masculine: copy the word
+animal de chasse	animal de chasse
+animal de guerre	animal de guerre
+bébé	bébé
+enfant	enfant
+cuisiner	cuisinière
+cuisinier	cuisinière
+ingénieur	ingénieure
+ingénieur de siège	ingénieure de siège
+marteau Seigneur	marteau Seigneur
+premier sanctuaire	premier sanctuaire
+recruter	recrue
+recrue	recrue
+rois	rois
+sacré	sacré
+shérif	shérif
+grand échanson	grande échansonne
+médecin-chef	médecin-cheffe

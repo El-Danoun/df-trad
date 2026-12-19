@@ -1,0 +1,42 @@
+# Item name ordering (UTF-8), on top of order_dyn.tsv
+# that lua/raws.lua writes from the loaded raws
+# D<TAB>item   : item that takes "de" before the material (raw materials),
+#              the others take "en" ("armoire en cèdre", "blocs de schiste")
+# X<TAB>word   : word that's never a material, even if a material has that name
+#              ("none" -> "aucun", otherwise "Aucun travail" would become "Travail en aucun")
+# A<TAB>adjective<TAB>feminine : adjective DF puts before a creature, plant or material
+#              name, that French puts after, agreed ("Mort*e aubergine" ->
+#              "Aubergine morte", "fantomatique nain" -> "nain fantomatique")
+# Build: py tools/build.py fr order
+X	aucun
+X	aucune
+X	rien
+X	vide
+X	inconnu
+A	mort	morte
+A	sec	sèche
+A	flétri	flétrie
+A	pourri	pourrie
+A	fantomatique	fantomatique
+A	dense	dense
+A	clairsemé	clairsemée
+D	blocs
+D	bloc
+D	barres
+D	barre
+D	rondins
+D	rondin
+D	rochers
+D	rocher
+D	pierre
+D	pierres
+D	gemmes
+D	gemme
+D	tissu
+D	fil
+D	poudre
+D	pâte
+D	morceau
+D	morceaux
+D	briques
+D	brique
